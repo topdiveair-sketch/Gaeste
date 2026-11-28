@@ -12,5 +12,30 @@
     "Hardcover-Maße im epubli-Rechner bestätigt",
     "EPUB und HTML-Reader auf Vollständigkeit geprüft"
   ],
-  "note": "Private Buchfassung erstellt. Die epubli-Vorschau, Rainsoft-Käuferzugang und Veröffentlichungsfreigabe stehen aus."
+  "note": "Private Buchfassung erstellt. Die epubli-Vorschau, Rainsoft-Käuferzugang und Veröffentlichungsfreigabe stehen aus.",
+  "version1": {
+    "wordCount": 41306,
+    "printPages": 216,
+    "revisedSections": 32,
+    "illustrations": 32,
+    "note": "Private Produktionsfassung abgeschlossen"
+  },
+  "version2": {
+    "updatedAt": "2026-11-28T16:58:54Z",
+    "stage": "Ausgangsfassung und Produktionsdateien verifiziert",
+    "revisedSections": 0,
+    "checkedSections": 0,
+    "wordCount": null,
+    "printPages": null,
+    "checkedIllustrations": 0,
+    "errorsFound": null,
+    "errorsResolved": null,
+    "previousEditorialScore": 7.2,
+    "editorialScore": null,
+    "remaining": [
+      "Inhaltliche Revision",
+      "Lektorat und Faktenprüfung",
+      "Bildprüfung und Buchproduktion"
+    ]
+  }
 }
