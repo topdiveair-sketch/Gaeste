@@ -1,124 +1,129 @@
 {
-  "editionDate": "2026-11-29",
-  "editionLabel": "Sonntag, 29. November 2026 – 1. Advent",
-  "intro": "Grüß euch, ich bin Pia! Heute ist erster Advent. Der Ausschank in Aggsbach findet statt, der Schlossadvent Spitz ist abgesagt. Wetter weiterhin live.",
+  "editionDate": "2026-11-30",
+  "editionLabel": "Montag, 30. November 2026",
+  "intro": "Grüß euch, ich bin Pia! Die Adventwoche beginnt. Hier sind die überprüften Termine und Hinweise für unser Wachauer Nordufer.",
   "important": [
     {
-      "title": "Advent in Aggsbach Markt",
-      "text": "Dorffreunde: Ausschank und Weihnachtskekse von 16 bis 20 Uhr.",
-      "source": "https://www.aggsbach.gv.at/Vorweihnachtsfeier_-_Ausschank_inkl_Weihnachtskeks-Verkauf",
+      "title": "Heute in Aggsbach",
+      "text": "Yoga mit Julia im Venussaal laut Gemeindekalender; Uhrzeit bitte direkt prüfen.",
+      "source": "https://www.aggsbach.gv.at/system/web/veranstaltung.aspx",
       "sourceLabel": "Gemeinde Aggsbach"
     },
     {
-      "title": "Schlossadvent Spitz abgesagt",
-      "text": "Der Tourismuskalendar kennzeichnet den Termin ausdrücklich als abgesagt.",
-      "source": "https://www.spitz-wachau.com/veranstaltungskalender",
-      "sourceLabel": "Tourismus Spitz"
-    },
-    {
-      "title": "Glatzberg gesperrt",
-      "text": "Umleitung über Seeber Rundweg.",
-      "source": "https://www.donau.com/touren/umleitung",
-      "sourceLabel": "Donau Niederösterreich"
+      "title": "Advent in Dürnstein",
+      "text": "Nächste Markttermine 4.–8. und 11.–13. Dezember; Tageseintritt Erwachsene 12 Euro, Kinder bis 16 Jahre frei.",
+      "source": "https://wachauer-advent.eu/besucher/",
+      "sourceLabel": "Veranstalter"
     }
   ],
   "outdoor": [
     {
-      "title": "Welterbesteig Etappe 7",
-      "text": "Glatzberg gesperrt, beschilderte Umleitung nutzen.",
+      "title": "Welterbesteig Etappe 3",
+      "text": "Atzberg zwischen St. Michael und Spitz laut Tourismusmeldung bis auf Weiteres gesperrt; beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "links": [
         {
-          "label": "Umleitung",
-          "url": "https://www.donau.com/touren/umleitung"
+          "label": "Offizielle Umleitung",
+          "url": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz"
+        }
+      ]
+    },
+    {
+      "title": "Donauradweg Weißenkirchen",
+      "text": "Neue Sperre ab 27. Oktober angekündigt; tatsächlicher aktueller Zustand nicht bestätigt. Beschilderung beachten.",
+      "links": [
+        {
+          "label": "Tourenhinweise",
+          "url": "https://www.donau.com/touren/donauradweg-etappe-5-nordufer-emmersdorf-krems"
         }
       ]
     },
     {
       "title": "Wachaubahn",
-      "text": "Sonntag ist Advent-Verkehrstag zwischen Krems und Spitz. Samstagszusatzfahrten gelten heute nicht.",
+      "text": "Heute Montag kein regulärer Advent-Verkehrstag laut veröffentlichtem Fahrplan. Nächster regulärer Verkehrstag Freitag, 4. Dezember.",
       "links": [
         {
-          "label": "Fahrplan",
+          "label": "Adventfahrplan",
           "url": "https://www.wachaubahn.at/fahrplan-advent"
         }
       ]
     },
     {
       "title": "Bus und Verkehr",
-      "text": "Aktuelle Verbindungen und Störungen direkt prüfen. Fährbetrieb, B3 und weitere Wegsperren heute nicht abschließend bestätigt.",
+      "text": "Aktuelle Verbindungen über VOR prüfen. B3, Fähren, Schifffahrt und Glatzberg-Wegsituation nicht abschließend bestätigt.",
       "links": [
         {
           "label": "VOR",
-          "url": "https://www.vor.at/wachau"
+          "url": "https://www.vor.at/"
         }
       ]
     }
   ],
   "events": [
     {
-      "date": "29.11.2026, 16:00–20:00 Uhr",
+      "date": "30.11.2026",
       "place": "Aggsbach Markt",
-      "title": "Ausschank und Weihnachtskeks-Verkauf",
-      "note": "Laut Gemeinde planmäßig.",
-      "url": "https://www.aggsbach.gv.at/Vorweihnachtsfeier_-_Ausschank_inkl_Weihnachtskeks-Verkauf"
+      "title": "Yoga mit Julia",
+      "note": "Venussaal; Uhrzeit nicht bestätigt.",
+      "url": "https://www.aggsbach.gv.at/system/web/veranstaltung.aspx"
     },
     {
-      "date": "29.11.2026 – ABGESAGT",
+      "date": "01.12.2026, 17:00 Uhr",
       "place": "Spitz",
-      "title": "Schlossadvent",
-      "note": "Offizielle Absage.",
-      "url": "https://www.spitz-wachau.com/veranstaltungskalender"
+      "title": "Adventfenster",
+      "note": "Tourismusinformation.",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx"
     },
     {
-      "date": "29.11.2026",
+      "date": "03.12.2026, 16:30–18:00 Uhr",
+      "place": "Spitz",
+      "title": "Nikolausfeier und Schifferlsetzen",
+      "note": "Pfarrkirche.",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx"
+    },
+    {
+      "date": "04.–06.12.2026, ab 17 Uhr",
+      "place": "Aggsbach Markt",
+      "title": "Glühweinstände im Advent",
+      "note": "Laut Gemeinde geplant.",
+      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
+    },
+    {
+      "date": "04.12.2026, 16:30 Uhr",
+      "place": "Wösendorf",
+      "title": "Glühweinstand der Landjugend",
+      "note": "Marktplatz.",
+      "url": "https://weissenkirchen.va.vdbnoe.gugler.at/list"
+    },
+    {
+      "date": "04.–08.12. und 11.–13.12.2026",
       "place": "Dürnstein",
       "title": "Wachauer Advent",
-      "note": "Im Bahnkalender angekündigt; Veranstalterseite derzeit nicht erreichbar, Öffnungszeiten vor Besuch prüfen.",
-      "url": "https://www.wachaubahn.at/fahrplan-advent"
-    },
-    {
-      "date": "01.12.2026",
-      "place": "Spitz",
-      "title": "Adventfensterkalender",
-      "note": "Laut Tourismuskalender.",
-      "url": "https://www.spitz-wachau.com/veranstaltungskalender"
+      "note": "Öffnungszeiten und Eintritt beim Veranstalter prüfen.",
+      "url": "https://wachauer-advent.eu/besucher/"
     }
   ],
   "heurigen": [
     {
       "name": "Weinterrasse Kropf",
       "place": "Weißenkirchen",
-      "period": "27.11.–13.12.2026 laut Kalender",
-      "hours": "Ab 14 Uhr laut Tagesübersicht",
-      "url": "https://heurigenkalender.niederoesterreich.at/Gemeinde/31351/Weienkirchen-in-der-wachau"
-    },
-    {
-      "name": "Familie Weixelbaum",
-      "place": "Weißenkirchen",
-      "period": "Bis 29.11.2026",
-      "hours": "Ab 15 Uhr laut Tagesübersicht",
-      "url": "https://heurigenkalender.niederoesterreich.at/Gemeinde/31351/Weienkirchen-in-der-wachau"
+      "period": "27.11.–13.12.2026",
+      "hours": "Ab 14 Uhr, Mittwoch Ruhetag; laut Betrieb",
+      "url": "https://www.weinbau-kropf.at/",
+      "phone": "+43 664 4705577"
     },
     {
       "name": "Weingartlerei Denk Petra",
       "place": "Wösendorf",
       "period": "26.11.–08.12.2026",
-      "hours": "Ab 15 Uhr laut Tagesübersicht",
+      "hours": "Aussteckzeitraum bestätigt; Tagesöffnungszeit bitte direkt prüfen.",
       "url": "https://heurigenkalender.niederoesterreich.at/Gemeinde/31351/Weienkirchen-in-der-wachau"
-    },
-    {
-      "name": "Alter Klosterkeller",
-      "place": "Dürnstein",
-      "period": "Bis 31.12.2026 laut Wachau Inside",
-      "hours": "Ab 11:30 Uhr",
-      "url": "https://wachauinside.at/heurigenkalender/"
     }
   ],
   "openingSoon": [],
-  "piaTip": "Heute um 16 Uhr zum Ausschank der Dorffreunde in Aggsbach.",
+  "piaTip": "Für den nächsten Adventausflug schon jetzt die Termine in Dürnstein, Spitz und Aggsbach vormerken.",
   "goodToKnow": [
-    "Quellen am 29.11. geprüft; keine telefonische Live-Bestätigung.",
-    "Liste nicht vollständig. Emmersdorfer Veranstaltungsseite und Dürnsteiner Veranstalterseite nicht erreichbar.",
-    "Wetter weiterhin live."
+    "Quellenprüfung am 30.11.2026 anhand Gemeinde-, Veranstalter- und Tourismusangaben; keine telefonische Live-Bestätigung.",
+    "Liste nicht vollständig; weitere Öffnungen und Sperren nicht abschließend geprüft.",
+    "Wetter wird weiterhin live geladen."
   ]
 }
