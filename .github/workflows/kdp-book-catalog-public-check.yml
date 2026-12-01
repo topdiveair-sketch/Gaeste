@@ -26,6 +26,11 @@ jobs:
           python3 - <<'PY'
           import json
           from pathlib import Path
+          from urllib.parse import urlsplit
+
+          approved_direct_sale = 'direktkauf_aktiv_unvollstaendig_geprueft'
+          sale_statuses = {approved_direct_sale, 'pilot_sale_active', 'live_verified'}
+
           data = json.loads(Path('prem-digital-katalog.json').read_text(encoding='utf-8'))
           page = Path('prem-digital-editionen.html').read_text(encoding='utf-8')
           terms = Path('digitalbuch-kaufhinweise.html').read_text(encoding='utf-8')
@@ -41,20 +46,34 @@ jobs:
               item = items[key]
               assert item['price_eur'] == 9.9, f'Wrong price for {key}'
               assert item['access_terms']['minimum_months_from_purchase'] == 24, f'Wrong term for {key}'
-              if item['status'] in ('live_verified', 'pilot_sale_active'):
-                  assert (item.get('buy_url') or '').startswith('https://'), f'Active offer missing HTTPS link: {key}'
-                  if item['status'] == 'pilot_sale_active':
-                      pilot = item.get('pilot_launch') or {}
-                      assert pilot.get('owner_authorized_open_release') is True or (pilot.get('sale_limit') or 0) > 0, f'Pilot offer missing limit or owner approval: {key}'
-                      test = item.get('checkout_test') or {}
-                      assert isinstance(test.get('paid_charge_tested'), bool), f'Paid test state missing: {key}'
-                      if test['paid_charge_tested']:
-                          assert test.get('paid_test_amount_eur') == 9.9, f'Paid test amount not recorded: {key}'
-                          assert test.get('stripe_receipt_received') is True, f'Paid test receipt not confirmed: {key}'
-                      if test.get('live_verified') is True:
-                          assert test.get('all_chapters_access_verified') is True, f'Live status without buyer chapter access: {key}'
-              else:
-                  assert not item.get('buy_url'), f'Unverified offer linked: {key}'
+              status = item['status']
+              if status not in sale_statuses:
+                  assert not item.get('buy_url'), f'Offer without an active sale status linked: {key}'
+                  continue
+
+              buy_url = item.get('buy_url')
+              assert isinstance(buy_url, str) and buy_url.startswith('https://'), f'Active offer missing HTTPS link: {key}'
+              checkout_url = urlsplit(buy_url)
+              assert checkout_url.hostname and checkout_url.username is None, f'Invalid checkout URL: {key}'
+
+              pilot = item.get('pilot_launch') or {}
+              if status == approved_direct_sale:
+                  assert pilot.get('owner_authorized_open_release') is True, f'Direct sale missing owner approval: {key}'
+              if status == 'pilot_sale_active':
+                  assert pilot.get('owner_authorized_open_release') is True or (pilot.get('sale_limit') or 0) > 0, f'Pilot offer missing limit or owner approval: {key}'
+
+              test = item.get('checkout_test') or {}
+              assert isinstance(test.get('paid_charge_tested'), bool), f'Paid test state missing: {key}'
+              if test['paid_charge_tested']:
+                  assert test.get('paid_test_amount_eur') == item['price_eur'], f'Paid test amount not recorded: {key}'
+                  assert test.get('stripe_receipt_received') is True, f'Paid test receipt not confirmed: {key}'
+
+              if status == 'live_verified' or test.get('live_verified') is True:
+                  assert status != approved_direct_sale, f'Incomplete status conflicts with live verification: {key}'
+                  assert test['paid_charge_tested'], f'Live status without a verified paid order: {key}'
+                  assert test.get('access_email_received') is True or test.get('new_paid_access_email_received') is True, f'Live status without buyer access email: {key}'
+                  assert test.get('account_login_verified') is True or test.get('member_login_verified') is True, f'Live status without buyer login: {key}'
+                  assert test.get('all_chapters_access_verified') is True, f'Live status without buyer chapter access: {key}'
           print('OK: catalog, two own e-books, legal links, 24-month promise and product safety')
           PY
       - name: Verify current public legal and catalog pages
