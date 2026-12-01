@@ -20,13 +20,28 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "windis-radar.json"
 SOURCE = "https://raw.githubusercontent.com/topdiveair-sketch/windi-chronik/main/data/windis-books.json"
 UA = "Mozilla/5.0 (compatible; WindisRetailAudit/1.0; +https://topdiveair-sketch.github.io/Gaeste/windis-buch-radar.html)"
-# This edition is known from the public Amazon product page. Its ISBN is not
-# inferred from the other editions and must not be mixed with epubli listings.
-EXTRA = [{
-    "band": 15, "title": "Die wilden Windis auf dem Dürnsteiner Weihnachtsmarkt",
-    "isbn": "9798274948708", "authors": "Pia Ordelia, Johann Prem",
-    "retailers": [{"dealer": "Amazon.de", "url": "https://www.amazon.de/dp/B0G2RYG75Y"}]
-}]
+# Confirmed editions still absent from the source catalog. Use a separate ISBN
+# and product URL for each edition, including both editions of volume 15.
+EXTRA = [
+    {
+        "band": 13, "title": "Die wilden Wachauer Windis – Mit Sissi Spitzmaus durch Regensburg",
+        "isbn": "9783565880157", "authors": "Johann Prem",
+        "retailers": [
+            {"dealer": "Morawa", "url": "https://www.morawa.at/detail/ISBN-9783565880157/Prem-Johann/Die-Wilden-Wachauer-Windis---Mit-Sissi-Spitzmaus-durch-Regensburg"},
+            {"dealer": "AbeBooks", "url": "https://www.abebooks.com/products/isbn/9783565880157"},
+        ],
+    },
+    {
+        "band": 15, "title": "Die wilden Windis auf dem Dürnsteiner Weihnachtsmarkt",
+        "isbn": "9798274948708", "authors": "Pia Ordelia, Johann Prem",
+        "retailers": [{"dealer": "Amazon.de", "url": "https://www.amazon.de/dp/B0G2RYG75Y"}],
+    },
+    {
+        "band": 15, "title": "Die wilden Wachauer Windis auf dem Dürnsteiner Weihnachtsmarkt",
+        "isbn": "9783565882816", "authors": "Johann Prem",
+        "retailers": [{"dealer": "epubli", "url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816"}],
+    },
+]
 # Search links are NOT evidence of availability; merely convenient manual discovery.
 SEARCH_SHOPS = {
     "Amazon.de": "https://www.amazon.de/s?k=",
@@ -154,19 +169,21 @@ def inspect(book, retailer):
     return base
 
 def clean_books(raw):
-    items = []
+    items = {}
     for book in raw.get("books", []) + EXTRA:
         identifier = str(book.get("isbn") or "").strip()
         if not identifier or not book.get("title"):
             continue
-        retailers = []
-        for e in book.get("retailers", []):
-            if e.get("url", "").startswith("https://"):
-                retailers.append({"dealer": e.get("dealer") or "Unbekannt", "url": e["url"]})
-        items.append({"id": identifier, "isbn": identifier, "band": book.get("band"),
-                      "title": book["title"], "authors": book.get("authors") or "",
-                      "retailers": retailers})
-    return items
+        item = items.setdefault(identifier, {
+            "id": identifier, "isbn": identifier, "band": book.get("band"),
+            "title": book["title"], "authors": book.get("authors") or "", "retailers": [],
+        })
+        for retailer in book.get("retailers", []):
+            url = retailer.get("url", "")
+            dealer_link = {"dealer": retailer.get("dealer") or "Unbekannt", "url": url}
+            if url.startswith("https://") and dealer_link not in item["retailers"]:
+                item["retailers"].append(dealer_link)
+    return list(items.values())
 
 def build(previous, feed, checker=inspect, now=None):
     moment = now or today()
