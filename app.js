@@ -491,7 +491,7 @@ function setupFoodNotice(){
 Wir möchten für unseren Aufenthalt bei euch eine Jausenplatte vorbestellen.
 
 🥨 Eure Jausenplatte für 2 Personen
-💶 29,90 € je Jausenplatte für 2 Personen
+💶 29,80 € je Jausenplatte für 2 Personen
 🕒 Ankunft: _____ Uhr
 👥 Personen: _____
 🧀 Wünsche/Unverträglichkeiten: _____
