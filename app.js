@@ -27,20 +27,47 @@ function safeUrl(value){try{const url=new URL(value,location.href);return ["http
 function newspaperLink(url,label){return `<a href="${safeUrl(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}</a>`}
 function newspaperList(items,renderer,emptyText){return items?.length?items.map(renderer).join(""):`<p class="newspaper-empty">${escapeHtml(emptyText)}</p>`}
 
+let loadedNewspaperDate="";
+async function fetchDailyEdition(){
+ const today=wachauDate();
+ let latest=null;
+ // GitHub Actions commits do not automatically rebuild GitHub Pages.
+ // Read the public source if Pages is stale or unreachable.
+ for(const url of ["tratsch-und-glatsch.json","https://raw.githubusercontent.com/topdiveair-sketch/Gaeste/main/tratsch-und-glatsch.json"]){
+  try{
+   const controller=new AbortController();
+   const timer=setTimeout(()=>controller.abort(),12000);
+   let edition;
+   try{
+    const response=await fetch(`${url}?t=${Date.now()}`,{cache:"no-store",signal:controller.signal});
+    if(!response.ok)throw new Error("Ausgabe nicht erreichbar");
+    edition=await response.json();
+   }finally{clearTimeout(timer)}
+   if(!/^\d{4}-\d{2}-\d{2}$/.test(edition?.editionDate)||edition.editionDate>today)throw new Error("Ungültiges Ausgabedatum");
+   for(const key of ["important","outdoor","events","heurigen","openingSoon","goodToKnow"]){
+    if(!Array.isArray(edition[key]))throw new Error("Ungültige Ausgabe");
+   }
+   if(!latest||edition.editionDate>latest.editionDate)latest=edition;
+   if(latest.editionDate===today)return latest;
+  }catch(_error){}
+ }
+ if(!latest)throw new Error("Ausgabe nicht erreichbar");
+ return latest;
+}
+
 async function loadDailyNewspaper(force=false){
  const status=document.getElementById("newspaperStatus"),content=document.getElementById("newspaperContent");
  if(!status||!content)return;
  status.textContent="Pia sammelt die aktuelle Ausgabe …";
  try{
-  const response=await fetch(`tratsch-und-glatsch.json${force?`?t=${Date.now()}`:""}`,{cache:"no-store"});
-  if(!response.ok)throw new Error("Ausgabe nicht erreichbar");
-  const edition=await response.json();
+  const edition=await fetchDailyEdition();
+  loadedNewspaperDate=edition.editionDate;
   document.getElementById("newspaperStand").textContent=`Ausgabe: ${edition.editionLabel||edition.editionDate||"Stand nicht angegeben"}`;
   document.getElementById("newspaperIntro").textContent=edition.intro||"Pias Tagesüberblick für das Wachauer Nordufer.";
   const viennaToday = wachauDate();
   const editionFresh = edition.editionDate === viennaToday;
   status.textContent = editionFresh
-    ? "Heutige redaktionelle Ausgabe geladen · Wetter wird live aktualisiert"
+    ? (edition.updateMethod==="official-source-backup"?"Heutige automatisch geprüfte Ausgabe geladen · Wetter wird live aktualisiert":"Heutige redaktionelle Ausgabe geladen · Wetter wird live aktualisiert")
     : `⚠️ Ausgabe nicht aktuell (${edition.editionLabel||edition.editionDate||"ohne Datum"}). Wetter ist live, redaktionelle Inhalte bitte nicht als heutigen Stand verwenden.`;
   content.removeAttribute("data-guest-compact");
   content.innerHTML=`
@@ -275,9 +302,7 @@ async function renderHeurigen(){
  box.textContent="Heurigen-Einträge werden geladen …";
  if(status)status.textContent="";
  try{
-  const response=await fetch("tratsch-und-glatsch.json",{cache:"no-store"});
-  if(!response.ok)throw new Error("Ausgabe nicht erreichbar");
-  const edition=await response.json();
+  const edition=await fetchDailyEdition();
   if(request!==heurigenRequestSequence)return;
   const editionDate=edition.editionDate||"";
   if(status)status.textContent="Ausgabestand: "+escapeHtml(edition.editionLabel||editionDate||"unbekannt")+". Tagesdaten nur am ausgewiesenen Tag gültig.";
@@ -321,6 +346,8 @@ function runAppCheck(){
  "<div class='tip-grid'>"+checks.map(c=>`<article class="${c[1]?"check-ok":"check-bad"}"><h3>${c[1]?"✅":"❌"} ${c[0]}</h3><p>${c[2]}</p></article>`).join("")+"</div>";
 }
 document.addEventListener("DOMContentLoaded",()=>{updateSmartWifi();loadDailyNewspaper();loadWeather();showMorning("wander");showFidelRoute();renderMaps();showGloria("rad");setHeurigenDate("today")});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&loadedNewspaperDate!==wachauDate())loadDailyNewspaper(true)});
+window.addEventListener("pageshow",event=>{if(event.persisted&&loadedNewspaperDate!==wachauDate())loadDailyNewspaper(true)});
 
 function secureExternalLinks(root=document){
  root.querySelectorAll?.('a[target="_blank"]').forEach(link=>{

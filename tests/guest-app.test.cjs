@@ -112,6 +112,45 @@ test('yesterday weather is not presented as today when the network fails', async
   assert.match(box.innerHTML, /Wetter vorübergehend nicht verfügbar/);
 });
 
+function editionFor(date) {
+  return { editionDate: date, important: [], outdoor: [], events: [], heurigen: [], openingSoon: [], goodToKnow: [] };
+}
+
+test('newspaper uses the newer public source when Pages still has yesterday', async () => {
+  const requests = [];
+  const a = app({ fetch: async url => {
+    requests.push(url);
+    return { ok: true, json: async () => editionFor(url.startsWith('https:') ? '2026-12-02' : '2026-12-01') };
+  } });
+  a.context.wachauDate = () => '2026-12-02';
+  assert.equal((await a.context.fetchDailyEdition()).editionDate, '2026-12-02');
+  assert.equal(requests.length, 2);
+  assert.match(requests[1], /^https:\/\/raw\.githubusercontent\.com\/topdiveair-sketch\/Gaeste\/main\//);
+});
+
+test('newspaper keeps the stale warning when the public source fails or is dated in the future', async () => {
+  for (const raw of ['offline', '2026-12-03']) {
+    const a = app({ fetch: async url => {
+      if (url.startsWith('https:') && raw === 'offline') throw Error('offline');
+      return { ok: true, json: async () => editionFor(url.startsWith('https:') ? raw : '2026-12-01') };
+    } });
+    a.context.wachauDate = () => '2026-12-02';
+    assert.equal((await a.context.fetchDailyEdition()).editionDate, '2026-12-01');
+  }
+});
+
+test('newspaper recovers from a failed Pages request and rejects malformed data', async () => {
+  const a = app({ fetch: async url => {
+    if (!url.startsWith('https:')) throw Error('Pages offline');
+    return { ok: true, json: async () => editionFor('2026-12-02') };
+  } });
+  a.context.wachauDate = () => '2026-12-02';
+  assert.equal((await a.context.fetchDailyEdition()).editionDate, '2026-12-02');
+  const broken = app({ fetch: async () => ({ ok: true, json: async () => ({ editionDate: '2026-12-02' }) }) });
+  broken.context.wachauDate = () => '2026-12-02';
+  await assert.rejects(broken.context.fetchDailyEdition(), /Ausgabe nicht erreichbar/);
+});
+
 test('chronicle escapes attribute content, rejects unsafe photos and handles failed reads', async () => {
   const a = app(); a.context.crypto = { randomUUID: () => 'test' };
   let code = source('chronicle.js').replace(/\}\)\(\);\s*$/, 'globalThis.chronicleTest = { entryHtml, loadPublished, openLinkedEntry };})();');

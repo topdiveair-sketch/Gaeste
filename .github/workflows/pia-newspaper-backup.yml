@@ -1,0 +1,63 @@
+name: Pias Gaestezeitung - Quellenpruefung und Absicherung
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pia-newspaper-backup.yml'
+      - 'scripts/update-pia-newspaper.py'
+      - 'tests/test_pia_newspaper.py'
+  workflow_dispatch:
+  schedule:
+    # UTC, with a Vienna-time guard below: 06:17 and 07:17 in both seasons.
+    - cron: '17 4,5,6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pia-newspaper-backup
+  cancel-in-progress: false
+
+jobs:
+  newspaper:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check dates, source failures and rest days
+        run: python -m unittest discover -s tests -p test_pia_newspaper.py -v
+      - name: Check official sources and update a missing edition
+        env:
+          RUN_EVENT: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          from datetime import datetime
+          import os
+          import subprocess
+          from zoneinfo import ZoneInfo
+          hour = datetime.now(ZoneInfo('Europe/Vienna')).hour
+          if os.environ['RUN_EVENT'] != 'schedule' or 6 <= hour < 8:
+              subprocess.run(['python', 'scripts/update-pia-newspaper.py'], check=True)
+          else:
+              print('Outside the Vienna morning retry window.')
+          PY
+      - name: Publish only the verified newspaper file
+        run: |
+          if git diff --quiet -- tratsch-und-glatsch.json; then
+            echo 'No newspaper change required.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tratsch-und-glatsch.json
+          git commit -m 'Publish source-checked Pia newspaper backup'
+          # A concurrent editorial update wins: never force or rebase over it.
+          git push origin HEAD:main
+          # The app reads the public raw file when Pages still has yesterday.
