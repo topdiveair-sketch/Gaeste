@@ -699,7 +699,9 @@
       "subcategory": "Tiere & Alltag",
       "isbn": "9783565264742",
       "series": "Sachbücher",
-      "buy_url": null
+      "buy_url": null,
+      "cover_url": "images/ebooks/auslandshund.jpg",
+      "cover_alt": "Originalcover der ISBN 9783565264742: Gerettet. Überfordert. Verantwortlich."
     },
     {
       "id": "bestand-gerettet-ueberfordert-verantwortlich",
@@ -723,7 +725,9 @@
       "isbn": "9783565315086",
       "subcategory": "Kinderabenteuer / Tiergeschichten",
       "teaser": "Ein Wachauer Windis-Abenteuer in Krems. Die Ausgabe und Bezugsdaten stehen im aktuellen Bücher-Gesamtverzeichnis.",
-      "epubli_url": "https://www.epubli.com/shop/das-geheimnis-der-stadt-krems-band-7-9783565315086"
+      "epubli_url": "https://www.epubli.com/shop/das-geheimnis-der-stadt-krems-band-7-9783565315086",
+      "cover_url": "images/ebooks/windis-krems-band-7.jpg",
+      "cover_alt": "Originalcover: Die wilden Wachauer Windis – Zeitreise durch Krems, Band 7"
     }
   ]
 }
