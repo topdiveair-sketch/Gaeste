@@ -76,11 +76,11 @@ test('arrival details and snack price agree with the visible offer', () => {
   a.element('snackBoard', offer[1]);
   const wa = a.element('arrivalWhatsApp'); a.element('arrivalSms');
   a.context.updateArrivalLinks(); const text = new URL(wa.href).searchParams.get('text');
-  assert.match(text, /16:30/); assert.match(text, /Glutenfrei & vegetarisch/); assert.match(text, /29,90 €/);
+  assert.match(text, /16:30/); assert.match(text, /Glutenfrei & vegetarisch/); assert.match(text, /29,80 €/);
   a.element('foodDayNotice'); const snack = a.element('snackWhatsApp'); a.context.setupFoodNotice();
-  assert.match(new URL(snack.href).searchParams.get('text'), /29,90 €/);
-  assert.match(offer[1], /29,90 € je Jausenplatte/);
-  assert.match(source('index.html'), /29,90 € je Jausenplatte für 2 Personen/);
+  assert.match(new URL(snack.href).searchParams.get('text'), /29,80 €/);
+  assert.match(offer[1], /29,80 € je Jausenplatte/);
+  assert.match(source('index.html'), /29,80 € je Jausenplatte für 2 Personen/);
 });
 
 test('Wachau dates use Austria across midnight, year changes and DST', () => {
