@@ -458,7 +458,9 @@ function makeBook(b){
  if(typeof b.cover_kind==='string'){
   card.append(makeEl('p','art-note',b.id==='windis'?'Reihenbild: Cover von Band 1':'Produktmotiv: kein eigenes Buchcover'));
  }
- card.append(makeEl('h3','',b.title),makeEl('p','meta',[b.subtitle,b.edition,b.author].filter(Boolean).join(' · ')));
+ const volumeLabel=b.series_volume?'Band '+b.series_volume:'';
+ const volumeMeta=b.title.endsWith(volumeLabel)?'':volumeLabel;
+ card.append(makeEl('h3','',b.title),makeEl('p','meta',[volumeMeta,b.subtitle,b.edition,b.author].filter(Boolean).join(' · ')));
  if(b.subcategory)card.append(makeEl('div','subgenre',b.subcategory));
  if(typeof b.teaser==='string'&&b.teaser.trim())card.append(makeEl('p','teaser',b.teaser));
  if(b.epubli_price_eur===undefined && b.price_eur!==undefined && b.price_eur!==null && (b.id==='45-jahre' || !['live_verified','direktkauf_aktiv_unvollstaendig_geprueft'].includes(b.status))){
@@ -549,7 +551,12 @@ fetch('./prem-digital-katalog.json',{cache:'no-store'})
       host.append(heading);
     }
     for(const c of cats){
-      const inCat=remaining.filter(b=>b.category===c.id).sort((a,b)=>a.title.localeCompare(b.title,'de',{sensitivity:'base',numeric:true}));
+      const inCat=remaining.filter(b=>b.category===c.id).sort((a,b)=>{
+        const volumeOrder=c.id==='kinderbuecher'
+          ? (a.series_volume??Infinity)-(b.series_volume??Infinity)
+          : 0;
+        return volumeOrder||a.title.localeCompare(b.title,'de',{sensitivity:'base',numeric:true});
+      });
       if(!inCat.length)continue;
       const s=makeEl('section');s.id=c.id;
       const sub=Array.isArray(c.subcategories)?c.subcategories.join(' · '):'';
