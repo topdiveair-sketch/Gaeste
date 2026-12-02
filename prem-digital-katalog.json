@@ -678,7 +678,9 @@
       "status": "katalog_erfasst_verkauf_nicht_geprueft",
       "isbn": "9798245455211",
       "series": "REALITÄT statt PROSPEKT",
-      "buy_url": null
+      "buy_url": null,
+      "cover_url": "images/ebooks/rente-in-ungarn-cover.webp",
+      "cover_alt": "Buchcover: Rente in Ungarn – Was dir niemand sagt"
     },
     {
       "id": "bestand-leben-unter-druck",
@@ -688,7 +690,9 @@
       "status": "katalog_erfasst_verkauf_nicht_geprueft",
       "isbn": "9798261841241",
       "series": "REALITÄT statt PROSPEKT",
-      "buy_url": null
+      "buy_url": null,
+      "cover_url": "images/ebooks/leben-unter-druck-cover.webp",
+      "cover_alt": "Buchcover: Leben unter Druck"
     },
     {
       "id": "bestand-auslandshund",
@@ -712,7 +716,9 @@
       "subcategory": "Tiere & Verantwortung",
       "isbn": "9798248937806",
       "series": "Sachbücher",
-      "buy_url": null
+      "buy_url": null,
+      "cover_url": "images/ebooks/gerettet-ueberfordert-verantwortlich-cover.webp",
+      "cover_alt": "Buchcover: Gerettet. Überfordert. Verantwortlich."
     },
     {
       "id": "windis-stadt-krems-band-7",
