@@ -461,7 +461,7 @@ function makeBook(b){
  card.append(makeEl('h3','',b.title),makeEl('p','meta',[b.subtitle,b.edition,b.author].filter(Boolean).join(' · ')));
  if(b.subcategory)card.append(makeEl('div','subgenre',b.subcategory));
  if(typeof b.teaser==='string'&&b.teaser.trim())card.append(makeEl('p','teaser',b.teaser));
- if(b.price_eur!==undefined && b.price_eur!==null && (b.id==='45-jahre' || !['live_verified','direktkauf_aktiv_unvollstaendig_geprueft'].includes(b.status))){
+ if(b.epubli_price_eur===undefined && b.price_eur!==undefined && b.price_eur!==null && (b.id==='45-jahre' || !['live_verified','direktkauf_aktiv_unvollstaendig_geprueft'].includes(b.status))){
   const p=makeEl('p','preview-price',Number(b.price_eur).toLocaleString('de-AT',{style:'currency',currency:'EUR'}));
   card.append(p);
  }
@@ -499,11 +499,23 @@ function makeBook(b){
    salesPage.href=b.id==='ungarn-2027'?'ungarn-2027-digitalbuch.html':'griechenland-2027-digitalbuch.html';
    card.append(salesPage);
  }
- if(b.id==='windis-duernsteiner-weihnachtsmarkt-hardcover-9783565882816'){
-   const print=makeEl('a','buy epubli-print-buy','Hardcover bei epubli ansehen · 29,90 €');
-   print.href='https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816';print.target='_blank';print.rel='noopener noreferrer';card.append(print);
+ if(typeof b.epubli_url==='string'){
+   try{
+    const url=new URL(b.epubli_url);
+    if(url.origin==='https://www.epubli.com'&&url.pathname.startsWith('/shop/')&&!url.username&&!url.password){
+      const label=b.edition?.startsWith('Hardcover')?'Hardcover bei epubli ansehen':'Gedruckte Ausgabe bei epubli ansehen';
+      const price=Number.isFinite(b.epubli_price_eur)&&b.epubli_price_eur>0
+        ? ' · '+b.epubli_price_eur.toLocaleString('de-AT',{style:'currency',currency:'EUR'})
+        : '';
+      if(b.epubli_edition)card.append(makeEl('p','meta',b.epubli_edition));
+      const link=makeEl('a','buy epubli-print-buy',label+price);
+      link.href=url.href;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      card.append(link);
+    }
+   }catch(_){}
  }
- if(typeof b.epubli_url==='string'){try{const u=new URL(b.epubli_url);if(u.origin==='https://www.epubli.com'&&u.pathname.startsWith('/shop/')){const a=makeEl('a','buy epubli-print-buy','Gedruckte Ausgabe bei epubli ansehen');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';card.append(a);}}catch(_){}}
  if(isSafeBuyLink(b)){
    const label = b.id==='45-jahre' ? 'Roman für 9,90 € direkt kaufen' : (b.id==='bestand-leben-unter-der-sonne-balis'?'Bali':b.id==='ungarn-2027'?'Ungarn':b.id==='bestand-auswandern-bulgarien'?'Bulgarien':'Griechenland')+' für 9,90 € direkt kaufen';
    const a=makeEl('a','buy',label);a.href=b.buy_url;a.target='_blank';a.rel='noopener noreferrer';card.append(a);

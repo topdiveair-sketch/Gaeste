@@ -317,7 +317,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0g888wywd.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die wilden Wachauer Windis – Vom Wind Spaniens zum Zuhause in der Wachau",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/vom-wind-spaniens-zum-zuhause-in-der-wachau-band-1-9783565263479",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-die-windis-und-das-geheimnis-der-ruine-aggstein",
@@ -330,7 +332,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0fz9wbvx5.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die Windis & das Geheimnis der Ruine Aggstein",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/das-geheimnis-der-ruine-aggstein-band-9-9783565248179",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-die-wilden-windis-und-das-geheimnis-von-durnstein",
@@ -343,7 +347,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0g1jv4k48.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die wilden Windis & das Geheimnis von Dürnstein",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/das-geheimnis-von-duernstein-band-8-9783565247875",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-achtung-gleise",
@@ -356,7 +362,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gf2lctww.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die Wilden Wachauer Windis – Achtung Gleise!",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/achtung-gleise-band-6-9783565245024",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-abenteuer-mit-der-schnaufi-bahn",
@@ -369,7 +377,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0g2c4fbtc.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die wilden Wachauer Windis – Abenteuer mit der Schnaufi-Bahn",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/abenteuer-mit-der-schnaufi-bahn-band-5-9783565244430",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-warum-pia-vier-pfoten-hat-und-nicht-zwolf",
@@ -382,7 +392,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gd14jwyj.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Warum Pia vier Pfoten hat & nicht zwölf",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/warum-pia-4-pfoten-hat-nicht-12-obwohl-sie-sehr-genau-gezaehlt-hat-9783565243259",
+      "epubli_price_eur": 15.95
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-und-der-marillenknodel-fall",
@@ -395,7 +407,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gdvbrxv7.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die Wilden Wachauer Windis & Der Marillenknödel-Fall",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/der-marillenknoedel-fall-band-3-9783565241750",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-und-das-geheimnis-am-bach",
@@ -408,7 +422,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/windis-geheimnis-am-bach.jpg",
       "cover_alt": "Originalcover: Die Wilden Wachauer Windis & Das Geheimnis am Bach",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/das-geheimnis-am-bach-band-2-9783565232116",
+      "epubli_price_eur": 10.99
     },
     {
       "id": "bestand-abenteuer-am-welterbesteig-die-wilden-wachauer-windis",
@@ -421,7 +437,10 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gm6nj2pk.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Abenteuer am Welterbesteig – Die Wilden Wachauer Windis",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/abenteuer-am-welterbesteig-band-17-9783565245147",
+      "epubli_price_eur": 19.99,
+      "epubli_edition": "Bei epubli als reguläres Softcover erhältlich"
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-geheimnisse-des-dunkelsteinerwaldes",
@@ -434,7 +453,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gc543x8j.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die wilden Wachauer Windis – Geheimnisse des Dunkelsteinerwaldes",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/geheimnisse-des-dunkelsteinerwaldes-band-10-9783565248667",
+      "epubli_price_eur": 15.99
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-in-regensburg",
@@ -447,7 +468,10 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gc613b6t.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die wilden Wachauer Windis in Regensburg",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-mit-sissi-spitzmaus-durch-regensburg-9783565880157",
+      "epubli_price_eur": 19.9,
+      "epubli_edition": "epubli-Ausgabe: Mit Sissi Spitzmaus durch Regensburg"
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-und-dem-spatz-vom-rathausplatz-in-wien",
@@ -460,7 +484,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0g6svnhmx.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die Wilden Wachauer Windis & dem Spatz vom Rathausplatz in Wien",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/dem-spatz-vom-rathausplatz-in-wien-band-11-9783565334537",
+      "epubli_price_eur": 19.9
     },
     {
       "id": "windis-duernsteiner-weihnachtsmarkt-hardcover-9783565882816",
@@ -477,7 +503,9 @@
       "cover_url": "images/ebooks/windis-duernsteiner-weihnachtsmarkt.jpg",
       "cover_alt": "Originalcover: Die wilden Wachauer Windis auf dem Dürnsteiner Weihnachtsmarkt",
       "teaser": "Ein liebevoll gestaltetes Weihnachtsabenteuer aus der Wachau – als gebundene Ausgabe zum Vorlesen, Verschenken und Aufbewahren.",
-      "buy_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816"
+      "buy_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816",
+      "epubli_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816",
+      "epubli_price_eur": 29.9
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-in-pressburg-bratislava",
@@ -490,7 +518,9 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0g539rhkh.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die Wilden Wachauer Windis in Pressburg / Bratislava",
-      "buy_url": null
+      "buy_url": null,
+      "epubli_url": "https://www.epubli.com/shop/stadzfuehrer-pressburg-bratislava-band-12-9783565334568",
+      "epubli_price_eur": 19.9
     },
     {
       "id": "bestand-die-wilden-windis-auf-geisterwanderung-zu-nittenau",
@@ -733,7 +763,8 @@
       "teaser": "Ein Wachauer Windis-Abenteuer in Krems. Die Ausgabe und Bezugsdaten stehen im aktuellen Bücher-Gesamtverzeichnis.",
       "epubli_url": "https://www.epubli.com/shop/das-geheimnis-der-stadt-krems-band-7-9783565315086",
       "cover_url": "images/ebooks/windis-krems-band-7.jpg",
-      "cover_alt": "Originalcover: Die wilden Wachauer Windis – Zeitreise durch Krems, Band 7"
+      "cover_alt": "Originalcover: Die wilden Wachauer Windis – Zeitreise durch Krems, Band 7",
+      "epubli_price_eur": 16
     }
   ]
 }
