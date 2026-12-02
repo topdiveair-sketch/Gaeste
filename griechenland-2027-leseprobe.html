@@ -44,10 +44,11 @@ h1{font:700 clamp(30px,4vw,50px)/1.13 Georgia,serif;margin:8px 0 12px}.subtitle{
 @media(max-width:850px){.hero{grid-template-columns:150px minmax(0,1fr);gap:25px}.cover{max-width:150px}.content-area{grid-template-columns:1fr}.toc{position:static;max-height:none}.toc h2{display:none}.toc .buttons{display:none}.mobile-toc{display:block;width:100%;padding:10px;border:1px solid #b6cfdd;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}.lockednav{display:none}}
 @media(max-width:550px){.hero{grid-template-columns:1fr;gap:17px;padding:20px 0 28px}.cover{max-width:176px;justify-self:center}.hero h1{font-size:33px}.subtitle{font-size:16px}.chips{display:flex}.plate{padding:20px 17px}.reader-text{line-height:1.7}.controls{display:flex;flex-direction:column}.controls button{width:100%}.content-area{margin-top:12px}}
 @media print{body:before{content:'Die Leseprobe ist für die persönliche Online-Lektüre vorgesehen.';position:fixed;top:10px;left:10px;font-size:12px}}
- .tools-link a{display:inline-block;background:#fff;color:#0a446e;font-weight:800;border-radius:10px;padding:11px 14px;text-decoration:none;margin-top:9px}.tools-link a:focus-visible{outline:3px solid #efc47c}\n</style></head>
+ .tools-link a{display:inline-block;background:#fff;color:#0a446e;font-weight:800;border-radius:10px;padding:11px 14px;text-decoration:none;margin-top:9px}.tools-link a:focus-visible{outline:3px solid #efc47c}\n</style><link rel="stylesheet" href="book-actions.css">
+</head>
 <body>
 <header class="mast">
-<div class="brand"><b>Unabhängige Digitalbücher</b><a href="prem-digital-editionen.html">Weitere Bücher entdecken</a></div>
+<div class="brand"><b>Unabhängige Digitalbücher</b><a href="prem-digital-editionen.html" class="book-action">Weitere Bücher entdecken</a></div>
 <div class="hero">
 <img class="cover" src="images/ebooks/griechenland-2027.jpg" width="1080" height="1080" alt="Cover: Auswandern nach Griechenland – Digital Edition 2027" fetchpriority="high">
 <div><div class="eyebrow">Kostenlose Online-Leseprobe · Ausgabe 2027</div>
@@ -56,8 +57,8 @@ h1{font:700 clamp(30px,4vw,50px)/1.13 Georgia,serif;margin:8px 0 12px}.subtitle{
 <p>Lies kostenlos das Vorwort, die Einleitung und <strong>Kapitel 1 und 2</strong>. Ab Kapitel 3 liest du nach dem Kauf im persönlichen Lesebereich weiter.</p>
 <div class="chips"><span class="chip">68 Kapitel im Gesamtbuch</span><span class="chip">Interaktiver Budgetrechner</span><span class="chip">Persönliche Checklisten</span></div>
 <div class="price">9,90 € <span>einmalig · Online-Leseausgabe · kein Abo</span></div>
-<p class="sample-actions"><a class="buy" href="griechenland-2027-digitalbuch.html#bestellen">Digitalbuch für 9,90 € ansehen &amp; kaufen</a></p>
-<p style="font-size:14px;color:#dcebf5">Du liest online im Browser. Kein PDF- oder EPUB-Download.</p><p class="tools-link"><a href="griechenland-2027-werkzeuge.html">Budgetrechner und 19-Punkte-Checkliste kostenlos ausprobieren</a></p>
+<p class="sample-actions"><a class="buy book-action" href="griechenland-2027-digitalbuch.html#bestellen">Digitalbuch für 9,90 € ansehen &amp; kaufen</a></p>
+<p style="font-size:14px;color:#dcebf5">Du liest online im Browser. Kein PDF- oder EPUB-Download.</p><p class="tools-link"><a href="griechenland-2027-werkzeuge.html" class="book-action">Budgetrechner und 19-Punkte-Checkliste kostenlos ausprobieren</a></p>
 <div class="eco">Digital lesen. Papier und Versand sparen.</div>
 </div></div>
 </header>
@@ -65,8 +66,8 @@ h1{font:700 clamp(30px,4vw,50px)/1.13 Georgia,serif;margin:8px 0 12px}.subtitle{
 <aside class="toc" aria-label="Leseproben-Inhaltsverzeichnis"><h2>Kostenlos probelesen</h2><select id="mobile-toc" class="mobile-toc" aria-label="Abschnitt auswählen"></select><div id="toc-buttons" class="buttons"></div><details class="lockednav"><summary>Weitere 66 Kapitel (nach Kauf)</summary><p>Die Kapitel 3–68 gehören zur gekauften Online-Ausgabe. Ihr Inhalt ist nicht Teil dieser kostenlosen Leseprobe.</p></details></aside>
 <main><section class="plate">
 <div class="topline" id="position"></div><h2 id="section-title"></h2><article class="reader-text" id="content"></article>
-<div class="controls"><button type="button" id="back">← Zurück</button><div class="right-actions"><button class="fontbtn" type="button" id="size-small" aria-label="Schrift verkleinern">A−</button><button class="fontbtn" type="button" id="size-big" aria-label="Schrift vergrößern">A+</button></div><button type="button" id="forward">Weiterlesen →</button></div>
-<div class="paygate" aria-label="Griechenland-Digitalbuch kaufen oder öffnen"><h3>Passt der Ratgeber zu dir?</h3><p>Die vollständige Online-Ausgabe kostet einmalig <strong>9,90 €</strong>. Du kannst hier weiter kostenlos probelesen oder die Buchbeschreibung und Kaufbedingungen ansehen.</p><p><a class="buy" href="griechenland-2027-digitalbuch.html#bestellen">Digitalbuch für 9,90 € ansehen &amp; kaufen</a></p><p><a href="https://topdiveair.systeme.io/school/course/prem-digital-lesebibliothek" rel="noopener noreferrer">Bereits gekauft? Persönliche Leserbibliothek öffnen</a></p></div>
+<div class="controls"><button type="button" id="back" class="book-action">← Zurück</button><div class="right-actions"><button class="fontbtn book-action" type="button" id="size-small" aria-label="Schrift verkleinern">A−</button><button class="fontbtn book-action" type="button" id="size-big" aria-label="Schrift vergrößern">A+</button></div><button type="button" id="forward" class="book-action">Weiterlesen →</button></div>
+<div class="paygate" aria-label="Griechenland-Digitalbuch kaufen oder öffnen"><h3>Passt der Ratgeber zu dir?</h3><p>Die vollständige Online-Ausgabe kostet einmalig <strong>9,90 €</strong>. Du kannst hier weiter kostenlos probelesen oder die Buchbeschreibung und Kaufbedingungen ansehen.</p><p><a class="buy book-action" href="griechenland-2027-digitalbuch.html#bestellen">Digitalbuch für 9,90 € ansehen &amp; kaufen</a></p><p><a href="https://topdiveair.systeme.io/school/course/prem-digital-lesebibliothek" rel="noopener noreferrer" class="book-action">Bereits gekauft? Persönliche Leserbibliothek öffnen</a></p></div>
 </section><p class="labelinfo">Die Leseprobe enthält ausschließlich die veröffentlichten Einstiegsabschnitte. Die Kapitel 3–68 und persönliche Werkzeuge werden erst im geschützten Bereich bereitgestellt. Stand der zugrunde liegenden Buchfassung: 1. November 2026; rechtliche Angaben bei konkreten Entscheidungen erneut prüfen.</p></main>
 </div>
 <footer class="bottom"><p><b>Direkt vom Autor lesen:</b> Die Digitalausgabe wird als persönlicher Online-Lesezugang angeboten. Es handelt sich nicht um einen PDF- oder EPUB-Download.</p><p><a href="prem-digital-editionen.html">Weitere Bücher entdecken</a> · <a href="https://topdiveair.systeme.io/school/course/prem-digital-lesebibliothek" rel="noopener noreferrer">Meine gekauften Digitalbücher öffnen</a></p><p><a href="https://www.diewildenwachauerwindis.at/impressum/" rel="noopener noreferrer">Impressum &amp; Kontakt</a> · <a href="datenschutz-digitalbuecher.html">Datenschutz Digitalbücher</a> · <a href="digitalbuch-kaufhinweise.html">Kaufhinweise und Rücktritt</a></p></footer>
@@ -95,7 +96,7 @@ function render(){
  if(locked){
   const box=document.createElement('div');box.className='paygate';
   box.innerHTML='<h3>Du möchtest wissen, wie es weitergeht?</h3><p>Die kostenlose Leseprobe endet nach Kapitel 2. Die vollständige Digital Edition mit 68 Kapiteln, Budgetrechner und Checklisten ist für <strong>9,90 € einmalig</strong> erhältlich – ohne Buchversand und ohne Abonnement.</p>';
-  const a=document.createElement('a');a.id='buy';a.className='buy';a.href='griechenland-2027-digitalbuch.html#bestellen';a.textContent='Buch für 9,90 € ansehen und kaufen';a.setAttribute('aria-label','Zur Buchvorstellung und anschließendem sicheren Bestellformular');
+  const a=document.createElement('a');a.id='buy';a.className='buy book-action';a.href='griechenland-2027-digitalbuch.html#bestellen';a.textContent='Buch für 9,90 € ansehen und kaufen';a.setAttribute('aria-label','Zur Buchvorstellung und anschließendem sicheren Bestellformular');
   const s=document.createElement('span');s.className='status';s.id='checkout-status';s.textContent='Die vollständige Ausgabe liest du online im Browser, ohne PDF- oder EPUB-Download. Preis, Zugang und Kaufbedingungen findest du vor der Bestellung auf der Verkaufsseite.';
   box.append(a,s);content.append(box);
  }else{ content.innerHTML=sections[ix].html; }
@@ -107,10 +108,10 @@ function render(){
 }
 function go(to){ix=Math.max(0,Math.min(MAX,to));render();document.querySelector('.plate').scrollIntoView({behavior:'instant',block:'start'});}
 for(let i=0;i<MAX;i++){
- const b=document.createElement('button');b.textContent=sections[i].title;b.addEventListener('click',()=>go(i));toc.append(b);
+ const b=document.createElement('button');b.className='book-action';b.textContent=sections[i].title;b.addEventListener('click',()=>go(i));toc.append(b);
  const opt=document.createElement('option');opt.value=String(i);opt.textContent=sections[i].title;mobile.append(opt);
 }
-const last=document.createElement('button');last.textContent='🔒 Ab Kapitel 3: nur mit Buchzugang';last.addEventListener('click',()=>go(MAX));toc.append(last);
+const last=document.createElement('button');last.className='book-action';last.textContent='🔒 Ab Kapitel 3: nur mit Buchzugang';last.addEventListener('click',()=>go(MAX));toc.append(last);
 const opt=document.createElement('option');opt.value=String(MAX);opt.textContent='🔒 Freischaltung nach Kapitel 2';mobile.append(opt);
 mobile.addEventListener('change',()=>go(Number(mobile.value)));
 document.getElementById('back').addEventListener('click',()=>go(ix-1));
