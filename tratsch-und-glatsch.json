@@ -1,12 +1,12 @@
 {
-  "editionDate": "2026-12-02",
-  "editionLabel": "Mittwoch, 2. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Heute führt das Spitzer Adventfenster zum Weinberghof Lagler. Morgen ist Nikolausfeier in der Pfarrkirche. Für heute ist der Heurige Denk in Wösendorf eine Einkehrmöglichkeit; bei Kropf ist Mittwoch Ruhetag.",
+  "editionDate": "2026-12-03",
+  "editionLabel": "Donnerstag, 3. Dezember 2026",
+  "intro": "Grüß euch, ich bin Pia! Heute locken Nikolausfeier und Adventfenster nach Spitz. In Wösendorf und Weißenkirchen gibt es Heurigen-Einkehr.",
   "important": [
     {
-      "title": "Heute um 17 Uhr: Spitzer Adventfenster bei Lagler",
-      "text": "Glühweinausschank bei Laglers Hotel Weinberghof & Weingut, Am Hinterweg 17 in Spitz.",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085194-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "title": "Heute: Nikolausfeier und Adventfenster in Spitz",
+      "text": "16:30–18 Uhr Nikolausfeier mit Schifferlsetzen in der Pfarrkirche; ab 17 Uhr Adventfenster beim Weingut Nothnagl, Radlbach 7.",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx",
       "sourceLabel": "Gemeinde Spitz"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "title": "Wachauer Advent in Dürnstein ab Freitag",
-      "text": "Markttermine: 4.–8. und 11.–13. Dezember 2026. Die Tageskarte für Erwachsene kostet 12 Euro.",
+      "text": "Ab Freitag Adventmarkt in Dürnstein; Öffnungszeiten und Eintritt beim Veranstalter prüfen.",
       "source": "https://advent.niederoesterreich.at/169462/wachauer-advent",
       "sourceLabel": "Niederösterreich Werbung"
     }
@@ -45,7 +45,7 @@
     },
     {
       "title": "Wachaubahn",
-      "text": "Heute, Mittwoch, fährt die Wachaubahn nicht nach dem regulären Adventfahrplan. Nächster Verkehrstag ist Freitag, 4. Dezember, auf der Strecke Krems–Spitz.",
+      "text": "Heute Donnerstag kein regulärer Adventzug. Nächster Verkehrstag Freitag, 4. Dezember, Krems–Spitz.",
       "links": [
         {
           "label": "Adventfahrplan",
@@ -94,18 +94,25 @@
   ],
   "events": [
     {
-      "date": "02.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Glühweinausschank bei Laglers Hotel Weinberghof & Weingut, Am Hinterweg 17.",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085194-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
       "date": "03.12.2026, 16:30–18:00 Uhr",
       "place": "Spitz",
       "title": "Nikolausfeier und Schifferlsetzen",
       "note": "Pfarrkirche Spitz, Kirchenplatz 12.",
       "url": "https://www.spitz-wachau.at/Nikolausfeier_und_Schifferlsetzen_5"
+    },
+    {
+      "date": "03.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Adventfenster Weingut Nothnagl",
+      "note": "Radlbach 7.",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx"
+    },
+    {
+      "date": "04.12.2026, 18:00 Uhr",
+      "place": "Schwallenbach",
+      "title": "Schiffermesse",
+      "note": "Filialkirche Hl. Sigismund.",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx"
     },
     {
       "date": "04.–06.12.2026, ab 17 Uhr",
@@ -130,22 +137,28 @@
       "hours": "Heute ab 15 Uhr; täglich bis 8. Dezember laut Heurigenkalender.",
       "url": "https://heurigenkalender.niederoesterreich.at/163245/heuriger-weingartlerei-denk-petra",
       "phone": "+43 660 1492957"
-    }
-  ],
-  "openingSoon": [
+    },
     {
       "name": "Weinterrasse Kropf",
       "place": "Weißenkirchen",
       "period": "27.11.–13.12.2026",
-      "hours": "Heute Mittwoch geschlossen; sonst ab 14 Uhr laut Betrieb.",
+      "hours": "Heute ab 14 Uhr laut Betrieb; Mittwoch Ruhetag.",
       "url": "https://www.weinbau-kropf.at/",
       "phone": "+43 664 4705577"
+    },
+    {
+      "name": "Weingut Mayer",
+      "place": "Spitz, Gut am Steg 11",
+      "period": "26.11.–06.12.2026",
+      "hours": "Öffnungszeit vor Besuch erfragen.",
+      "url": "https://www.spitz-wachau.com/"
     }
   ],
-  "piaTip": "Mein Adventtipp: Heute ab 17 Uhr zum Weinberghof Lagler in Spitz. Wer vorher zum Heurigen möchte: Petra Denk in Wösendorf öffnet laut Kalender ab 15 Uhr.",
+  "openingSoon": [],
+  "piaTip": "Heute Nikolausfeier in Spitz und anschließend zum Adventfenster beim Weingut Nothnagl. Für eine frühe Einkehr: Kropf ab 14 Uhr oder Denk ab 15 Uhr.",
   "goodToKnow": [
-    "Redaktionsstand 02.12.2026: Gemeinde Spitz, Gemeinde Aggsbach, Land Niederösterreich, Niederösterreich Werbung, Weinbau Kropf und Heurigenkalender Niederösterreich für Termine und Einkehr geprüft.",
-    "Für die Anreise wurden Wachaubahn, VOR, Donau Niederösterreich, die Fährinformationen in Spitz und Weißenkirchen sowie das DDSG-Angebot geprüft. Der laufende Betrieb der Fähre Spitz, der genaue Zustand der B3, die Wiederöffnung am Glatzberg und einzelne Radwegabschnitte blieben unbestätigt.",
+    "Redaktionsstand 03.12.2026: Gemeinde Spitz, Tourismus Spitz, Weinbau Kropf und Heurigenkalender Niederösterreich aktuell geprüft. Gemeinde Aggsbach und NÖ Adventportal abgerufen; einzelne Detailangaben aus der Vortagsausgabe nicht erneut bestätigt.",
+    "Wachaubahn, VOR, Donau Niederösterreich, Fährinformationen und DDSG abgerufen. B3, Radwegzustand, Glatzberg, heutiger Fährbetrieb und einzelne Schiffsfahrten nicht live bestätigt. Für Emmersdorf und Willendorf keine neuen Termine verifiziert.",
     "Wetterdaten werden live in der Gäste-App geladen."
   ],
   "updateMethod": "editorial"
