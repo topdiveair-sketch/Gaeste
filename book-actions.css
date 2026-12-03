@@ -56,3 +56,12 @@ button.book-action[aria-selected="false"] {
 button.book-action[aria-selected="false"]:hover {
   background: #edf4fa !important;
 }
+
+/* Consistent action width, including narrow mobile screens. */
+a.book-action[href]:not([hidden]), button.book-action:not([hidden]) {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-height: 48px;
+  flex-shrink: 1;
+}
+li:has(> a.book-action) { list-style: none; }
