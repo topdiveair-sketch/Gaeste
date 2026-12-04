@@ -1,165 +1,222 @@
 {
-  "editionDate": "2026-12-03",
-  "editionLabel": "Donnerstag, 3. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Heute locken Nikolausfeier und Adventfenster nach Spitz. In Wösendorf und Weißenkirchen gibt es Heurigen-Einkehr.",
+  "editionDate": "2026-12-04",
+  "editionLabel": "Freitag, 4. Dezember 2026",
+  "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
   "important": [
     {
-      "title": "Heute: Nikolausfeier und Adventfenster in Spitz",
-      "text": "16:30–18 Uhr Nikolausfeier mit Schifferlsetzen in der Pfarrkirche; ab 17 Uhr Adventfenster beim Weingut Nothnagl, Radlbach 7.",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx",
-      "sourceLabel": "Gemeinde Spitz"
-    },
-    {
-      "title": "Welterbesteig: Sperre am Atzberg",
-      "text": "Donau Niederösterreich führt die Sperre zwischen St. Michael und Spitz weiterhin. Eine Wiederöffnung ist nicht bestätigt. Bitte der ausgeschilderten Umleitung über Wösendorf folgen.",
+      "title": "Hinweis zum Welterbesteig",
+      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "source": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz",
       "sourceLabel": "Donau Niederösterreich"
     },
     {
-      "title": "Wachauer Advent in Dürnstein ab Freitag",
-      "text": "Ab Freitag Adventmarkt in Dürnstein; Öffnungszeiten und Eintritt beim Veranstalter prüfen.",
-      "source": "https://advent.niederoesterreich.at/169462/wachauer-advent",
-      "sourceLabel": "Niederösterreich Werbung"
+      "title": "Glühweinstände im Advent 2026",
+      "text": "Aggsbach Markt · 04.12.2026. Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
+      "source": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1",
+      "sourceLabel": "Gemeindekalender"
+    },
+    {
+      "title": "Spitzer Adventfensterkalender",
+      "text": "Spitz · 04.12.2026, 17:00 Uhr. Schuhshop Schauer Denk",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085196-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "sourceLabel": "Gemeindekalender"
+    },
+    {
+      "title": "Schiffermesse",
+      "text": "Spitz · 04.12.2026, 18:00 Uhr. Filialkirche Hl. Sigismund",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228065695-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "sourceLabel": "Gemeindekalender"
     }
   ],
   "outdoor": [
     {
       "title": "Welterbesteig Etappe 3",
-      "text": "Die offizielle Umleitungsseite führt die Sperre am Atzberg weiterhin. Eine Wiederöffnung ist nicht bestätigt; ausgeschilderte Umleitung beachten.",
+      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "links": [
         {
-          "label": "Offizielle Umleitung",
+          "label": "Offizielle Wegmeldung",
           "url": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz"
         }
       ]
     },
     {
       "title": "Donauradweg Weißenkirchen",
-      "text": "Die offizielle Routenbeschreibung wurde geprüft. Keine belastbare tagesaktuelle Bestätigung für den Abschnitt bei Weißenkirchen gefunden; Beschilderung vor Ort beachten.",
+      "text": "Die offizielle Tourenseite nennt eine ab 27. Oktober 2026 vorgesehene Totalsperre in Weißenkirchen. Tatsächlicher Beginn und Ende sind dort nicht bestätigt; Beschilderung beachten.",
       "links": [
         {
-          "label": "Tourenhinweise",
+          "label": "Offizielle Tourenseite",
           "url": "https://www.donau.com/touren/donauradweg-etappe-5-nordufer-emmersdorf-krems"
         }
       ]
     },
     {
-      "title": "Wachaubahn",
-      "text": "Heute Donnerstag kein regulärer Adventzug. Nächster Verkehrstag Freitag, 4. Dezember, Krems–Spitz.",
+      "title": "Bus, Bahn, Fähren und B3",
+      "text": "Die automatische Ausgabe bestätigt keine einzelnen Abfahrten oder die aktuelle Betriebslage von B3, Fähren und Schifffahrt. Bitte vor dem Aufbruch beim Betreiber prüfen.",
       "links": [
         {
-          "label": "Adventfahrplan",
+          "label": "VOR Fahrplanauskunft",
+          "url": "https://www.vor.at/"
+        },
+        {
+          "label": "Wachaubahn",
           "url": "https://www.wachaubahn.at/fahrplan-advent"
-        }
-      ]
-    },
-    {
-      "title": "Bus 715 und B3",
-      "text": "Der Regionalbus 715 verbindet die Orte am Nordufer. Abfahrt und mögliche Abweichungen im VOR-Routenplaner prüfen. Für die B3 liegt keine bestätigte tagesaktuelle Zustandsmeldung vor.",
-      "links": [
-        {
-          "label": "VOR: Mobil in der Wachau",
-          "url": "https://www.vor.at/wachau"
-        }
-      ]
-    },
-    {
-      "title": "Rollfähren und Schifffahrt",
-      "text": "Weißenkirchen–St. Lorenz hat Winterpause bis einschließlich 18. März. Für Spitz–Arnsdorf ist der heutige Betrieb nicht verifiziert; Auskunft während der Fährzeiten: +43 650 2502103. Keine reguläre Wachau-Linienfahrt für heute verifiziert.",
-      "links": [
-        {
-          "label": "Winterpause Weißenkirchen",
-          "url": "https://www.weissenkirchen-wachau.at/ueber-weissenkirchen/mobilitaet/rollfaehre"
-        },
-        {
-          "label": "Fährinformation Spitz",
-          "url": "https://www.spitz-wachau.at/Information_Rollfaehrbetrieb_8"
-        },
-        {
-          "label": "DDSG Wachau",
-          "url": "https://ddsg-blue-danube.at/de/produkte/wachauschifffahrten/"
-        }
-      ]
-    },
-    {
-      "title": "Welterbesteig Etappe 7: Glatzberg",
-      "text": "Die frühere Sperrmeldung nannte November; Wiederöffnung nicht bestätigt. Absperrungen vor Ort einhalten und gegebenenfalls die offizielle Umleitung nutzen.",
-      "links": [
-        {
-          "label": "Umleitung Etappe 7",
-          "url": "https://www.donau.com/touren/umleitung"
         }
       ]
     }
   ],
   "events": [
     {
-      "date": "03.12.2026, 16:30–18:00 Uhr",
-      "place": "Spitz",
-      "title": "Nikolausfeier und Schifferlsetzen",
-      "note": "Pfarrkirche Spitz, Kirchenplatz 12.",
-      "url": "https://www.spitz-wachau.at/Nikolausfeier_und_Schifferlsetzen_5"
-    },
-    {
-      "date": "03.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Adventfenster Weingut Nothnagl",
-      "note": "Radlbach 7.",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx"
-    },
-    {
-      "date": "04.12.2026, 18:00 Uhr",
-      "place": "Schwallenbach",
-      "title": "Schiffermesse",
-      "note": "Filialkirche Hl. Sigismund.",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx"
-    },
-    {
-      "date": "04.–06.12.2026, ab 17 Uhr",
+      "date": "04.12.2026",
       "place": "Aggsbach Markt",
-      "title": "Glühweinstände im Advent",
-      "note": "Laut Gemeinde geplant.",
+      "title": "Glühweinstände im Advent 2026",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
       "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
     },
     {
-      "date": "04.–08.12. und 11.–13.12.2026",
-      "place": "Dürnstein",
-      "title": "Wachauer Advent",
-      "note": "Öffnungszeiten und Eintritt beim Veranstalter prüfen.",
-      "url": "https://www.niederoesterreich.gv.at/noe/WachauerAdvent.html"
+      "date": "04.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Schuhshop Schauer Denk",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085196-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "04.12.2026, 18:00 Uhr",
+      "place": "Spitz",
+      "title": "Schiffermesse",
+      "note": "Filialkirche Hl. Sigismund",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228065695-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "04.12.2026, 18:00 Uhr",
+      "place": "Spitz",
+      "title": "Stephie Hacker & Arnulf Lindner",
+      "note": "ADAM-MÜHLE Familie Pölzer",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=227991063-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "05.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Glühweinstände im Advent 2026",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
+      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
+    },
+    {
+      "date": "05.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Adam-Mühle Wachau",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085197-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "06.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Pfarrkaffee nach der Hl. Messe im Pfarrhof",
+      "note": "Aggsbach Markt 13 3641 Aggsbach Markt",
+      "url": "https://www.aggsbach.gv.at/Pfarrkaffee_nach_der_Hl_Messe_im_Pfarrhof"
+    },
+    {
+      "date": "06.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Glühweinstände im Advent 2026",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
+      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
+    },
+    {
+      "date": "06.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Schloss Erlahof - Schifffahrtsmuseum",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085198-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "07.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Yoga mit Julia",
+      "note": "Venussaal",
+      "url": "https://www.aggsbach.gv.at/Yoga_mit_Julia"
+    },
+    {
+      "date": "07.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Rauchfangkehrermeister Andreas Rester",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085199-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "08.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Gasthof Ruine Hinterhaus",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085200-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "08.12.2026, 18:00 Uhr",
+      "place": "Spitz",
+      "title": "Adventkonzert der Trachtenkapelle Spitz",
+      "note": "Pfarrkirche",
+      "url": "https://www.spitz-wachau.at/Adventkonzert_der_Trachtenkapelle_Spitz_12"
+    },
+    {
+      "date": "09.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Line dance für Anfänger und Fortgeschrittene",
+      "note": "Venussaal",
+      "url": "https://www.aggsbach.gv.at/Line_dance_fuer_Anfaenger_und_Fortgeschrittene_1"
+    },
+    {
+      "date": "09.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Weingut Gebetsberger",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085201-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "10.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Gasthof Ruine Hinterhaus",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085202-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "11.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Glühweinstände im Advent 2026",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
+      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
+    },
+    {
+      "date": "11.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Gasthof Ruine Hinterhaus",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085203-1915&gnr_search=1915&menuonr=223779105&typ=0"
     }
   ],
   "heurigen": [
     {
-      "name": "Weingartlerei Denk Petra",
-      "place": "Wösendorf",
-      "period": "26.11.–08.12.2026",
-      "hours": "Heute ab 15 Uhr; täglich bis 8. Dezember laut Heurigenkalender.",
-      "url": "https://heurigenkalender.niederoesterreich.at/163245/heuriger-weingartlerei-denk-petra",
-      "phone": "+43 660 1492957"
-    },
-    {
       "name": "Weinterrasse Kropf",
       "place": "Weißenkirchen",
-      "period": "27.11.–13.12.2026",
-      "hours": "Heute ab 14 Uhr laut Betrieb; Mittwoch Ruhetag.",
+      "period": "27.11.2026–13.12.2026",
+      "hours": "Ab 14 Uhr; Mittwoch Ruhetag. Kurzfristige Änderungen möglich.",
       "url": "https://www.weinbau-kropf.at/",
       "phone": "+43 664 4705577"
     },
     {
-      "name": "Weingut Mayer",
-      "place": "Spitz, Gut am Steg 11",
-      "period": "26.11.–06.12.2026",
-      "hours": "Öffnungszeit vor Besuch erfragen.",
-      "url": "https://www.spitz-wachau.com/"
+      "name": "Weingartlerei Denk Petra",
+      "place": "Wösendorf",
+      "period": "26.11.2026–08.12.2026",
+      "hours": "Täglich ab 15:00 Uhr laut Heurigenkalender; kurzfristige Änderungen möglich.",
+      "url": "https://heurigenkalender.niederoesterreich.at/163245/heuriger-weingartlerei-denk-petra",
+      "phone": "+43 660 1492957"
     }
   ],
   "openingSoon": [],
-  "piaTip": "Heute Nikolausfeier in Spitz und anschließend zum Adventfenster beim Weingut Nothnagl. Für eine frühe Einkehr: Kropf ab 14 Uhr oder Denk ab 15 Uhr.",
+  "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Redaktionsstand 03.12.2026: Gemeinde Spitz, Tourismus Spitz, Weinbau Kropf und Heurigenkalender Niederösterreich aktuell geprüft. Gemeinde Aggsbach und NÖ Adventportal abgerufen; einzelne Detailangaben aus der Vortagsausgabe nicht erneut bestätigt.",
-    "Wachaubahn, VOR, Donau Niederösterreich, Fährinformationen und DDSG abgerufen. B3, Radwegzustand, Glatzberg, heutiger Fährbetrieb und einzelne Schiffsfahrten nicht live bestätigt. Für Emmersdorf und Willendorf keine neuen Termine verifiziert.",
-    "Wetterdaten werden live in der Gäste-App geladen."
+    "Automatische Quellenprüfung am 04.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
+    "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
   ],
-  "updateMethod": "editorial"
+  "updateMethod": "official-source-backup",
+  "sourceCheckedAt": "2026-12-04T06:10:03.402371+01:00"
 }
