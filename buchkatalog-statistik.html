@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Buchkatalog-Statistik | Rainsoft-Book</title>
+  <style>
+    :root{font:16px/1.55 system-ui,sans-serif;color:#182b3d;background:#f5f8fb}
+    main{max-width:42rem;margin:5vh auto;padding:1.25rem}
+    h1{line-height:1.2}
+    dl{margin:1.5rem 0;background:#fff;border:1px solid #d5e0e8;border-radius:.75rem}
+    dl div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem}
+    dl div+div{border-top:1px solid #d5e0e8}
+    dd{margin:0;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+    a{color:#075b87}
+  </style>
+  <script defer src="buchkatalog-statistik.js"></script>
+</head>
+<body>
+<main>
+  <h1>Buchkatalog-Statistik</h1>
+  <p>Seit 4. Dezember 2026. Erfasst werden Aufrufe und Klicks bei erlaubter Reichweitenmessung.</p>
+  <dl aria-live="polite">
+    <div><dt>Aufrufe des Buchkatalogs</dt><dd data-statistik-count="seitenaufrufe">Lädt …</dd></div>
+    <div><dt>Download-Klicks auf „Ihr baut das Land“</dt><dd data-statistik-count="gratisroman">Lädt …</dd></div>
+    <div><dt>Download-Klicks auf den PDF-Buchkatalog</dt><dd data-statistik-count="pdf-buchkatalog">Lädt …</dd></div>
+  </dl>
+  <noscript><p>Für die aktuellen Zählerstände wird JavaScript benötigt.</p></noscript>
+  <p>Wiederholte Aufrufe können mehrfach zählen. Ein Download-Klick zeigt, dass der PDF-Link betätigt wurde. Die Messung erfasst weder den Abschluss des Downloads noch direkte PDF-Aufrufe.</p>
+  <p><a href="prem-digital-editionen.html">Zum Buchkatalog</a> · <a href="datenschutz-digitalbuecher.html#reichweitenmessung">Datenschutzhinweise</a></p>
+</main>
+</body>
+</html>
