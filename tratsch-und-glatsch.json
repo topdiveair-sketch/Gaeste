@@ -1,7 +1,7 @@
 {
-  "editionDate": "2026-12-04",
-  "editionLabel": "Freitag, 4. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
+  "editionDate": "2026-12-05",
+  "editionLabel": "Samstag, 5. Dezember 2026",
+  "intro": "Grüß euch, ich bin Pia! Heute fährt die Wachaubahn im Adventbetrieb. Weitere Termine aus den Gemeindekalendern findet ihr unten; kurzfristige Änderungen bitte beim Veranstalter prüfen.",
   "important": [
     {
       "title": "Hinweis zum Welterbesteig",
@@ -10,22 +10,10 @@
       "sourceLabel": "Donau Niederösterreich"
     },
     {
-      "title": "Glühweinstände im Advent 2026",
-      "text": "Aggsbach Markt · 04.12.2026. Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
-      "source": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1",
-      "sourceLabel": "Gemeindekalender"
-    },
-    {
-      "title": "Spitzer Adventfensterkalender",
-      "text": "Spitz · 04.12.2026, 17:00 Uhr. Schuhshop Schauer Denk",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085196-1915&gnr_search=1915&menuonr=223779105&typ=0",
-      "sourceLabel": "Gemeindekalender"
-    },
-    {
-      "title": "Schiffermesse",
-      "text": "Spitz · 04.12.2026, 18:00 Uhr. Filialkirche Hl. Sigismund",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228065695-1915&gnr_search=1915&menuonr=223779105&typ=0",
-      "sourceLabel": "Gemeindekalender"
+      "title": "Wachaubahn im Advent",
+      "text": "Heute planmäßiger Adventverkehr zwischen Spitz und Krems. Ab Spitz 11:16, 13:16, 15:16, 17:16 und 19:16 Uhr.",
+      "source": "https://www.wachaubahn.at/fahrplan-advent",
+      "sourceLabel": "Wachaubahn"
     }
   ],
   "outdoor": [
@@ -51,7 +39,7 @@
     },
     {
       "title": "Bus, Bahn, Fähren und B3",
-      "text": "Die automatische Ausgabe bestätigt keine einzelnen Abfahrten oder die aktuelle Betriebslage von B3, Fähren und Schifffahrt. Bitte vor dem Aufbruch beim Betreiber prüfen.",
+      "text": "Adventfahrplan der Wachaubahn für heute geprüft. Bus, B3, Fähren und Schifffahrt nicht live bestätigt.",
       "links": [
         {
           "label": "VOR Fahrplanauskunft",
@@ -65,34 +53,6 @@
     }
   ],
   "events": [
-    {
-      "date": "04.12.2026",
-      "place": "Aggsbach Markt",
-      "title": "Glühweinstände im Advent 2026",
-      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
-      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
-    },
-    {
-      "date": "04.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Schuhshop Schauer Denk",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085196-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "04.12.2026, 18:00 Uhr",
-      "place": "Spitz",
-      "title": "Schiffermesse",
-      "note": "Filialkirche Hl. Sigismund",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228065695-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "04.12.2026, 18:00 Uhr",
-      "place": "Spitz",
-      "title": "Stephie Hacker & Arnulf Lindner",
-      "note": "ADAM-MÜHLE Familie Pölzer",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=227991063-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
     {
       "date": "05.12.2026",
       "place": "Aggsbach Markt",
@@ -213,10 +173,8 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 04.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
-    "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
-    "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
+    "Teilaktualisierung am 05.12.2026: offizieller Adventfahrplan der Wachaubahn geprüft; abgelaufene Termine entfernt.",
+    "Weitere Termine und Heurigenzeiten aus der Ausgabe vom 04.12. übernommen, heute nicht erneut bestätigt. Vollständige Quellenprüfung steht aus."
   ],
-  "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-04T06:10:03.402371+01:00"
+  "updateMethod": "official-source-backup"
 }
