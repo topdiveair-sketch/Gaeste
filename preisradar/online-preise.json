@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:25:26+00:00",
+  "updated_at": "2026-12-06T14:27:40+00:00",
   "source": "https://heisse-preise.io/data/latest-canonical.json",
   "scope": "Austria chain online prices; no branch or stock verification",
   "items": [
@@ -10,7 +10,7 @@
       "price": 5.94,
       "unit": "ml",
       "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
+      "checked_at": "2026-12-06T14:27:40+00:00",
       "source_date": "2026-09-02",
       "status": "online_price",
       "source_url": "https://heisse-preise.io/data/latest-canonical.json"
@@ -22,7 +22,7 @@
       "price": 5.94,
       "unit": "ml",
       "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
+      "checked_at": "2026-12-06T14:27:40+00:00",
       "source_date": "2026-09-02",
       "status": "online_price",
       "source_url": "https://heisse-preise.io/data/latest-canonical.json"
@@ -34,7 +34,7 @@
       "price": 5.94,
       "unit": "ml",
       "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
+      "checked_at": "2026-12-06T14:27:40+00:00",
       "source_date": "2026-09-02",
       "status": "online_price",
       "source_url": "https://heisse-preise.io/data/latest-canonical.json"
@@ -46,32 +46,8 @@
       "price": 5.94,
       "unit": "ml",
       "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
+      "checked_at": "2026-12-06T14:27:40+00:00",
       "source_date": "2026-09-02",
-      "status": "online_price",
-      "source_url": "https://heisse-preise.io/data/latest-canonical.json"
-    },
-    {
-      "product_id": "edelweiss",
-      "shop": "BILLA",
-      "name": "Edelweiss Alkoholfrei  6x0,5l",
-      "price": 6.53,
-      "unit": "ml",
-      "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
-      "source_date": "2026-12-04",
-      "status": "online_price",
-      "source_url": "https://heisse-preise.io/data/latest-canonical.json"
-    },
-    {
-      "product_id": "edelweiss",
-      "shop": "BILLA",
-      "name": "Edelweiss Hefetrüb  6x0,5l",
-      "price": 6.53,
-      "unit": "ml",
-      "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
-      "source_date": "2026-12-04",
       "status": "online_price",
       "source_url": "https://heisse-preise.io/data/latest-canonical.json"
     },
@@ -82,7 +58,7 @@
       "price": 6.99,
       "unit": "ml",
       "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
+      "checked_at": "2026-12-06T14:27:40+00:00",
       "source_date": "2024-06-23",
       "status": "online_price",
       "source_url": "https://heisse-preise.io/data/latest-canonical.json"
@@ -94,8 +70,32 @@
       "price": 8.19,
       "unit": "ml",
       "quantity": "3000",
-      "checked_at": "2026-12-05T14:25:26+00:00",
+      "checked_at": "2026-12-06T14:27:40+00:00",
       "source_date": "2024-02-26",
+      "status": "online_price",
+      "source_url": "https://heisse-preise.io/data/latest-canonical.json"
+    },
+    {
+      "product_id": "edelweiss",
+      "shop": "BILLA",
+      "name": "Edelweiss Alkoholfrei  6x0,5l",
+      "price": 8.7,
+      "unit": "ml",
+      "quantity": "3000",
+      "checked_at": "2026-12-06T14:27:40+00:00",
+      "source_date": "2026-12-06",
+      "status": "online_price",
+      "source_url": "https://heisse-preise.io/data/latest-canonical.json"
+    },
+    {
+      "product_id": "edelweiss",
+      "shop": "BILLA",
+      "name": "Edelweiss Hefetrüb  6x0,5l",
+      "price": 8.7,
+      "unit": "ml",
+      "quantity": "3000",
+      "checked_at": "2026-12-06T14:27:40+00:00",
+      "source_date": "2026-12-06",
       "status": "online_price",
       "source_url": "https://heisse-preise.io/data/latest-canonical.json"
     }
