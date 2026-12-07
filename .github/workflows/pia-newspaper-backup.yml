@@ -9,8 +9,8 @@ on:
       - 'tests/test_pia_newspaper.py'
   workflow_dispatch:
   schedule:
-    # UTC, with a Vienna-time guard below: 06:17 and 07:17 in both seasons.
-    - cron: '17 4,5,6 * * *'
+    # UTC: morning attempts plus two-hourly retries until the edition is current.
+    - cron: '17 4,6,8,10,12,14,16,18,20 * * *'
 
 permissions:
   contents: write
@@ -34,19 +34,21 @@ jobs:
       - name: Check dates, source failures and rest days
         run: python -m unittest discover -s tests -p test_pia_newspaper.py -v
       - name: Check official sources and update a missing edition
-        env:
-          RUN_EVENT: ${{ github.event_name }}
         run: |
           python - <<'PY'
           from datetime import datetime
-          import os
+          import json
           import subprocess
+          from pathlib import Path
           from zoneinfo import ZoneInfo
-          hour = datetime.now(ZoneInfo('Europe/Vienna')).hour
-          if os.environ['RUN_EVENT'] != 'schedule' or 6 <= hour < 8:
-              subprocess.run(['python', 'scripts/update-pia-newspaper.py'], check=True)
+          today = datetime.now(ZoneInfo('Europe/Vienna')).date().isoformat()
+          path = Path('tratsch-und-glatsch.json')
+          if path.exists() and json.loads(path.read_text(encoding='utf-8')).get('editionDate') == today:
+              print('Current edition already present: ' + today)
           else:
-              print('Outside the Vienna morning retry window.')
+              subprocess.run(['python', 'scripts/update-pia-newspaper.py'], check=True)
+          if json.loads(path.read_text(encoding='utf-8')).get('editionDate') != today:
+              raise SystemExit('Newspaper remains stale')
           PY
       - name: Publish only the verified newspaper file
         run: |
