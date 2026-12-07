@@ -1,25 +1,31 @@
 {
-  "editionDate": "2026-12-06",
-  "editionLabel": "Sonntag, 6. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Einen schönen Nikolaustag und zweiten Advent! Heute locken der Pfarrkaffee in Aggsbach Markt, der Adventmarkt in Dürnstein und das Adventfenster in Spitz. Die Wachaubahn fährt nach Sonntagsfahrplan.",
+  "editionDate": "2026-12-07",
+  "editionLabel": "Montag, 7. Dezember 2026",
+  "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
   "important": [
     {
       "title": "Hinweis zum Welterbesteig",
-      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten. Meldung heute nicht erneut geprüft.",
+      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "source": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz",
       "sourceLabel": "Donau Niederösterreich"
     },
     {
-      "title": "Wachaubahn im Advent",
-      "text": "Heute planmäßiger Adventverkehr zwischen Spitz und Krems. Ab Spitz 11:16, 13:16, 15:16, 17:16 und 19:16 Uhr.",
-      "source": "https://www.wachaubahn.at/fahrplan-advent",
-      "sourceLabel": "Wachaubahn"
+      "title": "Yoga mit Julia",
+      "text": "Aggsbach Markt · 07.12.2026. Venussaal",
+      "source": "https://www.aggsbach.gv.at/Yoga_mit_Julia",
+      "sourceLabel": "Gemeindekalender"
+    },
+    {
+      "title": "Spitzer Adventfensterkalender",
+      "text": "Spitz · 07.12.2026, 17:00 Uhr. Rauchfangkehrermeister Andreas Rester",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085199-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "sourceLabel": "Gemeindekalender"
     }
   ],
   "outdoor": [
     {
       "title": "Welterbesteig Etappe 3",
-      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten. Meldung heute nicht erneut geprüft.",
+      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "links": [
         {
           "label": "Offizielle Wegmeldung",
@@ -29,7 +35,7 @@
     },
     {
       "title": "Donauradweg Weißenkirchen",
-      "text": "Die offizielle Tourenseite nennt eine ab 27. Oktober 2026 vorgesehene Totalsperre in Weißenkirchen. Tatsächlicher Beginn und Ende sind dort nicht bestätigt; Beschilderung beachten. Heute nicht erneut geprüft.",
+      "text": "Die offizielle Tourenseite nennt eine ab 27. Oktober 2026 vorgesehene Totalsperre in Weißenkirchen. Tatsächlicher Beginn und Ende sind dort nicht bestätigt; Beschilderung beachten.",
       "links": [
         {
           "label": "Offizielle Tourenseite",
@@ -39,7 +45,7 @@
     },
     {
       "title": "Bus, Bahn, Fähren und B3",
-      "text": "Adventfahrplan der Wachaubahn für heute geprüft. Bus, B3, Fähren und Schifffahrt nicht live bestätigt.",
+      "text": "Die automatische Ausgabe bestätigt keine einzelnen Abfahrten oder die aktuelle Betriebslage von B3, Fähren und Schifffahrt. Bitte vor dem Aufbruch beim Betreiber prüfen.",
       "links": [
         {
           "label": "VOR Fahrplanauskunft",
@@ -54,95 +60,116 @@
   ],
   "events": [
     {
-      "date": "06.12.2026",
-      "place": "Aggsbach Markt",
-      "title": "Pfarrkaffee nach der Hl. Messe im Pfarrhof",
-      "note": "09:15–11:00 Uhr, Aggsbach Markt 13; laut Gemeinde bestätigt.",
-      "url": "https://www.aggsbach.gv.at/Pfarrkaffee_nach_der_Hl_Messe_im_Pfarrhof"
-    },
-    {
-      "date": "06.12.2026",
-      "place": "Aggsbach Markt",
-      "title": "Glühweinstände im Advent 2026",
-      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen. (Übernommen, nicht erneut geprüft.)",
-      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
-    },
-    {
-      "date": "06.12.2026, 11:00–20:00 Uhr",
-      "place": "Dürnstein",
-      "title": "Wachauer Advent",
-      "note": "Laut Adventfahrplan der Wachaubahn.",
-      "url": "https://www.wachaubahn.at/fahrplan-advent"
-    },
-    {
-      "date": "06.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Schloss Erlahof, laut Gemeinde bestätigt.",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085198-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
       "date": "07.12.2026",
       "place": "Aggsbach Markt",
       "title": "Yoga mit Julia",
-      "note": "Venussaal (Übernommen, nicht erneut geprüft.)",
+      "note": "Venussaal",
       "url": "https://www.aggsbach.gv.at/Yoga_mit_Julia"
     },
     {
       "date": "07.12.2026, 17:00 Uhr",
       "place": "Spitz",
       "title": "Spitzer Adventfensterkalender",
-      "note": "Rauchfangkehrermeister Andreas Rester (Übernommen, nicht erneut geprüft.)",
+      "note": "Rauchfangkehrermeister Andreas Rester",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085199-1915&gnr_search=1915&menuonr=223779105&typ=0"
     },
     {
       "date": "08.12.2026, 17:00 Uhr",
       "place": "Spitz",
       "title": "Spitzer Adventfensterkalender",
-      "note": "Gasthof Ruine Hinterhaus (Übernommen, nicht erneut geprüft.)",
+      "note": "Gasthof Ruine Hinterhaus",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085200-1915&gnr_search=1915&menuonr=223779105&typ=0"
     },
     {
       "date": "08.12.2026, 18:00 Uhr",
       "place": "Spitz",
       "title": "Adventkonzert der Trachtenkapelle Spitz",
-      "note": "Pfarrkirche (Übernommen, nicht erneut geprüft.)",
+      "note": "Pfarrkirche",
       "url": "https://www.spitz-wachau.at/Adventkonzert_der_Trachtenkapelle_Spitz_12"
     },
     {
       "date": "09.12.2026",
       "place": "Aggsbach Markt",
       "title": "Line dance für Anfänger und Fortgeschrittene",
-      "note": "Venussaal (Übernommen, nicht erneut geprüft.)",
+      "note": "Venussaal",
       "url": "https://www.aggsbach.gv.at/Line_dance_fuer_Anfaenger_und_Fortgeschrittene_1"
     },
     {
       "date": "09.12.2026, 17:00 Uhr",
       "place": "Spitz",
       "title": "Spitzer Adventfensterkalender",
-      "note": "Weingut Gebetsberger (Übernommen, nicht erneut geprüft.)",
+      "note": "Weingut Gebetsberger",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085201-1915&gnr_search=1915&menuonr=223779105&typ=0"
     },
     {
       "date": "10.12.2026, 17:00 Uhr",
       "place": "Spitz",
       "title": "Spitzer Adventfensterkalender",
-      "note": "Gasthof Ruine Hinterhaus (Übernommen, nicht erneut geprüft.)",
+      "note": "Gasthof Ruine Hinterhaus",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085202-1915&gnr_search=1915&menuonr=223779105&typ=0"
     },
     {
       "date": "11.12.2026",
       "place": "Aggsbach Markt",
       "title": "Glühweinstände im Advent 2026",
-      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen. (Übernommen, nicht erneut geprüft.)",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
       "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
     },
     {
       "date": "11.12.2026, 17:00 Uhr",
       "place": "Spitz",
       "title": "Spitzer Adventfensterkalender",
-      "note": "Gasthof Ruine Hinterhaus (Übernommen, nicht erneut geprüft.)",
+      "note": "Gasthof Ruine Hinterhaus",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085203-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "12.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Fackelwanderung",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
+      "url": "https://www.aggsbach.gv.at/Fackelwanderung"
+    },
+    {
+      "date": "12.12.2026",
+      "place": "Aggsbach Markt",
+      "title": "Glühweinstände im Advent 2026",
+      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
+      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
+    },
+    {
+      "date": "12.12.2026, 16:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Freiwillige Feuerwehr Spitz",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085204-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "13.12.2026, 15:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Freiwillige Feuerwehr Spitz",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085205-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "13.12.2026, 18:00 Uhr",
+      "place": "Spitz",
+      "title": "Adventkonzert",
+      "note": "Pfarrkirche St. Mauritius Spitz a. d. Donau",
+      "url": "https://www.spitz-wachau.at/Adventkonzert_1"
+    },
+    {
+      "date": "14.12.2026, 17:00 - 18:00 Uhr",
+      "place": "Spitz",
+      "title": "Kostenloses Webinar: Mehr Sichtbarkeit für deinen Verein mit GEM2GO",
+      "note": "Online",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228123665-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "14.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Frühstückspension \"1000-Eimerberg\"",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085206-1915&gnr_search=1915&menuonr=223779105&typ=0"
     }
   ],
   "heurigen": [
@@ -150,7 +177,7 @@
       "name": "Weinterrasse Kropf",
       "place": "Weißenkirchen",
       "period": "27.11.2026–13.12.2026",
-      "hours": "Ab 14 Uhr; Mittwoch Ruhetag. Kurzfristige Änderungen möglich. Heute nicht erneut bestätigt.",
+      "hours": "Ab 14 Uhr; Mittwoch Ruhetag. Kurzfristige Änderungen möglich.",
       "url": "https://www.weinbau-kropf.at/",
       "phone": "+43 664 4705577"
     },
@@ -158,7 +185,7 @@
       "name": "Weingartlerei Denk Petra",
       "place": "Wösendorf",
       "period": "26.11.2026–08.12.2026",
-      "hours": "Täglich ab 15:00 Uhr laut Heurigenkalender; kurzfristige Änderungen möglich. Heute nicht erneut bestätigt.",
+      "hours": "Täglich ab 15:00 Uhr laut Heurigenkalender; kurzfristige Änderungen möglich.",
       "url": "https://heurigenkalender.niederoesterreich.at/163245/heuriger-weingartlerei-denk-petra",
       "phone": "+43 660 1492957"
     }
@@ -166,8 +193,10 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Teilaktualisierung am 06.12.2026: Adventfahrplan Wachaubahn, Pfarrkaffee Aggsbach Markt und Adventfenster Spitz anhand offizieller Quellen geprüft.",
-    "Weitere Termine, Heurige und Wegmeldungen übernommen; keine vollständige aktuelle Prüfung. Bus, B3, Fähren und Schifffahrt nicht live bestätigt."
+    "Automatische Quellenprüfung am 07.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
+    "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
   ],
-  "updateMethod": "official-source-backup"
+  "updateMethod": "official-source-backup",
+  "sourceCheckedAt": "2026-12-07T14:26:32.127894+01:00"
 }
