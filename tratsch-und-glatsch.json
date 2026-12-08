@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-07",
-  "editionLabel": "Montag, 7. Dezember 2026",
+  "editionDate": "2026-12-08",
+  "editionLabel": "Dienstag, 8. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -10,15 +10,15 @@
       "sourceLabel": "Donau Niederösterreich"
     },
     {
-      "title": "Yoga mit Julia",
-      "text": "Aggsbach Markt · 07.12.2026. Venussaal",
-      "source": "https://www.aggsbach.gv.at/Yoga_mit_Julia",
+      "title": "Spitzer Adventfensterkalender",
+      "text": "Spitz · 08.12.2026, 17:00 Uhr. Gasthof Ruine Hinterhaus",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085200-1915&gnr_search=1915&menuonr=223779105&typ=0",
       "sourceLabel": "Gemeindekalender"
     },
     {
-      "title": "Spitzer Adventfensterkalender",
-      "text": "Spitz · 07.12.2026, 17:00 Uhr. Rauchfangkehrermeister Andreas Rester",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085199-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "title": "Adventkonzert der Trachtenkapelle Spitz",
+      "text": "Spitz · 08.12.2026, 18:00 Uhr. Pfarrkirche",
+      "source": "https://www.spitz-wachau.at/Adventkonzert_der_Trachtenkapelle_Spitz_12",
       "sourceLabel": "Gemeindekalender"
     }
   ],
@@ -59,20 +59,6 @@
     }
   ],
   "events": [
-    {
-      "date": "07.12.2026",
-      "place": "Aggsbach Markt",
-      "title": "Yoga mit Julia",
-      "note": "Venussaal",
-      "url": "https://www.aggsbach.gv.at/Yoga_mit_Julia"
-    },
-    {
-      "date": "07.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Rauchfangkehrermeister Andreas Rester",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085199-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
     {
       "date": "08.12.2026, 17:00 Uhr",
       "place": "Spitz",
@@ -170,6 +156,13 @@
       "title": "Spitzer Adventfensterkalender",
       "note": "Frühstückspension \"1000-Eimerberg\"",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085206-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "15.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Gasthof Ruine Hinterhaus",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085207-1915&gnr_search=1915&menuonr=223779105&typ=0"
     }
   ],
   "heurigen": [
@@ -193,10 +186,10 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 07.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 08.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-07T14:26:32.127894+01:00"
+  "sourceCheckedAt": "2026-12-08T04:38:53.396776+01:00"
 }
