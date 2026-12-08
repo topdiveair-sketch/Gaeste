@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T19:58:10Z",
+  "generated_at": "2026-12-08T18:51:20Z",
   "source_generated_at": "2026-09-17T07:53:54",
   "source": "https://raw.githubusercontent.com/topdiveair-sketch/windi-chronik/main/data/windis-books.json",
   "books": [
@@ -126,7 +126,7 @@
   ],
   "offers": [
     {
-      "checked_at": "2026-12-07T19:58:10Z",
+      "checked_at": "2026-12-08T18:51:20Z",
       "url": "https://www.epubli.com/shop/vom-wind-spaniens-zum-zuhause-in-der-wachau-band-1-9783565263479",
       "dealer": "epubli",
       "status": "gruen",
@@ -140,7 +140,7 @@
       "isbn": "9783565263479"
     },
     {
-      "checked_at": "2026-12-07T19:58:12Z",
+      "checked_at": "2026-12-08T18:51:21Z",
       "url": "https://www.epubli.com/shop/das-geheimnis-am-bach-band-2-9783565232116",
       "dealer": "epubli",
       "status": "gruen",
@@ -154,7 +154,7 @@
       "isbn": "9783565232116"
     },
     {
-      "checked_at": "2026-12-07T19:58:14Z",
+      "checked_at": "2026-12-08T18:51:23Z",
       "url": "https://www.epubli.com/shop/der-marillenknoedel-fall-band-3-9783565241750",
       "dealer": "epubli",
       "status": "gruen",
@@ -168,7 +168,7 @@
       "isbn": "9783565241750"
     },
     {
-      "checked_at": "2026-12-07T19:58:16Z",
+      "checked_at": "2026-12-08T18:51:25Z",
       "url": "https://www.epubli.com",
       "dealer": "epubli",
       "status": "gelb",
@@ -182,7 +182,7 @@
       "isbn": "9783565243259"
     },
     {
-      "checked_at": "2026-12-07T19:58:17Z",
+      "checked_at": "2026-12-08T18:51:26Z",
       "url": "https://www.epubli.com/shop/abenteuer-mit-der-schnaufi-bahn-band-5-9783565244430",
       "dealer": "epubli",
       "status": "gruen",
@@ -196,7 +196,7 @@
       "isbn": "9783565244430"
     },
     {
-      "checked_at": "2026-12-07T19:58:19Z",
+      "checked_at": "2026-12-08T18:51:28Z",
       "url": "https://www.epubli.com/shop/achtung-gleise-band-6-9783565245024",
       "dealer": "epubli",
       "status": "gruen",
@@ -210,7 +210,7 @@
       "isbn": "9783565245024"
     },
     {
-      "checked_at": "2026-12-07T19:58:21Z",
+      "checked_at": "2026-12-08T18:51:29Z",
       "url": "https://www.epubli.com/shop/das-geheimnis-der-stadt-krems-band-7-9783565315086",
       "dealer": "epubli",
       "status": "gruen",
@@ -224,7 +224,7 @@
       "isbn": "9783565315086"
     },
     {
-      "checked_at": "2026-12-07T19:58:23Z",
+      "checked_at": "2026-12-08T18:51:31Z",
       "url": "https://www.epubli.com/shop/das-geheimnis-von-duernstein-band-8-9783565247875",
       "dealer": "epubli",
       "status": "gruen",
@@ -238,7 +238,7 @@
       "isbn": "9783565247875"
     },
     {
-      "checked_at": "2026-12-07T19:58:25Z",
+      "checked_at": "2026-12-08T18:51:33Z",
       "url": "https://www.epubli.com/shop/das-geheimnis-der-ruine-aggstein-band-9-9783565248179",
       "dealer": "epubli",
       "status": "gruen",
@@ -252,7 +252,7 @@
       "isbn": "9783565248179"
     },
     {
-      "checked_at": "2026-12-07T19:58:26Z",
+      "checked_at": "2026-12-08T18:51:34Z",
       "url": "https://www.epubli.com/shop/geheimnisse-des-dunkelsteinerwaldes-band-10-9783565248667",
       "dealer": "epubli",
       "status": "gruen",
@@ -266,7 +266,7 @@
       "isbn": "9783565248667"
     },
     {
-      "checked_at": "2026-12-07T19:58:28Z",
+      "checked_at": "2026-12-08T18:51:36Z",
       "url": "https://www.epubli.com/shop/dem-spatz-vom-rathausplatz-in-wien-band-11-9783565334537",
       "dealer": "epubli",
       "status": "gruen",
@@ -280,7 +280,7 @@
       "isbn": "9783565334537"
     },
     {
-      "checked_at": "2026-12-07T19:58:30Z",
+      "checked_at": "2026-12-08T18:51:38Z",
       "url": "https://www.galaxus.de/de/s12/product/die-wilden-wachauer-windis-stadzfuehrer-pressburg-bratislava-band-12-deutsch-johann-prem-2026-kinder-69158976",
       "dealer": "Galaxus.de",
       "status": "gelb",
@@ -292,7 +292,7 @@
       "isbn": "9783565334568"
     },
     {
-      "checked_at": "2026-12-07T19:58:42Z",
+      "checked_at": "2026-12-08T18:51:50Z",
       "url": "https://www.thalia.de/shop/home/artikeldetails/A1079294248",
       "dealer": "Thalia.de",
       "status": "gelb",
@@ -304,7 +304,7 @@
       "isbn": "9783565413058"
     },
     {
-      "checked_at": "2026-12-07T19:58:42Z",
+      "checked_at": "2026-12-08T18:51:50Z",
       "url": "https://www.epubli.com/shop/abenteuer-am-welterbesteig-band-17-9783565245147",
       "dealer": "epubli",
       "status": "gruen",
@@ -318,7 +318,7 @@
       "isbn": "9783565245147"
     },
     {
-      "checked_at": "2026-12-07T19:58:44Z",
+      "checked_at": "2026-12-08T18:51:51Z",
       "url": "https://www.morawa.at/detail/ISBN-9783565880157/Prem-Johann/Die-Wilden-Wachauer-Windis---Mit-Sissi-Spitzmaus-durch-Regensburg",
       "dealer": "Morawa",
       "status": "gelb",
@@ -330,7 +330,7 @@
       "isbn": "9783565880157"
     },
     {
-      "checked_at": "2026-12-07T19:58:44Z",
+      "checked_at": "2026-12-08T18:51:52Z",
       "url": "https://www.abebooks.com/products/isbn/9783565880157",
       "dealer": "AbeBooks",
       "status": "gelb",
@@ -344,7 +344,7 @@
       "isbn": "9783565880157"
     },
     {
-      "checked_at": "2026-12-07T19:58:45Z",
+      "checked_at": "2026-12-08T18:51:52Z",
       "url": "https://www.amazon.de/dp/B0G2RYG75Y",
       "dealer": "Amazon.de",
       "status": "gelb",
@@ -356,7 +356,7 @@
       "isbn": "9798274948708"
     },
     {
-      "checked_at": "2026-12-07T19:58:45Z",
+      "checked_at": "2026-12-08T18:51:53Z",
       "url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816",
       "dealer": "epubli",
       "status": "gruen",
