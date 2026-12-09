@@ -1,7 +1,7 @@
 {
   "editionDate": "2026-12-09",
   "editionLabel": "Mittwoch, 9. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
+  "intro": "Grüß euch, ich bin Pia! Hier sind Termine aus Aggsbach Markt und Spitz sowie offizielle Wegehinweise. Die Ersatzausgabe enthält heute keine bestätigten Heurigenzeiten.",
   "important": [
     {
       "title": "Hinweis zum Welterbesteig",
@@ -98,8 +98,8 @@
       "date": "12.12.2026",
       "place": "Aggsbach Markt",
       "title": "Fackelwanderung",
-      "note": "Uhrzeit und Veranstaltungsort bitte auf der Gemeindeseite prüfen.",
-      "url": "https://www.aggsbach.gv.at/Fackelwanderung"
+      "note": "17:00 Uhr. Treffpunkt: Marktplatz Aggsbach.",
+      "url": "https://www.aggsbach.gv.at/Fackelwanderung_1"
     },
     {
       "date": "12.12.2026",
