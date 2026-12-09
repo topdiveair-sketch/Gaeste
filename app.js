@@ -335,9 +335,9 @@ function runAppCheck(){
   ["Heurigenfinder",!!document.getElementById("heurigenResult") && typeof renderHeurigen==="function","Google-KI-Modus vorhanden"],
   ["Bahn & Bus",!!document.getElementById("transport-form") && !!window.WachauTransport,"Aktuelle VOR-Auskunft mit Start und Ziel vorhanden"],
   ["Bücherwelt",!!document.getElementById("buecherwelt"),"Bücherwelt vorhanden"],
-  ["Service-Links",document.querySelectorAll("#service a").length>=6,"SMS/WhatsApp/Fähren/Wachaubahn vorhanden"],
+  ["Service-Links",document.querySelectorAll("#service a").length>=6,"E-Mail, Fähren und Wachaubahn vorhanden"],
   ["Interne Sprungziele",[...document.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.getAttribute('href').slice(1))),"Alle internen Links zeigen auf vorhandene Bereiche"],
-  ["Externe Links",[...document.querySelectorAll('a[href^="http"]')].length>=8,"Google Maps, WhatsApp und Webseiten-Links vorhanden"],
+  ["Externe Links",[...document.querySelectorAll('a[href^="http"]')].length>=8,"Google Maps und externe Links vorhanden"],
   ["Copyright",!!document.querySelector(".footer"),"Copyright-Footer vorhanden"]
  ];
  const ok=checks.filter(c=>c[1]).length;
@@ -455,11 +455,8 @@ Wir möchten unsere Anreiseinformationen mitteilen.
 Vielen Dank!`;
 }
 function updateArrivalLinks(){
- const message=buildArrivalMessage();
- const wa=document.getElementById("arrivalWhatsApp");
- const sms=document.getElementById("arrivalSms");
- if(wa)wa.href="https://wa.me/436646437526?text="+enc(message);
- if(sms)sms.href="sms:+436646437526?body="+enc(message);
+ const link=document.getElementById("arrivalEmail");
+ if(link)link.href="mailto:zuhause.am.bach@outlook.com?subject="+enc("Anreise Zuhause am Bach")+"&body="+enc(buildArrivalMessage());
 }
 function setupArrivalForm(){
  document.querySelectorAll("#anreise input,#anreise select,#anreise textarea").forEach(el=>{
@@ -470,7 +467,7 @@ function setupArrivalForm(){
 }
 function setupFoodNotice(){
  const box=document.getElementById("foodDayNotice");
- const button=document.getElementById("snackWhatsApp");
+ const button=document.getElementById("snackEmail");
  if(!box||!button)return;
  const day=new Date(wachauDate()+"T12:00:00Z").getUTCDay();
  if(day===2){
@@ -497,7 +494,7 @@ Wir möchten für unseren Aufenthalt bei euch eine Jausenplatte vorbestellen.
 🧀 Wünsche/Unverträglichkeiten: _____
 
 Vielen Dank!`;
- button.href="https://wa.me/436646437526?text="+enc(snackMessage);
+ button.href="mailto:zuhause.am.bach@outlook.com?subject="+enc("Jausenplatte Zuhause am Bach")+"&body="+enc(snackMessage);
 }
 function buildBookingMessage(){
  const value=id=>document.getElementById(id)?.value||"_____";
@@ -515,7 +512,7 @@ Vielen Dank!`;
 }
 function updateBookingLink(){
  const link=document.getElementById("bookingWhatsApp");
- if(link)link.href="https://wa.me/436646437526?text="+enc(buildBookingMessage());
+ if(link)link.href="mailto:zuhause.am.bach@outlook.com?subject="+enc("Buchungsanfrage Zuhause am Bach")+"&body="+enc(buildBookingMessage());
 }
 function setupQuickBooking(){
  document.querySelectorAll("#schnellanfrage input,#schnellanfrage select,#schnellanfrage textarea").forEach(el=>{
