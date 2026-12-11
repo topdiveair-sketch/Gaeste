@@ -3,7 +3,11 @@
 
   const counterOrigin = 'https://abacus.jasoncameron.dev';
   const namespace = 'rainsoft-prem-katalog-2604-4dc902';
-  const preferenceKey = 'rainsoft-statistik-v1';
+  const preferenceKey = 'rainsoft-statistik-v2';
+  function sourceKey(raw){const v=(raw||"").toLowerCase();return ["facebook","linkedin","instagram","tiktok","pinterest","youtube"].includes(v)?v:"unbekannt";}
+  function eventKey(url,ownOrigin,ownPath,eligible){if(url.origin===ownOrigin&&url.pathname===ownPath)return "lesepost";if(!eligible||url.protocol!=="https:")return null;const host=url.hostname.toLowerCase();if(host==="buy.stripe.com")return "kaufklick";if(["epubli.com","thalia.at","thalia.de","morawa.at","orellfuessli.ch","lesestoff.ch","kulturkaufhaus.de","amazon.de","amazon.at","amazon.com","amzn.to","buecher.de","hugendubel.de","weltbild.at","weltbild.de","buchhandel.de"].some(x=>host===x||host.endsWith("."+x)))return "kaufklick";return null;}
+  const source = sourceKey(new URLSearchParams(location.search).get('utm_source'));
+  const ownPath = new URL('lesepost.html', location.href).pathname;
 
   function counter(operation, key) {
     return fetch(`${counterOrigin}/${operation}/${namespace}/${key}`, {
@@ -22,6 +26,7 @@
     let pageCounted = false;
     try {
       preference = localStorage.getItem(preferenceKey);
+      if (preference === null && localStorage.getItem('rainsoft-statistik-v1') === 'no') preference = 'no';
     } catch {
       // The preference remains usable for the current page.
     }
@@ -34,6 +39,7 @@
       if (preference === 'yes' && !pageCounted) {
         pageCounted = true;
         count('seitenaufrufe');
+        count('v2-aufruf-' + source);
       }
     }
 
@@ -72,6 +78,16 @@
         if (preference === 'yes') count(link.dataset.statistikDownload);
       });
     }
+    document.addEventListener('click', event => {
+      if (preference !== 'yes') return;
+      const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      if (!link || link.hasAttribute('download')) return;
+      try {
+        const kind = eventKey(new URL(link.href), location.origin, ownPath,
+          link.matches('.buy, .book-action, .kaufwahl-actions a'));
+        if (kind) count('v2-' + kind + '-' + source);
+      } catch { /* No navigation is blocked. */ }
+    });
     countPage();
   }
 
