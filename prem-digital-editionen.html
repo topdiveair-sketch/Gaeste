@@ -559,6 +559,12 @@ function makeBook(b){
  if(typeof b.teaser==='string'&&b.teaser.trim())card.append(makeEl('p','teaser',b.teaser));
  if(b.epubli_price_eur===undefined && b.price_eur!==undefined && b.price_eur!==null && (b.id==='45-jahre' || !['live_verified','direktkauf_aktiv_unvollstaendig_geprueft'].includes(b.status))){
   const p=makeEl('p','preview-price',(b.id==='45-jahre'||b.id==='ufos-nukleare-welt'?'Digitalbuch · ':b.id==='ungarn-2027-gebundene-ausgabe'?'Katalogpreis Druckausgabe · ':b.status==='direktverkauf_nicht_ende_zu_ende_getestet'?'Geplanter Paketpreis · ':'Digitalpreis, Bestellbarkeit nicht bestätigt · ')+Number(b.price_eur).toLocaleString('de-AT',{style:'currency',currency:'EUR'}));
+  if(b.id==='die-ader'||b.id==='unter-uns'){
+   const print=makeEl('a','preview','Taschenbuch bei Amazon.de bestellen');
+   print.href=b.id==='die-ader'?'https://www.amazon.de/dp/B0HPNTM55C':'https://www.amazon.de/dp/B0HPJRCCCS';
+   p.textContent='Digitaler Reader · noch nicht bestellbar';
+   card.append(print);
+  }
   card.append(p);
  }
  if(typeof b.sample_url==='string'&&/^[-a-z0-9]+\.html$/.test(b.sample_url)){
