@@ -1,31 +1,31 @@
 {
-  "editionDate": "2026-12-12",
-  "editionLabel": "Samstag, 12. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Heute geht’s in Aggsbach Markt mit den Fackeln los. Wer vorher Adventstimmung sucht, findet sie in Dürnstein oder beim Adventfenster in Spitz.",
+  "editionDate": "2026-12-13",
+  "editionLabel": "Sonntag, 13. Dezember 2026",
+  "intro": "Grüß euch, ich bin Pia! Heute könnt ihr in Krems drinnen beim Handwerk zuschauen. In Dürnstein ist der letzte Adventmarkttag, und in Spitz singt am Abend der Wachau-Chor.",
   "important": [
     {
-      "title": "Heute: Fackelwanderung in Aggsbach Markt",
-      "text": "Die Gemeinde bestätigt: Die Wanderung findet wie geplant statt. Treffpunkt ist um 17 Uhr am Marktplatz Aggsbach Markt.",
-      "source": "https://www.aggsbach.gv.at/Fackelwanderung_1",
-      "sourceLabel": "Marktgemeinde Aggsbach"
+      "title": "Heute in Krems: Handwerk live",
+      "text": "Von 14 bis 16 Uhr zeigen Aussteller in der Dominikanerkirche ihr Handwerk. Die Krippenausstellung ist laut Stadtprogramm separat bis 19 Uhr geöffnet.",
+      "source": "https://www.krems.info/kremser-adventzauber",
+      "sourceLabel": "Stadtprogramm Krems"
     },
     {
-      "title": "Wachauer Advent in Dürnstein",
-      "text": "Heute 10–20 Uhr, morgen 10–19 Uhr. Die Zeiten stammen vom Veranstalter.",
-      "source": "https://wachauer-advent.eu/wochenende-4/",
+      "title": "Letzter Adventmarkttag in Dürnstein",
+      "text": "Der Veranstalter nennt für heute 10 bis 19 Uhr.",
+      "source": "https://wachauer-advent.eu/besucher/",
       "sourceLabel": "Wachauer Advent"
     },
     {
-      "title": "Hinweis zum Welterbesteig",
-      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
-      "source": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz",
-      "sourceLabel": "Donau Niederösterreich"
+      "title": "Heute ändern sich die Bus- und Bahnfahrpläne",
+      "text": "Hin- und Rückfahrt vor dem Losfahren neu prüfen, besonders nach dem Konzert in Spitz.",
+      "source": "https://www.leopoldi.info/aktuelle-fahrplaninfos",
+      "sourceLabel": "LEOpoldi: Fahrplanwechsel"
     }
   ],
   "outdoor": [
     {
       "title": "Welterbesteig Etappe 3",
-      "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
+      "text": "Die offizielle Tourenseite führt noch die Umleitung über Wösendorf und St. Michael. Ihr genannter Zeitrahmen ist abgelaufen; daraus lässt sich keine Wiederöffnung ableiten. Beschilderung vor Ort beachten.",
       "links": [
         {
           "label": "Offizielle Wegmeldung",
@@ -45,15 +45,15 @@
     },
     {
       "title": "Wachaubahn und Regionalbus",
-      "text": "Der Adventzug fährt an diesem Wochenende zwischen Krems und Spitz, nicht weiter bis Aggsbach Markt. Richtung Aggsbach Markt und Emmersdorf die Busverbindung tagesgenau beim VOR prüfen.",
+      "text": "Der Adventzug fährt heute zwischen Krems und Spitz, nicht weiter bis Aggsbach Markt. Wegen des Fahrplanwechsels die Busverbindung und die Rückfahrt tagesgenau prüfen.",
       "links": [
         {
           "label": "Wachaubahn Adventfahrplan",
           "url": "https://www.wachaubahn.at/fahrplan-advent"
         },
         {
-          "label": "VOR: Mobil in der Wachau",
-          "url": "https://www.vor.at/wachau"
+          "label": "LEOpoldi: Fahrplanwechsel und Routenplaner",
+          "url": "https://www.leopoldi.info/aktuelle-fahrplaninfos"
         }
       ]
     },
@@ -78,39 +78,18 @@
   ],
   "events": [
     {
-      "date": "12.12.2026, 10:00–20:00 Uhr",
-      "place": "Dürnstein",
-      "title": "Wachauer Advent",
-      "note": "Letztes Adventwochenende 2026. Am Sonntag 10–19 Uhr.",
-      "url": "https://wachauer-advent.eu/wochenende-4/"
-    },
-    {
-      "date": "12.12.2026, 16:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Freiwillige Feuerwehr Spitz, Auf der Wehr 23. Der Gemeindekalender nennt den Termin um 16 Uhr und Glühweinausschank ab 17 Uhr.",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085204-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "12.12.2026, 17:00 Uhr",
-      "place": "Aggsbach Markt",
-      "title": "Fackelwanderung",
-      "note": "Findet laut Gemeinde wie geplant statt. Treffpunkt am Marktplatz Aggsbach Markt.",
-      "url": "https://www.aggsbach.gv.at/Fackelwanderung_1"
-    },
-    {
-      "date": "12.12.2026, 17:00 Uhr",
-      "place": "Aggsbach Markt",
-      "title": "Glühweinstände im Advent 2026",
-      "note": "Die Gemeinde bestätigt den Termin. Details stehen im Gemeindeflyer.",
-      "url": "https://www.aggsbach.gv.at/Gluehweinstaende_im_Advent_2026_1"
-    },
-    {
       "date": "13.12.2026, 10:00–19:00 Uhr",
       "place": "Dürnstein",
       "title": "Wachauer Advent",
       "note": "Letzter Markttag 2026.",
-      "url": "https://wachauer-advent.eu/wochenende-4/"
+      "url": "https://wachauer-advent.eu/besucher/"
+    },
+    {
+      "date": "13.12.2026, 14:00–16:00 Uhr",
+      "place": "Krems, Dominikanerkirche",
+      "title": "Schauhandwerk beim Wachauer Adventmarkt",
+      "note": "Im Stadtprogramm steht zusätzlich die Krippenausstellung bis 19 Uhr. Die Marktöffnungszeiten sind unterschiedlich angegeben.",
+      "url": "https://www.krems.info/kremser-adventzauber"
     },
     {
       "date": "13.12.2026, 15:00 Uhr",
@@ -123,8 +102,8 @@
       "date": "13.12.2026, 18:00 Uhr",
       "place": "Spitz",
       "title": "Adventkonzert",
-      "note": "Wachau-Chor in der Pfarrkirche St. Mauritius, Kirchenplatz 12.",
-      "url": "https://www.spitz-wachau.at/Adventkonzert_3"
+      "note": "Wachau-Chor in der Pfarrkirche St. Mauritius, Kirchenplatz 12. Wer mit dem Bus fährt, prüft vorher auch die Rückfahrt.",
+      "url": "https://www.donau.com/veranstaltungen/adventkonzert-8"
     },
     {
       "date": "18.12.2026, 17:00 Uhr",
@@ -145,11 +124,11 @@
     }
   ],
   "openingSoon": [],
-  "piaTip": "Die Fackeln überlass ich den Zweibeinern. Fidel und ich sind fürs Aufwärmen danach zuständig.",
+  "piaTip": "In Krems könnt ihr den Handwerkern über die Schulter schauen. Ich bleib lieber dort, wo es nach Lebkuchen riecht.",
   "goodToKnow": [
-    "Redaktionell am 12. Dezember geprüft: Gemeinde Aggsbach und Spitz, Adventveranstalter Dürnstein, Weinterrasse Kropf, Donau Niederösterreich, VOR, Wachaubahn, DDSG und die österreichische Verkehrsinformation.",
+    "Heute redaktionell geprüft: das Kremser Stadtprogramm, die Zeiten in Dürnstein, das Konzert in Spitz und der Fahrplanwechsel.",
     "Die Heurigenliste enthält nur den direkt bestätigten Betrieb. Keine telefonische Prüfung, keine Zusage für einzelne Busabfahrten oder die B3. Das Wetter wird separat live angezeigt."
   ],
   "updateMethod": "editorial",
-  "sourceCheckedAt": "2026-12-12T06:32:50.135Z"
+  "sourceCheckedAt": "2026-12-13T06:28:19.333Z"
 }
