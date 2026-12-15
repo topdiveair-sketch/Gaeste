@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-14",
-  "editionLabel": "Montag, 14. Dezember 2026",
+  "editionDate": "2026-12-15",
+  "editionLabel": "Dienstag, 15. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -10,15 +10,9 @@
       "sourceLabel": "Donau Niederösterreich"
     },
     {
-      "title": "Kostenloses Webinar: Mehr Sichtbarkeit für deinen Verein mit GEM2GO",
-      "text": "Spitz · 14.12.2026, 17:00 - 18:00 Uhr. Online",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228123665-1915&gnr_search=1915&menuonr=223779105&typ=0",
-      "sourceLabel": "Gemeindekalender"
-    },
-    {
       "title": "Spitzer Adventfensterkalender",
-      "text": "Spitz · 14.12.2026, 17:00 Uhr. Frühstückspension \"1000-Eimerberg\"",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085206-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "text": "Spitz · 15.12.2026, 17:00 Uhr. Gärtnerei Dornhackl",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085207-1915&gnr_search=1915&menuonr=223779105&typ=0",
       "sourceLabel": "Gemeindekalender"
     }
   ],
@@ -59,20 +53,6 @@
     }
   ],
   "events": [
-    {
-      "date": "14.12.2026, 17:00 - 18:00 Uhr",
-      "place": "Spitz",
-      "title": "Kostenloses Webinar: Mehr Sichtbarkeit für deinen Verein mit GEM2GO",
-      "note": "Online",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228123665-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "14.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Frühstückspension \"1000-Eimerberg\"",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085206-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
     {
       "date": "15.12.2026, 17:00 Uhr",
       "place": "Spitz",
@@ -120,7 +100,7 @@
       "place": "Aggsbach Markt",
       "title": "Rorate-Messe in der Pfarrkirche",
       "note": "Aggsbach 3641 Aggsbach",
-      "url": "https://www.aggsbach.gv.at/Rorate-Messe_in_der_Pfarrkirche"
+      "url": "https://www.aggsbach.gv.at/system/web/veranstaltung.aspx?detailonr=228151755-1900&gnr_search=1900&menuonr=222921981&typ=0"
     },
     {
       "date": "19.12.2026, 17:00 Uhr",
@@ -149,16 +129,23 @@
       "title": "Spitzer Adventfensterkalender",
       "note": "Gasthof Ruine Hinterhaus",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085213-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "22.12.2026, 17:00 Uhr",
+      "place": "Spitz",
+      "title": "Spitzer Adventfensterkalender",
+      "note": "Weingut Schneeweis",
+      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085214-1915&gnr_search=1915&menuonr=223779105&typ=0"
     }
   ],
   "heurigen": [],
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 14.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 15.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-14T03:00:07.587978+01:00"
+  "sourceCheckedAt": "2026-12-15T06:14:13.636661+01:00"
 }
