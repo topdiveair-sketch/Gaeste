@@ -9,8 +9,9 @@ on:
       - 'tests/test_pia_newspaper.py'
   workflow_dispatch:
   schedule:
-    # UTC: morning attempts plus two-hourly retries until the edition is current.
-    - cron: '17 4,6,8,10,12,14,16,18,20 * * *'
+    # UTC: quarter-hour morning retries cover Vienna winter and summer time.
+    - cron: '7,22,37,52 2-5 * * *'
+    - cron: '17 6,8,10,12,14,16,18,20 * * *'
 
 permissions:
   contents: write
