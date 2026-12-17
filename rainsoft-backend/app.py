@@ -215,4 +215,8 @@ app.register_blueprint(book_stripe_blueprint)
 from ufo_fulfillment import ufo as ufo_fulfillment_blueprint
 app.register_blueprint(ufo_fulfillment_blueprint)
 
+# Central book webhook; explicitly disabled until its own live credentials are configured.
+from book_fulfillment import bp as rainsoft_book_fulfillment_blueprint
+app.register_blueprint(rainsoft_book_fulfillment_blueprint)
+
 if __name__=="__main__":app.run(host="0.0.0.0",port=int(os.getenv("PORT","8080")))
