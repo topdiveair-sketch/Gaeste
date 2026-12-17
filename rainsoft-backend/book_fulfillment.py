@@ -87,11 +87,11 @@ def resource_id(value):
 
 
 def get_enrollments(contact_id):
-    """Fail closed if the provider does not return explicit contact/course/modules."""
+    """Resolve documented enrollment identity; modules are not included in the public API."""
     found = []
     cursor = None
     for _ in range(50):
-        query = {"courseId": COURSE_ID, "contactId": contact_id, "limit": 100}
+        query = {"course": COURSE_ID, "contact": contact_id, "limit": 100}
         if cursor:
             query["startingAfter"] = cursor
         result = systeme("GET", "/school/enrollments?" + urllib.parse.urlencode(query))
@@ -132,28 +132,48 @@ def existing_modules(rows):
     return {resource_id(x) for x in row["modules"]}, False
 
 
+def confirm_enrollment(row, contact_id, expected_id):
+    """Validate the documented enrollment response (it does not expose modules)."""
+    if not isinstance(row, dict) or resource_id(row.get("id")) != expected_id:
+        raise RuntimeError("Unexpected enrollment ID")
+    if (resource_id(row.get("contactId", row.get("contact"))) != contact_id
+            or resource_id(row.get("courseId", row.get("course"))) != COURSE_ID
+            or row.get("active") is not True
+            or row.get("accessType") != "partial_access"):
+        raise RuntimeError("Enrollment identity or partial-access state mismatch")
+
+
 def grant(email, modules):
     contact_id = upsert_contact(email)
     required = {resource_id(x) for x in modules}
     if not required:
         raise RuntimeError("No modules specified")
     prior_rows = get_enrollments(contact_id)
-    prior, full = existing_modules(prior_rows)
-    if full or required.issubset(prior):
-        return
-    # A POST is documented as create, not a confirmed update for existing students.
-    # Never delete/recreate an enrollment or overwrite a returning reader's modules.
-    # Until API merge behavior is confirmed with a dedicated test identity,
-    # returning buyers are held for operator review instead of risking lost access.
     if prior_rows:
+        # The public API currently does not return the modules of an enrollment.
+        # Do not overwrite or delete an existing reader's access. An operator
+        # must review a new purchase by an already enrolled partial-access reader.
+        prior, full = existing_modules(prior_rows)
+        if full or required.issubset(prior):
+            return
         raise RuntimeError("Existing reader: additional-module grant needs verified API update")
     result = systeme("POST", "/school/courses/" + str(COURSE_ID) + "/enrollments",
                      {"contactId": contact_id, "accessType": "partial_access", "modules": sorted(required)})
-    if not isinstance(result, dict) or type(result.get("id")) is not int:
+    if not isinstance(result, dict):
         raise RuntimeError("Enrollment creation not confirmed")
-    after, full = existing_modules(get_enrollments(contact_id))
-    if full or after != required:
+    enrollment_id = resource_id(result.get("id"))
+    confirm_enrollment(result, contact_id, enrollment_id)
+    after = get_enrollments(contact_id)
+    if len(after) != 1:
         raise RuntimeError("Enrollment read-back mismatch")
+    confirm_enrollment(after[0], contact_id, enrollment_id)
+    # The documented GET/POST response omits modules. If a later API version
+    # returns them, validate them too. The allowlisted module request itself
+    # was independently verified by the owner in the protected reader.
+    for row in (result, after[0]):
+        if "modules" in row:
+            if not isinstance(row["modules"], list) or {resource_id(x) for x in row["modules"]} != required:
+                raise RuntimeError("Enrollment module read-back mismatch")
 
 
 def db_connect():
