@@ -38,11 +38,27 @@ class BooksTest(unittest.TestCase):
         with mock.patch.object(b,"stripe",side_effect=[SESSION,ITEMS,refunded]):
             self.assertIsNone(b.validate(SID))
     def test_new_reader_only_exact_modules(self):
-        row = {"active":True,"accessType":"partial_access","modules":[2993602]}
-        with mock.patch.object(b,"upsert_contact",return_value=123), mock.patch.object(b,"get_enrollments",side_effect=[[],[row]]), mock.patch.object(b,"systeme",return_value={"id":456}) as api:
+        row = {"id":456,"contact":{"id":123},"course":{"id":703718},"active":True,"accessType":"partial_access"}
+        with mock.patch.object(b,"upsert_contact",return_value=123), mock.patch.object(b,"get_enrollments",side_effect=[[],[row]]), mock.patch.object(b,"systeme",return_value=row) as api:
             b.grant("reader@example.invalid",[2993602])
             api.assert_called_once_with("POST","/school/courses/703718/enrollments",
                                          {"contactId":123,"accessType":"partial_access","modules":[2993602]})
+    def test_documented_enrollment_query_and_shape(self):
+        row = {"id":456,"contact":{"id":123},"course":{"id":703718},"active":True,"accessType":"partial_access"}
+        with mock.patch.object(b,"systeme",return_value={"items":[row],"hasMore":False}) as api:
+            self.assertEqual(b.get_enrollments(123),[row])
+            api.assert_called_once_with("GET","/school/enrollments?course=703718&contact=123&limit=100")
+    def test_existing_partial_without_modules_stops(self):
+        row = {"id":456,"contact":{"id":123},"course":{"id":703718},"active":True,"accessType":"partial_access"}
+        with mock.patch.object(b,"upsert_contact",return_value=123), mock.patch.object(b,"get_enrollments",return_value=[row]), mock.patch.object(b,"systeme") as api:
+            with self.assertRaises(RuntimeError):
+                b.grant("reader@example.invalid",[2993602])
+            api.assert_not_called()
+    def test_reject_wrong_enrollment_response(self):
+        row = {"id":456,"contact":{"id":999},"course":{"id":703718},"active":True,"accessType":"partial_access"}
+        with mock.patch.object(b,"upsert_contact",return_value=123), mock.patch.object(b,"get_enrollments",return_value=[]), mock.patch.object(b,"systeme",return_value=row):
+            with self.assertRaises(RuntimeError):
+                b.grant("reader@example.invalid",[2993602])
     def test_preserve_existing_modules_and_refuse_unknown_update(self):
         row = {"active":True,"accessType":"partial_access","modules":[2893054]}
         with mock.patch.object(b,"upsert_contact",return_value=123), mock.patch.object(b,"get_enrollments",return_value=[row]), mock.patch.object(b,"systeme") as api:
