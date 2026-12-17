@@ -12,12 +12,102 @@ from ufo_fulfillment import signature_ok, send, systeme, upsert_contact, RE_EMAI
 
 bp = Blueprint("rainsoft_books_fulfillment", __name__)
 COURSE_ID = 703718
-# Only verified payment-link/price pair is enabled in the catalogue.
-# Other titles need independently verified Stripe links before publication.
+# Verified individual payment-link, price and protected module mappings.
 CATALOG = {
+    "plink_1UnlaJICCKa4PPf7SqxvAuKw": {
+        "slug": "griechenland-2027",
+        "price": "price_1UnlZKICCKa4PPf70yrASieD",
+        "amount": 990,
+        "modules": [
+            2883835,
+            2883908,
+            2883909,
+            2883911,
+            2883912,
+            2883914,
+            2883916,
+            2883920,
+            2883921,
+            2883922
+        ]
+    },
+    "plink_1Unla9ICCKa4PPf7IzfgW6rt": {
+        "slug": "ungarn-2027",
+        "price": "price_1UnlZCICCKa4PPf7iCYW5Osp",
+        "amount": 990,
+        "modules": [
+            2884318,
+            2884319,
+            2884320,
+            2884323,
+            2884325,
+            2884327,
+            2884329
+        ]
+    },
+    "plink_1UnlaEICCKa4PPf7vpNn44dn": {
+        "slug": "bulgarien",
+        "price": "price_1UnlZGICCKa4PPf7VfFSc5UQ",
+        "amount": 990,
+        "modules": [
+            2889297
+        ]
+    },
+    "plink_1UnlaQICCKa4PPf74fbZUos9": {
+        "slug": "bali",
+        "price": "price_1UnlZRICCKa4PPf7DelvuPFK",
+        "amount": 990,
+        "modules": [
+            2889533
+        ]
+    },
+    "plink_1UnlacICCKa4PPf7Uv8VTIyG": {
+        "slug": "45-jahre",
+        "price": "price_1UnlZVICCKa4PPf7h2qdbcZg",
+        "amount": 990,
+        "modules": [
+            2889941
+        ]
+    },
+    "plink_1UnlaWICCKa4PPf703ZbMFVC": {
+        "slug": "die-stadt-darunter",
+        "price": "price_1UnlZOICCKa4PPf7EOy6IlgD",
+        "amount": 990,
+        "modules": [
+            2891115
+        ]
+    },
+    "plink_1UnlaoICCKa4PPf7KFOatcLn": {
+        "slug": "unter-uns",
+        "price": "price_1UnlZYICCKa4PPf7QdAvjogL",
+        "amount": 990,
+        "modules": [
+            2891182
+        ]
+    },
+    "plink_1UnlajICCKa4PPf7DillReJJ": {
+        "slug": "die-ader",
+        "price": "price_1UnlZdICCKa4PPf7ql9lrrya",
+        "amount": 990,
+        "modules": [
+            2891397
+        ]
+    },
+    "plink_1UnlasICCKa4PPf7ARO4qkbC": {
+        "slug": "ufo",
+        "price": "price_1UnlZgICCKa4PPf7wiZpq1XC",
+        "amount": 990,
+        "modules": [
+            2893054
+        ]
+    },
     "plink_1UniWeICCKa4PPf7xtJ78lFz": {
-        "slug": "unter-druck", "price": "price_1UniSnICCKa4PPf7txv69UDE",
-        "amount": 990, "modules": [2993602],
+        "slug": "unter-druck",
+        "price": "price_1UniSnICCKa4PPf7txv69UDE",
+        "amount": 990,
+        "modules": [
+            2993602
+        ]
     }
 }
 SUCCESS = {"checkout.session.completed", "checkout.session.async_payment_succeeded"}
