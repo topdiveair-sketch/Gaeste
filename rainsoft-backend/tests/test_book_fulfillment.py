@@ -18,6 +18,23 @@ INTENT = {"status":"succeeded","amount_received":990,"currency":"eur",
           "latest_charge":{"paid":True,"refunded":False,"amount_refunded":0,"disputed":False}}
 
 class BooksTest(unittest.TestCase):
+    def test_all_ten_catalogue_entries(self):
+        self.assertEqual(len(b.CATALOG), 10)
+        self.assertEqual(len({entry["price"] for entry in b.CATALOG.values()}), 10)
+        modules = [module for entry in b.CATALOG.values() for module in entry["modules"]]
+        self.assertEqual(len(modules), len(set(modules)))
+        self.assertEqual(len({entry["slug"] for entry in b.CATALOG.values()}), 10)
+        for link, entry in b.CATALOG.items():
+            with self.subTest(slug=entry["slug"]):
+                session = dict(SESSION, payment_link=link)
+                items = {"data": [dict(ITEMS["data"][0], price={"id": entry["price"]})], "has_more": False}
+                with mock.patch.object(b, "stripe", side_effect=[session, items, INTENT]):
+                    self.assertEqual(b.validate(SID), ("reader@example.invalid", entry))
+                self.assertEqual(entry["amount"], 990)
+                row = {"id": 456, "contact": {"id": 123}, "course": {"id": 703718}, "active": True, "accessType": "partial_access"}
+                with mock.patch.object(b, "upsert_contact", return_value=123), mock.patch.object(b, "get_enrollments", side_effect=[[], [row]]), mock.patch.object(b, "systeme", return_value=row) as api:
+                    b.grant("reader@example.invalid", entry["modules"])
+                    api.assert_called_once_with("POST", "/school/courses/703718/enrollments", {"contactId": 123, "accessType": "partial_access", "modules": sorted(entry["modules"])})
     def test_exact_purchase(self):
         with mock.patch.object(b,"stripe",side_effect=[SESSION, ITEMS, INTENT]):
             email, book = b.validate(SID)
