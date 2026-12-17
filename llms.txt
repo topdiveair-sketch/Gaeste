@@ -42,4 +42,23 @@ Die App ist ein Serviceangebot derselben Unterkunft an Aggsbach Markt 82. Sie so
 
 Wetter, Fahrpläne, Fährbetrieb, Wegsperren, Preise, Verfügbarkeit und Öffnungszeiten können sich kurzfristig ändern. Für aktuelle Angaben sind die jeweils verlinkten Originalquellen maßgeblich. Die Windi-Chronik enthält persönliche Geschichten und keine Sternebewertungen. Es werden keine erfundenen Bewertungswerte oder Rankings beansprucht.
 
-Stand: 2026-09-14
+Stand der Unterkunftsangaben: 2026-09-14
+
+## Buchprogramm und Prem Digital Editionen
+
+Auf demselben Webauftritt befindet sich das eigenständige Buchprogramm von Johann Prem, J.F.X. Prem und Pia Ordelia. Die Buchseiten sind kein weiteres Beherbergungsangebot. Der Katalog beschreibt Romane, Auswanderer-Ratgeber, Sachbücher und Kinderbücher. Für aktuelle Ausgaben, Leseproben, Preise und Bezugswege sind die jeweils verlinkten Buchseiten maßgeblich; ein gelisteter Titel ist kein Nachweis der momentanen Lieferbarkeit.
+
+- [Prem Digital Editionen – digitales Buchprogramm](https://topdiveair-sketch.github.io/Gaeste/prem-digital-editionen.html)
+- [Bücherkatalog von Johann Prem, J.F.X. Prem und Pia Ordelia](https://topdiveair-sketch.github.io/Gaeste/buecher.html)
+- [Autor und Buchprogramm](https://topdiveair-sketch.github.io/Gaeste/buecher-johann-prem.html)
+
+### Thematische Buchseiten
+
+- [Auswandern nach Griechenland 2027](https://topdiveair-sketch.github.io/Gaeste/griechenland-2027-digitalbuch.html)
+- [Auswandern nach Ungarn 2027](https://topdiveair-sketch.github.io/Gaeste/ungarn-2027-digitalbuch.html)
+- [Auswandern nach Bulgarien](https://topdiveair-sketch.github.io/Gaeste/bulgarien-digitalbuch.html)
+- [Bali auswandern](https://topdiveair-sketch.github.io/Gaeste/bali-digitalbuch.html)
+- [Ein Bayer wandert in die Heimat aus](https://topdiveair-sketch.github.io/Gaeste/ein-bayer-wandert-in-die-heimat-aus.html)
+- [UFOs und die nukleare Welt](https://topdiveair-sketch.github.io/Gaeste/ufos-und-die-nukleare-welt-digitalbuch.html)
+
+Bücherverzeichnis ergänzt: 2026-12-17.
