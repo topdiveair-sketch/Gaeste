@@ -149,12 +149,12 @@
       "title": "Unter Druck – Leben nach Jahrzehnten unter Wasser",
       "author": "Johann Prem",
       "edition": "Geschützte Online-Textausgabe · Dezember 2026",
-      "status": "reader_vorhanden_kauf_nicht_bestaetigt",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
       "price_eur": 9.9,
       "cover_url": "images/ebooks/unter-druck-digital-3d.jpg",
       "cover_alt": "3D-Buchmotiv Unter Druck von Johann Prem",
-      "teaser": "Vom Safariboot zur Rehaklinik? Persönlicher Erfahrungsbericht über Berufstauchen und offene Fragen zu möglichen gesundheitlichen Spätfolgen. Online-Textausgabe für 9,90 € einmalig; Verkauf noch nicht freigeschaltet.",
-      "buy_url": null
+      "teaser": "Vom Safariboot zur Rehaklinik? Persönlicher Erfahrungsbericht über Berufstauchen und offene Fragen zu möglichen gesundheitlichen Spätfolgen. Online-Textausgabe für 9,90 € einmalig; einzeln für neue Leser bestellbar.",
+      "buy_url": "https://buy.stripe.com/28E9AU7utcxV4sf3EK6c000"
     },
     {
       "id": "griechenland-2027-reader",
@@ -171,7 +171,7 @@
       "teaser": "Papierloser Praxisratgeber für die Auswanderung nach Griechenland 2027: Aufenthalt, Kosten, Wohnen, Rente, Steuern und Alltag. Online-Buch mit Budgetrechner und Checkliste für einmalig 9,90 €.",
       "sample_url": "griechenland-2027-leseprobe.html",
       "tools_url": "griechenland-2027-werkzeuge.html",
-      "buy_url": "https://topdiveair.systeme.io/156e93b0"
+      "buy_url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003"
     },
     {
       "id": "ungarn-2027",
@@ -187,7 +187,7 @@
       "teaser": "Papierloser Online-Ratgeber für Auswanderer nach Ungarn: Aufenthalt, Rente, Steuern, Krankenversicherung, Wohnen und Entscheidungshilfen. Für einmalig 9,90 € direkt bestellbar, kein Abonnement, mindestens 24 Monate Zugang.",
       "sample_url": "ungarn-2027-leseprobe.html",
       "tools_url": "ungarn-2027-werkzeuge.html",
-      "buy_url": "https://topdiveair.systeme.io/a1773bd7"
+      "buy_url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001"
     },
     {
       "id": "ungarn-2027-gebundene-ausgabe",
@@ -239,14 +239,14 @@
       "title": "DIE ADER",
       "author": "Johann Prem",
       "subtitle": "Ein Zukunftsthriller",
-      "status": "reader_vorhanden_kauf_nicht_bestaetigt",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
       "price_eur": 9.9,
       "subcategory": "Zukunft & Dystopie",
       "cover_url": "images/ebooks/die-ader.jpg",
       "cover_alt": "DIE ADER – Ein Zukunftsthriller von Johann Prem; Bild der Buchvorderseite",
       "teaser": "Wien, 2147: Ein lebendes BioNet ermöglicht Reisen in Minuten, aber Millionen Menschen dürfen ihre Sektoren nicht verlassen. Als Wartungstechnikerin Mara Stein im alten Bahntunnel eine unerlaubte Rekonstruktion entdeckt, beginnt der Kampf um Freiheit, Identität und die Kontrolle über das Netz.",
       "sample_url": "die-ader-leseprobe.html",
-      "buy_url": null
+      "buy_url": "https://buy.stripe.com/4gM28s6qp9lJf6Tgrw6c007"
     },
     {
       "id": "unter-uns",
@@ -254,14 +254,14 @@
       "title": "UNTER UNS – Das Hohenegg-Protokoll",
       "author": "Johann Prem",
       "subtitle": "Das Hohenegg-Protokoll",
-      "status": "reader_vorhanden_kauf_nicht_bestaetigt",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
       "price_eur": 9.9,
       "subcategory": "Mystery / Science-Fiction",
       "cover_url": "images/ebooks/unter-uns.jpg",
       "cover_alt": "Originalcover: UNTER UNS – Das Hohenegg-Protokoll",
       "teaser": "Drei Schläge im Hohenegg-Tunnel. Gelöschte Messdaten. Ein zugemauerter Zugang von 1987 und eine Entdeckung, die jahrzehntelang verborgen bleiben sollte.",
       "sample_url": "unter-uns-leseprobe.html",
-      "buy_url": null
+      "buy_url": "https://buy.stripe.com/7sY5kE8yxbtRcYL4IO6c008"
     },
     {
       "id": "die-stadt-darunter",
@@ -269,13 +269,14 @@
       "title": "DIE STADT DARUNTER",
       "author": "Johann Prem",
       "subtitle": "Ein Mystery-Thriller",
-      "status": "reader_vorhanden_kauf_nicht_bestaetigt",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
       "subcategory": "Mystery",
       "cover_url": "images/ebooks/die-stadt-darunter-cover.webp",
       "cover_alt": "Originalcover DIE STADT DARUNTER – Mystery-Thriller von Johann Prem",
       "teaser": "Unter Wien führt eine Entdeckung im Tunnel zu einer Stadt, die auf keiner Karte existiert. Markus Leitner und Nora Weiss folgen Spuren manipulierter Erinnerungen, doppelter Identitäten und verschwundener Kinder.",
       "sample_url": "die-stadt-darunter-leseprobe.html",
-      "buy_url": null
+      "buy_url": "https://buy.stripe.com/aFa9AU2a955t8Ivdfk6c005",
+      "price_eur": 9.9
     },
     {
       "id": "45-jahre",
@@ -290,20 +291,20 @@
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: 45 Jahre – Die Rechnung kommt zum Schluss",
       "teaser": "Nach 45 Arbeitsjahren wollten Martin und Eva endlich leben. Doch Rentenbescheide, Behördenbriefe und ein Hausangebot in Ungarn stellen ihre Pläne auf den Kopf. Humorvolle Lektüre über Bürokratie und den Mut, das Leben nicht auf später zu verschieben.",
       "sample_url": "45-jahre-leseprobe.html",
-      "buy_url": "https://topdiveair.systeme.io/f98363fa"
+      "buy_url": "https://buy.stripe.com/fZufZi165apN9Mz0sy6c006"
     },
     {
       "id": "ufos-nukleare-welt",
       "category": "sachbuecher",
       "title": "UFOs und die nukleare Welt",
       "author": "Johann Prem",
-      "status": "stripe_checkout_live_manual_reader_fulfillment",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
       "price_eur": 9.9,
       "subcategory": "Weltraum & UFOs",
       "isbn": "9783565849994",
       "cover_url": "images/ebooks/ufos-2027.jpg",
       "cover_alt": "Originalcover: UFOs und die nukleare Welt",
-      "buy_url": "https://buy.stripe.com/fZueV69YQ5Ni4eJ5KEf7i00"
+      "buy_url": "https://buy.stripe.com/cNieVe4ihgOb7Erb7c6c009"
     },
     {
       "id": "windis",
@@ -590,7 +591,7 @@
       "cover_url": "images/ebooks/bali-3d-cover.svg",
       "cover_alt": "Bali auswandern – aber richtig, 3D-Buchmotiv, J.F.X. Prem",
       "sample_url": "bali-leseprobe.html",
-      "buy_url": "https://topdiveair.systeme.io/c0842421"
+      "buy_url": "https://buy.stripe.com/eVqaEY5ml55tgaX7V06c004"
     },
     {
       "id": "bestand-vier-wege-der-macht",
@@ -718,7 +719,7 @@
       "category": "auswandern",
       "title": "Auswandern Bulgarien – Eine realistische Entscheidungshilfe im Alter",
       "author": "J.F.X. Prem",
-      "status": "reader_vorhanden_kauf_nicht_bestaetigt",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
       "price_eur": 9.9,
       "subcategory": "Auswanderer-Ratgeber",
       "isbn": "9783565378111",
@@ -727,7 +728,7 @@
       "cover_alt": "Vom Autor bereitgestelltes Covermotiv Auswandern Bulgarien",
       "teaser": "103-seitige Entscheidungshilfe zu Kosten, Wohnen, Alltag, Gesundheit, Sprache, Behörden und 25 Fragen zur Auswanderungsentscheidung.",
       "sample_url": "bulgarien-leseprobe.html",
-      "buy_url": "https://topdiveair.systeme.io/44746c77"
+      "buy_url": "https://buy.stripe.com/dRmcN67ut9lJf6T1wC6c002"
     },
     {
       "id": "bestand-rente-in-ungarn",
