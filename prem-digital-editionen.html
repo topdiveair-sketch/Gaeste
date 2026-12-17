@@ -378,6 +378,8 @@ header .hero-actions>a:hover{filter:brightness(.95)!important;transform:translat
     <p><small>Eine unabhängige medizinische Fachprüfung steht noch aus.</small></p>
     <div class="novel-meta"><span>Johann Prem</span><span>epubli · Softcover · DIN A5 · 92 Seiten</span><span>ISBN 978-3-565956-42-5</span><span>14,99 € (DE)</span></div>
     <a class="catalog-link-button book-action" href="https://www.epubli.com/shop" target="_blank" rel="noopener noreferrer">Im epubli-Shop nach ISBN suchen</a>
+    <p><strong>Auch als Digitalbuch:</strong> 9,90 € einmalig · geschützter Online-Reader · Kauf noch nicht freigeschaltet.</p>
+    <a class="catalog-link-button book-action" href="unter-druck-digitalbuch.html">Digitalbuch ansehen · 9,90 €</a>
     <p><small>Veröffentlicht am 17.12.2026. Der direkte Shop-Link wird ergänzt, sobald die Ausgabe öffentlich gelistet ist.</small></p>
   </div>
 </section>
@@ -594,6 +596,7 @@ function makeBook(b){
    const checkout=makeEl('a','buy','UFO-Digitalbuch kaufen · 9,90 €');
    checkout.href='https://buy.stripe.com/fZueV69YQ5Ni4eJ5KEf7i00';checkout.target='_blank';checkout.rel='noopener noreferrer';card.append(checkout);
  }
+ if(b.id==='unter-druck-digital'){const about=makeEl('a','preview','Digitalbuch ansehen · 9,90 €');about.href='unter-druck-digitalbuch.html';card.append(about);}
  if(b.id==='die-ader'){const about=makeEl('a','preview','Buchvorstellung und Reader öffnen');about.href='die-ader-zukunftsthriller.html';card.append(about);}
  if(b.id==='unter-uns'){const about=makeEl('a','preview','Buchvorstellung und Reader-Status öffnen');about.href='unter-uns-digitalbuch.html';card.append(about);}
  if(b.id==='die-stadt-darunter'){const about=makeEl('a','preview','Buch und Reader ansehen');about.href='die-stadt-darunter.html';card.append(about);const print=makeEl('a','buy epubli-print-buy','Gedrucktes Buch bei epubli kaufen');print.href='https://www.epubli.com/shop/die-stadt-darunter-9783565837137';print.target='_blank';print.rel='noopener noreferrer';card.append(print);}

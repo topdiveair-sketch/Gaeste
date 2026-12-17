@@ -143,6 +143,20 @@
   ],
   "books": [
     {
+      "id": "unter-druck-digital",
+      "category": "gesundheit-leben",
+      "subcategory": "Gesundheit · Erfahrungsberichte",
+      "title": "Unter Druck – Leben nach Jahrzehnten unter Wasser",
+      "author": "Johann Prem",
+      "edition": "Geschützte Online-Textausgabe · Dezember 2026",
+      "status": "reader_vorhanden_kauf_nicht_bestaetigt",
+      "price_eur": 9.9,
+      "cover_url": "images/ebooks/unter-druck-digital-3d.jpg",
+      "cover_alt": "3D-Buchmotiv Unter Druck von Johann Prem",
+      "teaser": "Vom Safariboot zur Rehaklinik? Persönlicher Erfahrungsbericht über Berufstauchen und offene Fragen zu möglichen gesundheitlichen Spätfolgen. Online-Textausgabe für 9,90 € einmalig; Verkauf noch nicht freigeschaltet.",
+      "buy_url": null
+    },
+    {
       "id": "griechenland-2027-reader",
       "category": "auswandern",
       "title": "Auswandern nach Griechenland",
