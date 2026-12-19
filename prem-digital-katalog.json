@@ -164,9 +164,9 @@
           "price_eur": 9.9
         },
         {
-          "label": "epubli · ISBN suchen (Druckausgabe noch nicht direkt bestätigt)",
-          "url": "https://www.epubli.com/shop",
-          "status": "search_only",
+          "label": "epubli · Softcover",
+          "url": "https://www.epubli.com/shop/unter-druck-leben-nach-jahrzehnten-unter-wasser-9783565956425",
+          "status": "product_page",
           "isbn": "9783565956425",
           "source_age": "today"
         }
@@ -217,7 +217,7 @@
           "label": "Morawa (AT) · EPUB",
           "url": "https://www.morawa.at/detail/ISBN-2244096618789/Prem-J.F.X./Auswandern-nach-Griechenland-2027",
           "status": "product_page",
-          "source_age": "today"
+          "source_age": "earlier"
         },
         {
           "label": "Amazon.de · Taschenbuch",
@@ -273,7 +273,7 @@
           "label": "Morawa (AT) · EPUB",
           "url": "https://www.morawa.at/detail/ISBN-2244096762079/Prem-J.F.X./Ungarn-f%C3%BCr-Rentner-2027",
           "status": "product_page",
-          "source_age": "today"
+          "source_age": "earlier"
         },
         {
           "label": "preigu · Taschenbuch",
@@ -1406,9 +1406,9 @@
         {
           "label": "Amazon.de · Neuauflage",
           "url": "https://www.amazon.de/dp/B0HV8TT5T7",
-          "status": "live_buy",
+          "status": "unconfirmed",
           "asin": "B0HV8TT5T7",
-          "source_age": "today"
+          "source_age": "earlier"
         },
         {
           "label": "Amazon.de · frühere Ausgabe",
@@ -1654,7 +1654,9 @@
       "edition_ids": [
         "9783565413058"
       ],
-      "status": "bibliografisch_erfasst"
+      "status": "bibliografisch_erfasst",
+      "cover_url": "images/ebooks/windis-geistermoench-band-16.jpg",
+      "cover_alt": "Originalcover: Der Geistermönch von Melk – Band 16"
     },
     {
       "id": "nur-weg-von-deutschland",
@@ -1671,7 +1673,7 @@
           "url": "https://www.hatchards.co.uk/book/nur-weg-von-deutschland/mc-gou/9798278625858",
           "status": "product_page",
           "isbn": "9798278625858",
-          "source_age": "today"
+          "source_age": "earlier"
         }
       ],
       "edition_ids": [
@@ -1779,7 +1781,9 @@
       "edition_ids": [
         "9783565900756"
       ],
-      "status": "bibliografisch_erfasst"
+      "status": "bibliografisch_erfasst",
+      "cover_url": "images/ebooks/wachauer-gaestebuch-2026.jpg",
+      "cover_alt": "Originalcover: Zuhause am Bach – Das Wachauer Gästebuch 2026"
     },
     {
       "id": "stopfpirat-trafik-spezial-2027",
@@ -1828,7 +1832,7 @@
           "url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783565921164/Prem-J.F.X./Ihr-baut-das-Land.-Die-Elite-kassiert.",
           "status": "product_page",
           "isbn": "9783565921164",
-          "source_age": "today"
+          "source_age": "earlier"
         },
         {
           "label": "Amazon.de · Taschenbuch",
@@ -1865,7 +1869,7 @@
           "url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783565916306/Prem-Johann/Ein-Bayer-wandert-in-die-Heimat-aus",
           "status": "product_page",
           "isbn": "9783565916306",
-          "source_age": "today"
+          "source_age": "earlier"
         }
       ],
       "edition_ids": [
