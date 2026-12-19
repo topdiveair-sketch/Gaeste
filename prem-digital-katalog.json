@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_reviewed": "2026-11-20",
+  "last_reviewed": "2026-12-19",
   "categories": [
     {
       "id": "auswandern",
@@ -154,7 +154,26 @@
       "cover_url": "images/ebooks/unter-druck-digital-3d.jpg",
       "cover_alt": "3D-Buchmotiv Unter Druck von Johann Prem",
       "teaser": "Vom Safariboot zur Rehaklinik? Persönlicher Erfahrungsbericht über Berufstauchen und offene Fragen zu möglichen gesundheitlichen Spätfolgen. Online-Textausgabe für 9,90 € einmalig; einzeln für neue Leser bestellbar.",
-      "buy_url": "https://buy.stripe.com/28E9AU7utcxV4sf3EK6c000"
+      "buy_url": "https://buy.stripe.com/28E9AU7utcxV4sf3EK6c000",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/28E9AU7utcxV4sf3EK6c000",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · ISBN suchen (Druckausgabe noch nicht direkt bestätigt)",
+          "url": "https://www.epubli.com/shop",
+          "status": "search_only",
+          "isbn": "9783565956425",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565956425"
+      ]
     },
     {
       "id": "griechenland-2027-reader",
@@ -171,7 +190,47 @@
       "teaser": "Papierloser Praxisratgeber für die Auswanderung nach Griechenland 2027: Aufenthalt, Kosten, Wohnen, Rente, Steuern und Alltag. Online-Buch mit Budgetrechner und Checkliste für einmalig 9,90 €.",
       "sample_url": "griechenland-2027-leseprobe.html",
       "tools_url": "griechenland-2027-werkzeuge.html",
-      "buy_url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003"
+      "buy_url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/auswandern-nach-griechenland-9783565859511",
+          "status": "product_page",
+          "isbn": "9783565859511",
+          "source_age": "today"
+        },
+        {
+          "label": "epubli · EPUB",
+          "url": "https://www.epubli.com/shop/auswandern-nach-griechenland-2027-9783565875573",
+          "status": "product_page",
+          "isbn": "9783565875573",
+          "source_age": "today"
+        },
+        {
+          "label": "Morawa (AT) · EPUB",
+          "url": "https://www.morawa.at/detail/ISBN-2244096618789/Prem-J.F.X./Auswandern-nach-Griechenland-2027",
+          "status": "product_page",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HRJC5JSZ",
+          "status": "unconfirmed",
+          "asin": "B0HRJC5JSZ"
+        }
+      ],
+      "edition_ids": [
+        "9783565859511",
+        "9783565875573",
+        "B0HRJC5JSZ"
+      ]
     },
     {
       "id": "ungarn-2027",
@@ -187,7 +246,62 @@
       "teaser": "Papierloser Online-Ratgeber für Auswanderer nach Ungarn: Aufenthalt, Rente, Steuern, Krankenversicherung, Wohnen und Entscheidungshilfen. Für einmalig 9,90 € direkt bestellbar, kein Abonnement, mindestens 24 Monate Zugang.",
       "sample_url": "ungarn-2027-leseprobe.html",
       "tools_url": "ungarn-2027-werkzeuge.html",
-      "buy_url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001"
+      "buy_url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565868742",
+          "status": "product_page",
+          "isbn": "9783565868742",
+          "source_age": "today"
+        },
+        {
+          "label": "epubli · EPUB",
+          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565877911",
+          "status": "product_page",
+          "isbn": "9783565877911",
+          "source_age": "today"
+        },
+        {
+          "label": "Morawa (AT) · EPUB",
+          "url": "https://www.morawa.at/detail/ISBN-2244096762079/Prem-J.F.X./Ungarn-f%C3%BCr-Rentner-2027",
+          "status": "product_page",
+          "source_age": "today"
+        },
+        {
+          "label": "preigu · Taschenbuch",
+          "url": "https://preigu.de/buecher/ungarn-fuer-rentner-2027/138394972",
+          "status": "product_page",
+          "isbn": "9783565868742",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HT3P8XK1",
+          "status": "unconfirmed",
+          "asin": "B0HT3P8XK1"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0HQ4M32NL",
+          "status": "unconfirmed",
+          "asin": "B0HQ4M32NL"
+        }
+      ],
+      "edition_ids": [
+        "9783565868742",
+        "9783565877911",
+        "B0HT3P8XK1",
+        "B0HQ4M32NL",
+        "9798167220447"
+      ]
     },
     {
       "id": "ungarn-2027-gebundene-ausgabe",
@@ -203,7 +317,19 @@
       "cover_url": "images/ebooks/ungarn-2027.jpg",
       "cover_alt": "Buchcover Ungarn für Rentner 2027 von J.F.X. Prem, Softcover",
       "teaser": "Gedrucktes Softcover im Format 17 × 24 cm mit 112 Seiten. Die gedruckte Ausgabe ist als Alternative zum Digitalbuch über epubli erhältlich. Preis 29,90 € zuzüglich Versandkosten nach Lieferland; Bestellung und Versand erfolgen über epubli.",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565868742",
+          "status": "product_page",
+          "isbn": "9783565868742",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565868742"
+      ]
     },
     {
       "id": "griechenland-2027-planung",
@@ -217,7 +343,9 @@
       "cover_alt": "Produktmotiv zum digitalen Griechenland-Planungspaket 2027; Foto einer Werbegrafik, kein eigenständiges Originalcover",
       "cover_kind": "aus Original-Paketgrafik zugeschnittenes Produktmotiv (kein Buchcover)",
       "teaser": "Eigenständiges Planungspaket mit Budgetunterlagen und Checklisten zum Auswandern nach Griechenland. Kein Bestandteil des 9,90-€-Readers.",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [],
+      "edition_ids": []
     },
     {
       "id": "ungarn-2027-planung",
@@ -231,7 +359,9 @@
       "cover_url": "images/ebooks/ungarn-2027.jpg",
       "cover_alt": "Buchcover Ungarn 2027 von J.F.X. Prem – Bild der vorhandenen Buchausgabe, nicht des separaten Planungspakets",
       "teaser": "Zusätzliche Planungshilfen zum Auswandern nach Ungarn: Budgetrechner, Checklisten und Behördenfragen. Separates Paket, kein Online-Reader.",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [],
+      "edition_ids": []
     },
     {
       "id": "die-ader",
@@ -246,7 +376,32 @@
       "cover_alt": "DIE ADER – Ein Zukunftsthriller von Johann Prem; Bild der Buchvorderseite",
       "teaser": "Wien, 2147: Ein lebendes BioNet ermöglicht Reisen in Minuten, aber Millionen Menschen dürfen ihre Sektoren nicht verlassen. Als Wartungstechnikerin Mara Stein im alten Bahntunnel eine unerlaubte Rekonstruktion entdeckt, beginnt der Kampf um Freiheit, Identität und die Kontrolle über das Netz.",
       "sample_url": "die-ader-leseprobe.html",
-      "buy_url": "https://buy.stripe.com/4gM28s6qp9lJf6Tgrw6c007"
+      "buy_url": "https://buy.stripe.com/4gM28s6qp9lJf6Tgrw6c007",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/4gM28s6qp9lJf6Tgrw6c007",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HPNTM55C",
+          "status": "unconfirmed",
+          "asin": "B0HPNTM55C"
+        },
+        {
+          "label": "Amazon.de · Kindle",
+          "url": "https://www.amazon.de/dp/B0HQ7MLXHB",
+          "status": "unconfirmed",
+          "asin": "B0HQ7MLXHB"
+        }
+      ],
+      "edition_ids": [
+        "B0HPNTM55C",
+        "B0HQ7MLXHB"
+      ]
     },
     {
       "id": "unter-uns",
@@ -261,7 +416,32 @@
       "cover_alt": "Originalcover: UNTER UNS – Das Hohenegg-Protokoll",
       "teaser": "Drei Schläge im Hohenegg-Tunnel. Gelöschte Messdaten. Ein zugemauerter Zugang von 1987 und eine Entdeckung, die jahrzehntelang verborgen bleiben sollte.",
       "sample_url": "unter-uns-leseprobe.html",
-      "buy_url": "https://buy.stripe.com/7sY5kE8yxbtRcYL4IO6c008"
+      "buy_url": "https://buy.stripe.com/7sY5kE8yxbtRcYL4IO6c008",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/7sY5kE8yxbtRcYL4IO6c008",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HPJRCCCS",
+          "status": "unconfirmed",
+          "asin": "B0HPJRCCCS"
+        },
+        {
+          "label": "Amazon.de · Kindle",
+          "url": "https://www.amazon.de/dp/B0HPGWCH4D",
+          "status": "unconfirmed",
+          "asin": "B0HPGWCH4D"
+        }
+      ],
+      "edition_ids": [
+        "B0HPJRCCCS",
+        "B0HPGWCH4D"
+      ]
     },
     {
       "id": "die-stadt-darunter",
@@ -276,7 +456,26 @@
       "teaser": "Unter Wien führt eine Entdeckung im Tunnel zu einer Stadt, die auf keiner Karte existiert. Markus Leitner und Nora Weiss folgen Spuren manipulierter Erinnerungen, doppelter Identitäten und verschwundener Kinder.",
       "sample_url": "die-stadt-darunter-leseprobe.html",
       "buy_url": "https://buy.stripe.com/aFa9AU2a955t8Ivdfk6c005",
-      "price_eur": 9.9
+      "price_eur": 9.9,
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/aFa9AU2a955t8Ivdfk6c005",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/die-stadt-darunter-9783565837137",
+          "status": "product_page",
+          "isbn": "9783565837137",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565837137"
+      ]
     },
     {
       "id": "45-jahre",
@@ -291,7 +490,34 @@
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: 45 Jahre – Die Rechnung kommt zum Schluss",
       "teaser": "Nach 45 Arbeitsjahren wollten Martin und Eva endlich leben. Doch Rentenbescheide, Behördenbriefe und ein Hausangebot in Ungarn stellen ihre Pläne auf den Kopf. Humorvolle Lektüre über Bürokratie und den Mut, das Leben nicht auf später zu verschieben.",
       "sample_url": "45-jahre-leseprobe.html",
-      "buy_url": "https://buy.stripe.com/fZufZi165apN9Mz0sy6c006"
+      "buy_url": "https://buy.stripe.com/fZufZi165apN9Mz0sy6c006",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/fZufZi165apN9Mz0sy6c006",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/45-jahre-die-rechnung-kommt-zum-schluss-9783565825073",
+          "status": "product_page",
+          "isbn": "9783565825073",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HP3RN61C",
+          "status": "unconfirmed",
+          "asin": "B0HP3RN61C"
+        }
+      ],
+      "edition_ids": [
+        "9783565825073",
+        "B0HP3RN61C",
+        "9798164673796"
+      ]
     },
     {
       "id": "ufos-nukleare-welt",
@@ -304,7 +530,26 @@
       "isbn": "9783565849994",
       "cover_url": "images/ebooks/ufos-2027.jpg",
       "cover_alt": "Originalcover: UFOs und die nukleare Welt",
-      "buy_url": "https://buy.stripe.com/cNieVe4ihgOb7Erb7c6c009"
+      "buy_url": "https://buy.stripe.com/cNieVe4ihgOb7Erb7c6c009",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/cNieVe4ihgOb7Erb7c6c009",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/ufos-und-die-nukleare-welt-9783565849994",
+          "status": "product_page",
+          "isbn": "9783565849994",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565849994"
+      ]
     },
     {
       "id": "windis",
@@ -319,7 +564,9 @@
       "cover_kind": "Beispielcover Band 1 als Reihenmotiv",
       "teaser": "Reihenmotiv zur Orientierung; das Cover zeigt Band 1. Die einzelnen Bände stehen separat in der Kinderbuchliste.",
       "buy_url": null,
-      "edition": "Buchreihe im Überblick"
+      "edition": "Buchreihe im Überblick",
+      "offers": [],
+      "edition_ids": []
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-vom-wind-spaniens-zum-zuhause-in-der-wachau",
@@ -335,7 +582,34 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/vom-wind-spaniens-zum-zuhause-in-der-wachau-band-1-9783565263479",
       "epubli_price_eur": 15.99,
-      "series_volume": 1
+      "series_volume": 1,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/vom-wind-spaniens-zum-zuhause-in-der-wachau-band-1-9783565263479",
+          "status": "product_page",
+          "isbn": "9783565263479",
+          "source_age": "7 months ago"
+        },
+        {
+          "label": "epubli · Hardcover",
+          "url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-vom-wind-spaniens-zum-zuhause-in-der-wachau-9783565917143",
+          "status": "product_page",
+          "isbn": "9783565917143",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G888WYWD",
+          "status": "unconfirmed",
+          "asin": "B0G888WYWD"
+        }
+      ],
+      "edition_ids": [
+        "9783565263479",
+        "9783565917143",
+        "B0G888WYWD"
+      ]
     },
     {
       "id": "bestand-die-windis-und-das-geheimnis-der-ruine-aggstein",
@@ -351,7 +625,34 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/das-geheimnis-der-ruine-aggstein-band-9-9783565248179",
       "epubli_price_eur": 15.99,
-      "series_volume": 9
+      "series_volume": 9,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/das-geheimnis-der-ruine-aggstein-band-9-9783565248179",
+          "status": "product_page",
+          "isbn": "9783565248179",
+          "source_age": "8 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0FZ9WBVX5",
+          "status": "unconfirmed",
+          "asin": "B0FZ9WBVX5"
+        },
+        {
+          "label": "Amazon.de · Kindle (frühere Ausgabe)",
+          "url": "https://www.amazon.de/dp/B0FZ99K6N1",
+          "status": "unconfirmed",
+          "asin": "B0FZ99K6N1"
+        }
+      ],
+      "edition_ids": [
+        "9783565248179",
+        "B0FZ9WBVX5",
+        "B0FZ99K6N1",
+        "9798272755018"
+      ]
     },
     {
       "id": "bestand-die-wilden-windis-und-das-geheimnis-von-durnstein",
@@ -367,7 +668,34 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/das-geheimnis-von-duernstein-band-8-9783565247875",
       "epubli_price_eur": 15.99,
-      "series_volume": 8
+      "series_volume": 8,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/das-geheimnis-von-duernstein-band-8-9783565247875",
+          "status": "product_page",
+          "isbn": "9783565247875",
+          "source_age": "6 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G1JV4K48",
+          "status": "unconfirmed",
+          "asin": "B0G1JV4K48"
+        },
+        {
+          "label": "Amazon.de · Kindle (frühere Ausgabe)",
+          "url": "https://www.amazon.de/dp/B0G1NFGJ7P",
+          "status": "unconfirmed",
+          "asin": "B0G1NFGJ7P"
+        }
+      ],
+      "edition_ids": [
+        "9783565247875",
+        "B0G1JV4K48",
+        "B0G1NFGJ7P",
+        "9798273655287"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-achtung-gleise",
@@ -383,7 +711,27 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/achtung-gleise-band-6-9783565245024",
       "epubli_price_eur": 15.99,
-      "series_volume": 6
+      "series_volume": 6,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/achtung-gleise-band-6-9783565245024",
+          "status": "product_page",
+          "isbn": "9783565245024",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GF2LCTWW",
+          "status": "unconfirmed",
+          "asin": "B0GF2LCTWW"
+        }
+      ],
+      "edition_ids": [
+        "9783565245024",
+        "B0GF2LCTWW",
+        "9798242661431"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-abenteuer-mit-der-schnaufi-bahn",
@@ -399,7 +747,26 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/abenteuer-mit-der-schnaufi-bahn-band-5-9783565244430",
       "epubli_price_eur": 15.99,
-      "series_volume": 5
+      "series_volume": 5,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/abenteuer-mit-der-schnaufi-bahn-band-5-9783565244430",
+          "status": "product_page",
+          "isbn": "9783565244430",
+          "source_age": "7 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G2C4FBTC",
+          "status": "unconfirmed",
+          "asin": "B0G2C4FBTC"
+        }
+      ],
+      "edition_ids": [
+        "9783565244430",
+        "B0G2C4FBTC"
+      ]
     },
     {
       "id": "bestand-warum-pia-vier-pfoten-hat-und-nicht-zwolf",
@@ -415,7 +782,27 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/warum-pia-4-pfoten-hat-nicht-12-obwohl-sie-sehr-genau-gezaehlt-hat-9783565243259",
       "epubli_price_eur": 15.95,
-      "series_volume": 4
+      "series_volume": 4,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/warum-pia-4-pfoten-hat-nicht-12-obwohl-sie-sehr-genau-gezaehlt-hat-9783565243259",
+          "status": "product_page",
+          "isbn": "9783565243259",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GD14JWYJ",
+          "status": "unconfirmed",
+          "asin": "B0GD14JWYJ"
+        }
+      ],
+      "edition_ids": [
+        "9783565243259",
+        "B0GD14JWYJ",
+        "9798241776433"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-und-der-marillenknodel-fall",
@@ -431,7 +818,27 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/der-marillenknoedel-fall-band-3-9783565241750",
       "epubli_price_eur": 15.99,
-      "series_volume": 3
+      "series_volume": 3,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/der-marillenknoedel-fall-band-3-9783565241750",
+          "status": "product_page",
+          "isbn": "9783565241750",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GDVBRXV7",
+          "status": "unconfirmed",
+          "asin": "B0GDVBRXV7"
+        }
+      ],
+      "edition_ids": [
+        "9783565241750",
+        "B0GDVBRXV7",
+        "9798242391352"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-und-das-geheimnis-am-bach",
@@ -447,7 +854,26 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/das-geheimnis-am-bach-band-2-9783565232116",
       "epubli_price_eur": 10.99,
-      "series_volume": 2
+      "series_volume": 2,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/das-geheimnis-am-bach-band-2-9783565232116",
+          "status": "product_page",
+          "isbn": "9783565232116",
+          "source_age": "4 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GDX4H45F",
+          "status": "unconfirmed",
+          "asin": "B0GDX4H45F"
+        }
+      ],
+      "edition_ids": [
+        "9783565232116",
+        "B0GDX4H45F"
+      ]
     },
     {
       "id": "bestand-abenteuer-am-welterbesteig-die-wilden-wachauer-windis",
@@ -464,7 +890,35 @@
       "epubli_url": "https://www.epubli.com/shop/abenteuer-am-welterbesteig-band-17-9783565245147",
       "epubli_price_eur": 19.99,
       "epubli_edition": "Bei epubli als reguläres Softcover erhältlich",
-      "series_volume": 17
+      "series_volume": 17,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/abenteuer-am-welterbesteig-band-17-9783565245147",
+          "status": "product_page",
+          "isbn": "9783565245147",
+          "source_age": "4 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GM6NJ2PK",
+          "status": "unconfirmed",
+          "asin": "B0GM6NJ2PK"
+        },
+        {
+          "label": "Amazon.de · Kindle (frühere Ausgabe)",
+          "url": "https://www.amazon.de/dp/B0G4571YFQ",
+          "status": "unconfirmed",
+          "asin": "B0G4571YFQ"
+        }
+      ],
+      "edition_ids": [
+        "9783565245147",
+        "B0GM6NJ2PK",
+        "B0G4571YFQ",
+        "9798247237440",
+        "9798275866841"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-geheimnisse-des-dunkelsteinerwaldes",
@@ -480,7 +934,27 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/geheimnisse-des-dunkelsteinerwaldes-band-10-9783565248667",
       "epubli_price_eur": 15.99,
-      "series_volume": 10
+      "series_volume": 10,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/geheimnisse-des-dunkelsteinerwaldes-band-10-9783565248667",
+          "status": "product_page",
+          "isbn": "9783565248667",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GC543X8J",
+          "status": "unconfirmed",
+          "asin": "B0GC543X8J"
+        }
+      ],
+      "edition_ids": [
+        "9783565248667",
+        "B0GC543X8J",
+        "9798279467174"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-in-regensburg",
@@ -497,7 +971,26 @@
       "epubli_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-mit-sissi-spitzmaus-durch-regensburg-9783565880157",
       "epubli_price_eur": 19.9,
       "epubli_edition": "epubli-Ausgabe: Mit Sissi Spitzmaus durch Regensburg",
-      "series_volume": 13
+      "series_volume": 13,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-mit-sissi-spitzmaus-durch-regensburg-9783565880157",
+          "status": "product_page",
+          "isbn": "9783565880157",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GC613B6T",
+          "status": "unconfirmed",
+          "asin": "B0GC613B6T"
+        }
+      ],
+      "edition_ids": [
+        "9783565880157",
+        "B0GC613B6T"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-und-dem-spatz-vom-rathausplatz-in-wien",
@@ -513,7 +1006,26 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/dem-spatz-vom-rathausplatz-in-wien-band-11-9783565334537",
       "epubli_price_eur": 19.9,
-      "series_volume": 11
+      "series_volume": 11,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/dem-spatz-vom-rathausplatz-in-wien-band-11-9783565334537",
+          "status": "product_page",
+          "isbn": "9783565334537",
+          "source_age": "7 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G6SVNHMX",
+          "status": "unconfirmed",
+          "asin": "B0G6SVNHMX"
+        }
+      ],
+      "edition_ids": [
+        "9783565334537",
+        "B0G6SVNHMX"
+      ]
     },
     {
       "id": "windis-duernsteiner-weihnachtsmarkt-hardcover-9783565882816",
@@ -533,7 +1045,34 @@
       "buy_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816",
       "epubli_url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816",
       "epubli_price_eur": 29.9,
-      "series_volume": 15
+      "series_volume": 15,
+      "offers": [
+        {
+          "label": "epubli · Hardcover",
+          "url": "https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816",
+          "status": "product_page",
+          "isbn": "9783565882816",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0G2RYG75Y",
+          "status": "unconfirmed",
+          "asin": "B0G2RYG75Y"
+        },
+        {
+          "label": "Amazon.de · Hardcover",
+          "url": "https://www.amazon.de/dp/B0HSW6J3MC",
+          "status": "unconfirmed",
+          "asin": "B0HSW6J3MC"
+        }
+      ],
+      "edition_ids": [
+        "9783565882816",
+        "B0G2RYG75Y",
+        "B0HSW6J3MC",
+        "9798274948708"
+      ]
     },
     {
       "id": "bestand-die-wilden-wachauer-windis-in-pressburg-bratislava",
@@ -549,7 +1088,27 @@
       "buy_url": null,
       "epubli_url": "https://www.epubli.com/shop/stadzfuehrer-pressburg-bratislava-band-12-9783565334568",
       "epubli_price_eur": 19.9,
-      "series_volume": 12
+      "series_volume": 12,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/stadzfuehrer-pressburg-bratislava-band-12-9783565334568",
+          "status": "product_page",
+          "isbn": "9783565334568",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G539RHKH",
+          "status": "unconfirmed",
+          "asin": "B0G539RHKH"
+        }
+      ],
+      "edition_ids": [
+        "9783565334568",
+        "B0G539RHKH",
+        "9798277223109"
+      ]
     },
     {
       "id": "bestand-die-wilden-windis-auf-geisterwanderung-zu-nittenau",
@@ -563,7 +1122,18 @@
       "cover_url": "images/ebooks/legacy-b0g1lybrkk.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Die wilden Windis – Auf Geisterwanderung zu Nittenau",
       "buy_url": null,
-      "series_volume": 14
+      "series_volume": 14,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G1LYBRKK",
+          "status": "unconfirmed",
+          "asin": "B0G1LYBRKK"
+        }
+      ],
+      "edition_ids": [
+        "B0G1LYBRKK"
+      ]
     },
     {
       "id": "bestand-the-wild-wachau-windis-mind-the-tracks",
@@ -576,7 +1146,20 @@
       "series": "Die wilden Wachauer Windis",
       "cover_url": "images/ebooks/legacy-b0gg5xpgpv.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: The Wild Wachau Windis – Mind the Tracks!",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GG5XPGPV",
+          "status": "unconfirmed",
+          "asin": "B0GG5XPGPV"
+        }
+      ],
+      "edition_ids": [
+        "B0GG5XPGPV",
+        "9798243399012"
+      ],
+      "isbn": "9798243399012"
     },
     {
       "id": "bestand-leben-unter-der-sonne-balis",
@@ -591,7 +1174,34 @@
       "cover_url": "images/ebooks/bali-3d-cover.svg",
       "cover_alt": "Bali auswandern – aber richtig, 3D-Buchmotiv, J.F.X. Prem",
       "sample_url": "bali-leseprobe.html",
-      "buy_url": "https://buy.stripe.com/eVqaEY5ml55tgaX7V06c004"
+      "buy_url": "https://buy.stripe.com/eVqaEY5ml55tgaX7V06c004",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/eVqaEY5ml55tgaX7V06c004",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/leben-unter-der-sonne-balis-9783565368532",
+          "status": "product_page",
+          "isbn": "9783565368532",
+          "source_age": "7 months ago"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GK6GCMQ5",
+          "status": "unconfirmed",
+          "asin": "B0GK6GCMQ5"
+        }
+      ],
+      "edition_ids": [
+        "9783565368532",
+        "B0GK6GCMQ5",
+        "9798245877594"
+      ]
     },
     {
       "id": "bestand-vier-wege-der-macht",
@@ -602,7 +1212,18 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0g6t3wb7y.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: VIER WEGE DER MACHT",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G6T3WB7Y",
+          "status": "unconfirmed",
+          "asin": "B0G6T3WB7Y"
+        }
+      ],
+      "edition_ids": [
+        "B0G6T3WB7Y"
+      ]
     },
     {
       "id": "bestand-weltkrieg-ohne-kriegserklarung",
@@ -613,7 +1234,20 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gg9lzwdb.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: WELTKRIEG OHNE KRIEGSERKLÄRUNG",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GG9LZWDB",
+          "status": "unconfirmed",
+          "asin": "B0GG9LZWDB"
+        }
+      ],
+      "edition_ids": [
+        "B0GG9LZWDB",
+        "9798243538107"
+      ],
+      "isbn": "9798243538107"
     },
     {
       "id": "bestand-ein-leben-im-system-2-0",
@@ -624,7 +1258,18 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gdrhx7kg.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: EIN LEBEN IM SYSTEM 2.0",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GDRHX7KG",
+          "status": "unconfirmed",
+          "asin": "B0GDRHX7KG"
+        }
+      ],
+      "edition_ids": [
+        "B0GDRHX7KG"
+      ]
     },
     {
       "id": "bestand-der-deutsche-rentenbetrug",
@@ -635,7 +1280,27 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0g6y1c5kq.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Der deutsche Rentenbetrug",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · Neuauflage",
+          "url": "https://www.amazon.de/dp/B0HV89G9SR",
+          "status": "unconfirmed",
+          "asin": "B0HV89G9SR"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0G6Y1C5KQ",
+          "status": "unconfirmed",
+          "asin": "B0G6Y1C5KQ"
+        }
+      ],
+      "edition_ids": [
+        "B0HV89G9SR",
+        "B0G6Y1C5KQ",
+        "9798278706885"
+      ],
+      "isbn": "9798278706885"
     },
     {
       "id": "bestand-versichert-und-trotzdem-pleite",
@@ -646,7 +1311,18 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gkkzxxmv.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Versichert und trotzdem pleite",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GKKZXXMV",
+          "status": "unconfirmed",
+          "asin": "B0GKKZXXMV"
+        }
+      ],
+      "edition_ids": [
+        "B0GKKZXXMV"
+      ]
     },
     {
       "id": "bestand-der-ausstieg-leben-nach-der-leistung",
@@ -657,7 +1333,20 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gk7vm1fq.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Der Ausstieg – Leben nach der Leistung",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GK7VM1FQ",
+          "status": "unconfirmed",
+          "asin": "B0GK7VM1FQ"
+        }
+      ],
+      "edition_ids": [
+        "B0GK7VM1FQ",
+        "9798245905860"
+      ],
+      "isbn": "9798245905860"
     },
     {
       "id": "bestand-arbeiten-bis-zum-umfallen",
@@ -668,7 +1357,18 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gjtb2748.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Arbeiten bis zum Umfallen",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GJTB2748",
+          "status": "unconfirmed",
+          "asin": "B0GJTB2748"
+        }
+      ],
+      "edition_ids": [
+        "B0GJTB2748"
+      ]
     },
     {
       "id": "bestand-invaliditat-wenn-das-system-dich-nicht-mehr-braucht",
@@ -679,7 +1379,18 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gjsf9w41.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Invalidität – Wenn das System dich nicht mehr braucht",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GJSF9W41",
+          "status": "unconfirmed",
+          "asin": "B0GJSF9W41"
+        }
+      ],
+      "edition_ids": [
+        "B0GJSF9W41"
+      ]
     },
     {
       "id": "bestand-pflegegeld-der-kampf-gegen-gutachter-und-systeme",
@@ -690,7 +1401,29 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0gjsrk4s7.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Pflegegeld – Der Kampf gegen Gutachter und Systeme",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · Neuauflage",
+          "url": "https://www.amazon.de/dp/B0HV8TT5T7",
+          "status": "live_buy",
+          "asin": "B0HV8TT5T7",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GJSRK4S7",
+          "status": "unconfirmed",
+          "asin": "B0GJSRK4S7"
+        }
+      ],
+      "edition_ids": [
+        "B0HV8TT5T7",
+        "B0GJSRK4S7",
+        "9798245656465",
+        "9798150171404"
+      ],
+      "isbn": "9798245656465"
     },
     {
       "id": "bestand-der-krieg-im-system-band-2",
@@ -701,7 +1434,20 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0ggh1zmcm.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Der Krieg im System Band 2",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GGH1ZMCM",
+          "status": "unconfirmed",
+          "asin": "B0GGH1ZMCM"
+        }
+      ],
+      "edition_ids": [
+        "B0GGH1ZMCM",
+        "9798243706278"
+      ],
+      "isbn": "9798243706278"
     },
     {
       "id": "bestand-der-letzte-spielraum-band-3",
@@ -712,7 +1458,20 @@
       "catalog_item_type": "buchausgabe_im_bisherigen_onlineverzeichnis",
       "cover_url": "images/ebooks/legacy-b0ggj4tl28.jpg",
       "cover_alt": "Originalcover laut bisherigem Autoren-Buchkatalog: Der letzte Spielraum Band 3",
-      "buy_url": null
+      "buy_url": null,
+      "offers": [
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0GGJ4TL28",
+          "status": "unconfirmed",
+          "asin": "B0GGJ4TL28"
+        }
+      ],
+      "edition_ids": [
+        "B0GGJ4TL28",
+        "9798243778695"
+      ],
+      "isbn": "9798243778695"
     },
     {
       "id": "bestand-auswandern-bulgarien",
@@ -728,7 +1487,26 @@
       "cover_alt": "Vom Autor bereitgestelltes Covermotiv Auswandern Bulgarien",
       "teaser": "103-seitige Entscheidungshilfe zu Kosten, Wohnen, Alltag, Gesundheit, Sprache, Behörden und 25 Fragen zur Auswanderungsentscheidung.",
       "sample_url": "bulgarien-leseprobe.html",
-      "buy_url": "https://buy.stripe.com/dRmcN67ut9lJf6T1wC6c002"
+      "buy_url": "https://buy.stripe.com/dRmcN67ut9lJf6T1wC6c002",
+      "offers": [
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/dRmcN67ut9lJf6T1wC6c002",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9
+        },
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/auswandern-bulgarien-eine-realistische-entscheidungshilfe-im-alter-9783565378111",
+          "status": "product_page",
+          "isbn": "9783565378111",
+          "source_age": "4 months ago"
+        }
+      ],
+      "edition_ids": [
+        "9783565378111"
+      ]
     },
     {
       "id": "bestand-rente-in-ungarn",
@@ -740,7 +1518,18 @@
       "series": "REALITÄT statt PROSPEKT",
       "buy_url": null,
       "cover_url": "images/ebooks/rente-in-ungarn-cover.webp",
-      "cover_alt": "Buchcover: Rente in Ungarn – Was dir niemand sagt"
+      "cover_alt": "Buchcover: Rente in Ungarn – Was dir niemand sagt",
+      "offers": [
+        {
+          "label": "Amazon · nach ISBN suchen",
+          "url": "https://www.amazon.de/s?k=9798245455211&i=stripbooks",
+          "status": "search_only",
+          "isbn": "9798245455211"
+        }
+      ],
+      "edition_ids": [
+        "9798245455211"
+      ]
     },
     {
       "id": "bestand-leben-unter-druck",
@@ -752,7 +1541,18 @@
       "series": "REALITÄT statt PROSPEKT",
       "buy_url": null,
       "cover_url": "images/ebooks/leben-unter-druck-cover.webp",
-      "cover_alt": "Buchcover: Leben unter Druck"
+      "cover_alt": "Buchcover: Leben unter Druck",
+      "offers": [
+        {
+          "label": "Hatchards (UK) · frühere Druckausgabe",
+          "url": "https://www.hatchards.co.uk/book/leben-unter-druck/johann-prem/9798261841241",
+          "status": "unconfirmed",
+          "isbn": "9798261841241"
+        }
+      ],
+      "edition_ids": [
+        "9798261841241"
+      ]
     },
     {
       "id": "bestand-auslandshund",
@@ -765,7 +1565,19 @@
       "series": "Sachbücher",
       "buy_url": null,
       "cover_url": "images/ebooks/auslandshund.jpg",
-      "cover_alt": "Originalcover der ISBN 9783565264742: Gerettet. Überfordert. Verantwortlich."
+      "cover_alt": "Originalcover der ISBN 9783565264742: Gerettet. Überfordert. Verantwortlich.",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/auslandshund-was-dir-niemand-vorher-sagt-9783565264742",
+          "status": "product_page",
+          "isbn": "9783565264742",
+          "source_age": "6 months ago"
+        }
+      ],
+      "edition_ids": [
+        "9783565264742"
+      ]
     },
     {
       "id": "bestand-gerettet-ueberfordert-verantwortlich",
@@ -778,7 +1590,18 @@
       "series": "Sachbücher",
       "buy_url": null,
       "cover_url": "images/ebooks/gerettet-ueberfordert-verantwortlich-cover.webp",
-      "cover_alt": "Buchcover: Gerettet. Überfordert. Verantwortlich."
+      "cover_alt": "Buchcover: Gerettet. Überfordert. Verantwortlich.",
+      "offers": [
+        {
+          "label": "Amazon · nach ISBN suchen",
+          "url": "https://www.amazon.de/s?k=9798248937806&i=stripbooks",
+          "status": "search_only",
+          "isbn": "9798248937806"
+        }
+      ],
+      "edition_ids": [
+        "9798248937806"
+      ]
     },
     {
       "id": "windis-stadt-krems-band-7",
@@ -795,7 +1618,261 @@
       "cover_url": "images/ebooks/windis-krems-band-7.jpg",
       "cover_alt": "Originalcover: Die wilden Wachauer Windis – Zeitreise durch Krems, Band 7",
       "epubli_price_eur": 16,
-      "series_volume": 7
+      "series_volume": 7,
+      "offers": [
+        {
+          "label": "epubli · Druckausgabe",
+          "url": "https://www.epubli.com/shop/das-geheimnis-der-stadt-krems-band-7-9783565315086",
+          "status": "product_page",
+          "isbn": "9783565315086",
+          "source_age": "4 months ago"
+        }
+      ],
+      "edition_ids": [
+        "9783565315086"
+      ]
+    },
+    {
+      "id": "windis-geistermoench-band-16",
+      "title": "Der Geistermönch von Melk – Band 16",
+      "author": "Johann Prem",
+      "category": "kinderbuecher",
+      "series_volume": 16,
+      "series": "Die wilden Wachauer Windis",
+      "isbn": "9783565413058",
+      "edition": "Softcover · Band 16",
+      "teaser": "Ein Wachauer Windis-Abenteuer rund um Stift Melk.",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/der-geistermoench-von-melk-band-16-9783565413058",
+          "status": "product_page",
+          "isbn": "9783565413058",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565413058"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
+      "id": "nur-weg-von-deutschland",
+      "title": "Nur weg von Deutschland?",
+      "subtitle": "Das Renten-Exil-Handbuch mit Zahlen, Zorn und Plan B",
+      "author": "MC Gou",
+      "category": "auswandern",
+      "isbn": "9798278625858",
+      "edition": "Taschenbuch",
+      "teaser": "Ein Ratgeber über Ruhestand und Auswanderung.",
+      "offers": [
+        {
+          "label": "Hatchards (UK) · Taschenbuch",
+          "url": "https://www.hatchards.co.uk/book/nur-weg-von-deutschland/mc-gou/9798278625858",
+          "status": "product_page",
+          "isbn": "9798278625858",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9798278625858"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
+      "id": "griechenland-grosser-praxisratgeber",
+      "title": "Auswandern nach Griechenland – Der große Praxisratgeber für Rentner",
+      "author": "J.F.X. Prem",
+      "category": "auswandern",
+      "edition": "Frühere Ausgabe · Taschenbuch / Kindle",
+      "cover_url": "images/ebooks/legacy-b0ghnb7v34.jpg",
+      "offers": [
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0GHNB7V34",
+          "status": "unconfirmed",
+          "asin": "B0GHNB7V34"
+        },
+        {
+          "label": "Amazon.de · Kindle (frühere Ausgabe)",
+          "url": "https://www.amazon.de/dp/B0GHNNC1LG",
+          "status": "unconfirmed",
+          "asin": "B0GHNNC1LG"
+        }
+      ],
+      "edition_ids": [
+        "B0GHNB7V34",
+        "B0GHNNC1LG",
+        "9798244512434"
+      ],
+      "status": "bibliografisch_erfasst",
+      "isbn": "9798244512434"
+    },
+    {
+      "id": "ungarn-kompletter-guide",
+      "title": "Ungarn für Rentner – Der komplette Auswanderungs-Guide",
+      "author": "J.F.X. Prem",
+      "category": "auswandern",
+      "edition": "Frühere Ausgabe · Taschenbuch / Kindle",
+      "teaser": "Checklisten, Fallstudien, Kostenübersichten und Behördenwege.",
+      "offers": [
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0GHMQ5CQP",
+          "status": "unconfirmed",
+          "asin": "B0GHMQ5CQP"
+        },
+        {
+          "label": "Amazon.de · Kindle (frühere Ausgabe)",
+          "url": "https://www.amazon.de/dp/B0GHNM1KH9",
+          "status": "unconfirmed",
+          "asin": "B0GHNM1KH9"
+        }
+      ],
+      "edition_ids": [
+        "B0GHMQ5CQP",
+        "B0GHNM1KH9",
+        "9798244475425"
+      ],
+      "status": "bibliografisch_erfasst",
+      "isbn": "9798244475425"
+    },
+    {
+      "id": "under-pressure-us",
+      "title": "Under Pressure – Life After Decades Underwater",
+      "author": "Johann Prem",
+      "category": "gesundheit-leben",
+      "edition": "US English · Paperback",
+      "cover_url": "images/ebooks/under-pressure-us-promo.jpg",
+      "detail_url": "under-pressure-us.html",
+      "sample_url": "under-pressure-us-reading-sample.pdf",
+      "teaser": "Amerikanische Ausgabe des persönlichen Erfahrungsberichts zum Berufstauchen.",
+      "offers": [
+        {
+          "label": "Amazon.com · U.S. paperback",
+          "url": "https://www.amazon.com/dp/B0HWRN9ZST",
+          "status": "unconfirmed",
+          "asin": "B0HWRN9ZST"
+        }
+      ],
+      "edition_ids": [
+        "B0HWRN9ZST"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
+      "id": "wachauer-gaestebuch-2026",
+      "title": "Zuhause am Bach – Das Wachauer Gästebuch 2026",
+      "author": "Johann Prem",
+      "category": "hobby-freizeit",
+      "isbn": "9783565900756",
+      "edition": "Taschenbuch · 48 Seiten",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/zuhause-am-bach-das-wachauer-gaestebuch-2026-9783565900756",
+          "status": "product_page",
+          "isbn": "9783565900756",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565900756"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
+      "id": "stopfpirat-trafik-spezial-2027",
+      "title": "Stopfpirat – Trafik-Spezial 2027",
+      "author": "Johann Prem",
+      "category": "romane",
+      "isbn": "9783565923663",
+      "edition": "Softcover · 152 Seiten",
+      "cover_url": "images/ebooks/stopfpirat-3d.webp",
+      "sample_url": "downloads/stopfpirat-leseprobe.pdf",
+      "detail_url": "prem-digital-editionen.html#stopfpirat",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/stopfpirat-trafik-spezial-2027-9783565923663",
+          "status": "product_page",
+          "isbn": "9783565923663",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565923663"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
+      "id": "ihr-baut-das-land",
+      "title": "Ihr baut das Land. Die Elite kassiert.",
+      "author": "J.F.X. Prem",
+      "category": "romane",
+      "isbn": "9783565921164",
+      "edition": "Taschenbuch · 120 Seiten",
+      "cover_url": "images/ebooks/ihr-baut-das-land-cover.webp",
+      "detail_url": "prem-digital-editionen.html#ihr-baut-das-land",
+      "sample_url": "downloads/ihr-baut-das-land-gratis.pdf",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch",
+          "url": "https://www.epubli.com/shop/ihr-baut-das-land-die-elite-kassiert-9783565921164",
+          "status": "product_page",
+          "isbn": "9783565921164",
+          "source_age": "today"
+        },
+        {
+          "label": "Dussmann · Taschenbuch",
+          "url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783565921164/Prem-J.F.X./Ihr-baut-das-Land.-Die-Elite-kassiert.",
+          "status": "product_page",
+          "isbn": "9783565921164",
+          "source_age": "today"
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HTSDFM9S",
+          "status": "unconfirmed",
+          "asin": "B0HTSDFM9S"
+        }
+      ],
+      "edition_ids": [
+        "9783565921164",
+        "B0HTSDFM9S"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
+      "id": "ein-bayer-wandert-in-die-heimat-aus",
+      "title": "Ein Bayer wandert in die Heimat aus",
+      "author": "Johann Prem",
+      "category": "romane",
+      "isbn": "9783565916306",
+      "edition": "Hardcover · 348 Seiten",
+      "cover_url": "images/ebooks/ein-bayer-wandert-in-die-heimat-aus.webp",
+      "detail_url": "ein-bayer-wandert-in-die-heimat-aus.html",
+      "offers": [
+        {
+          "label": "epubli · Hardcover",
+          "url": "https://www.epubli.com/shop/ein-bayer-wandert-in-die-heimat-aus-9783565916306",
+          "status": "product_page",
+          "isbn": "9783565916306",
+          "source_age": "today"
+        },
+        {
+          "label": "Dussmann · Hardcover",
+          "url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783565916306/Prem-Johann/Ein-Bayer-wandert-in-die-Heimat-aus",
+          "status": "product_page",
+          "isbn": "9783565916306",
+          "source_age": "today"
+        }
+      ],
+      "edition_ids": [
+        "9783565916306"
+      ],
+      "status": "bibliografisch_erfasst"
     }
-  ]
+  ],
+  "catalog_note": "Abgleich der verfügbaren Buchprogramm- und Verkaufsdaten am 19.12.2026. Händlerseiten verweisen auf identifizierte Ausgaben, keine Liefergarantie; ältere Amazon-Links sind nicht erneut bestätigt. Stripe: aktive Links geprüft, keine Testbestellung."
 }
