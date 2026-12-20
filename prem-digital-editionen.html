@@ -549,6 +549,30 @@ main.is-filtering>section:not(#statistik-einstellungen),main.is-filtering>#press
   });
   </script>
 </section>
+<section id="windis-band5-musikvideo" aria-labelledby="windis-band5-musikvideo-title" style="background:#fff;border:1px solid #dae4ed;border-left:5px solid #b78a45;border-radius:16px;padding:clamp(16px,3vw,26px);margin:24px 0;box-shadow:0 6px 22px #153e6010">
+  <h2 id="windis-band5-musikvideo-title" style="margin:0 0 8px;color:#153c5b;font-family:Georgia,serif">Schnaufi – Tschu Tschu Wachau! | Windis-Musikvideo zu Band 5</h2>
+  <p style="margin:0 0 14px">Fidel, Gloria und Pia fahren mit der Schnaufi-Bahn durch die Wachau. Ein lustiges Film- und Musikabenteuer zum fünften Band – mit Originalvorspann und Buchillustrationen.</p>
+  <div id="windis-band5-player" style="max-width:680px;margin:0 auto 14px;text-align:center">
+    <button type="button" id="windis-band5-play" style="width:100%;border:0;border-radius:12px;background:#0b355b;color:white;padding:12px;cursor:pointer;font:inherit;font-weight:700">
+      ▶ Musikvideo abspielen · 4:28
+    </button>
+    <p style="font-size:.85rem;color:#506578;margin:8px 0">Beim Abspielen wird der Videoplayer von YouTube geladen.</p>
+  </div>
+  <p style="text-align:center;margin:0"><a class="catalog-link-button book-action" href="https://youtu.be/-Y58A_SH-OE" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen</a> <a class="catalog-link-button book-action" href="buecher-gesamtverzeichnis.html">Bücher entdecken</a></p>
+  <script>
+  document.getElementById('windis-band5-play').addEventListener('click',function(){
+    var player=document.getElementById('windis-band5-player');
+    var frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/-Y58A_SH-OE?autoplay=1';
+    frame.title='Schnaufi – Tschu Tschu Wachau! | Die wilden Wachauer Windis – Musikvideo Band 5';
+    frame.style='display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px';
+    frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen=true;
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    player.replaceChildren(frame);
+  });
+  </script>
+</section>
 <section id="bookmagazin-windis" aria-labelledby="bookmagazin-windis-title" style="display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;gap:18px;background:#fff;border:1px solid #d5e1e9;border-left:5px solid #b78a45;border-radius:16px;padding:18px;margin:20px 0;box-shadow:0 6px 22px #153e6010">
 <a href="https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816" aria-label="Windis Band 15 als Hardcover bei epubli ansehen"><img src="images/ebooks/windis-duernsteiner-weihnachtsmarkt.jpg" alt="Covermotiv zu Die wilden Wachauer Windis auf dem Dürnsteiner Weihnachtsmarkt" width="88" height="129" loading="eager" decoding="async" style="display:block;width:88px;height:129px;object-fit:contain;border-radius:5px;box-shadow:0 4px 14px #153e6025"></a>
 <div><p style="margin:0 0 5px;color:#456a80;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase">Aktuelle Buchvorstellung · Bookmagazin</p><h2 id="bookmagazin-windis-title" style="margin:0 0 7px;font:700 clamp(20px,2.7vw,28px)/1.25 Georgia,serif;color:#153c5b">Die wilden Wachauer Windis auf dem Dürnsteiner Weihnachtsmarkt · Band 15</h2><p style="margin:0 0 13px;color:#4b6173">Bookmagazin stellt das Weihnachtsabenteuer der drei Windhunde vor – mit Interview, Leseprobe und Bezugslinks.</p><a class="book-action" href="https://www.epubli.com/shop/die-wilden-wachauer-windis-auf-dem-duernsteiner-weihnachtsmarkt-9783565882816" style="display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:10px 15px;border-radius:9px;background:#0c4867;color:#fff;text-decoration:none;font-weight:800">Hardcover bei epubli bestellen</a>
