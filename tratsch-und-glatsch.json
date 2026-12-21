@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-21",
-  "editionLabel": "Montag, 21. Dezember 2026",
+  "editionDate": "2026-12-22",
+  "editionLabel": "Dienstag, 22. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -10,15 +10,9 @@
       "sourceLabel": "Donau Niederösterreich"
     },
     {
-      "title": "Mutterberatung",
-      "text": "Aggsbach Markt · 21.12.2026. Aggsbach Markt 48 3641 Aggsbach Markt",
-      "source": "https://www.aggsbach.gv.at/Mutterberatung",
-      "sourceLabel": "Gemeindekalender"
-    },
-    {
       "title": "Spitzer Adventfensterkalender",
-      "text": "Spitz · 21.12.2026, 17:00 Uhr. Gasthof Ruine Hinterhaus",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085213-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "text": "Spitz · 22.12.2026, 17:00 Uhr. Weingut Schneeweis",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085214-1915&gnr_search=1915&menuonr=223779105&typ=0",
       "sourceLabel": "Gemeindekalender"
     }
   ],
@@ -59,20 +53,6 @@
     }
   ],
   "events": [
-    {
-      "date": "21.12.2026",
-      "place": "Aggsbach Markt",
-      "title": "Mutterberatung",
-      "note": "Aggsbach Markt 48 3641 Aggsbach Markt",
-      "url": "https://www.aggsbach.gv.at/Mutterberatung"
-    },
-    {
-      "date": "21.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Gasthof Ruine Hinterhaus",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085213-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
     {
       "date": "22.12.2026, 17:00 Uhr",
       "place": "Spitz",
@@ -127,10 +107,10 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 21.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 22.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-21T00:39:46.792597+01:00"
+  "sourceCheckedAt": "2026-12-22T00:04:55.422788+01:00"
 }
