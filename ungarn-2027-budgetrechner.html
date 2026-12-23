@@ -101,11 +101,14 @@ function calculate(){
 const values=fields.map(field=>field.value.trim()===""?NaN:field.valueAsNumber);
 if(values.some(value=>!Number.isFinite(value)||value<0)){
 result.hidden=true;intro.textContent="Bitte alle sechs Felder mit gültigen, nichtnegativen Eurobeträgen ausfüllen. Unbekannte Werte sind kein Nullbetrag.";return;}
-const [incomeCurrent,costCurrent,incomeHungary,costHungary,moveCost,savings]=values;
+// Geldbeträge in ganzen Cent rechnen; erst für die Anzeige in Euro umwandeln.
+const [incomeCurrent,costCurrent,incomeHungary,costHungary,moveCost,savings]=values.map(value=>Math.round(value*100));
 const oldNet=incomeCurrent-costCurrent, newNet=incomeHungary-costHungary, delta=newNet-oldNet, reserve=savings-moveCost;
-put("surplusCurrent",format.format(oldNet));put("surplusHungary",format.format(newNet));
-put("difference",(delta>=0?"+":"")+format.format(delta));
-put("remaining",format.format(reserve));
+if(![incomeCurrent,costCurrent,incomeHungary,costHungary,moveCost,savings,oldNet,newNet,delta,reserve].every(Number.isSafeInteger)){
+result.hidden=true;intro.textContent="Bitte gültige Eurobeträge in einem berechenbaren Bereich eingeben.";return;}
+put("surplusCurrent",format.format(oldNet/100));put("surplusHungary",format.format(newNet/100));
+put("difference",(delta>=0?"+":"")+format.format(delta/100));
+put("remaining",format.format(reserve/100));
 put("breakEven",moveCost===0?"Keine Einmalkosten angesetzt":delta>0?Math.ceil(moveCost/delta)+" Monate (rechnerisch)":"Bei diesem Budget kein positiver Ausgleich");
 let cautions=[];
 if(reserve<0)cautions.push("Die eingetragenen liquiden Rücklagen reichen für die angesetzten Umzugskosten nicht aus.");
