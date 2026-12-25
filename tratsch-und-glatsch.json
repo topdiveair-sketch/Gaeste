@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-24",
-  "editionLabel": "Donnerstag, 24. Dezember 2026",
+  "editionDate": "2026-12-25",
+  "editionLabel": "Freitag, 25. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -8,24 +8,6 @@
       "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "source": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz",
       "sourceLabel": "Donau Niederösterreich"
-    },
-    {
-      "title": "Turmblasen vor der Pfarrkirche",
-      "text": "Aggsbach Markt · 24.12.2026. Pfarrkirche",
-      "source": "https://www.aggsbach.gv.at/Turmblasen_vor_der_Pfarrkirche_1",
-      "sourceLabel": "Gemeindekalender"
-    },
-    {
-      "title": "Weihnachtskindergarten Turnverein Spitz",
-      "text": "Spitz · 24.12.2026, 14:00 - 16:00 Uhr. Turnsaal im Alten Rathaus",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085219-1915&gnr_search=1915&menuonr=223779105&typ=0",
-      "sourceLabel": "Gemeindekalender"
-    },
-    {
-      "title": "Friedhofsingen",
-      "text": "Spitz · 24.12.2026, 17:00 Uhr. Friedhof Spitz",
-      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085220-1915&gnr_search=1915&menuonr=223779105&typ=0",
-      "sourceLabel": "Gemeindekalender"
     }
   ],
   "outdoor": [
@@ -66,41 +48,6 @@
   ],
   "events": [
     {
-      "date": "24.12.2026",
-      "place": "Aggsbach Markt",
-      "title": "Turmblasen vor der Pfarrkirche",
-      "note": "Pfarrkirche",
-      "url": "https://www.aggsbach.gv.at/Turmblasen_vor_der_Pfarrkirche_1"
-    },
-    {
-      "date": "24.12.2026, 14:00 - 16:00 Uhr",
-      "place": "Spitz",
-      "title": "Weihnachtskindergarten Turnverein Spitz",
-      "note": "Turnsaal im Alten Rathaus",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085219-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "24.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Friedhofsingen",
-      "note": "Friedhof Spitz",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085220-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "24.12.2026, 17:00 Uhr",
-      "place": "Spitz",
-      "title": "Spitzer Adventfensterkalender",
-      "note": "Pfarrkirche",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085216-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
-      "date": "24.12.2026, 20:00 Uhr",
-      "place": "Spitz",
-      "title": "Christmette",
-      "note": "Pfarrkirche Spitz",
-      "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085221-1915&gnr_search=1915&menuonr=223779105&typ=0"
-    },
-    {
       "date": "31.12.2026, 16:00 Uhr",
       "place": "Spitz",
       "title": "Jahresdankmesse",
@@ -112,10 +59,10 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 24.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 25.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-24T01:27:36.343221+01:00"
+  "sourceCheckedAt": "2026-12-25T01:19:39.147561+01:00"
 }
