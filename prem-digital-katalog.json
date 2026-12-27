@@ -161,7 +161,12 @@
           "url": "https://buy.stripe.com/28E9AU7utcxV4sf3EK6c000",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Softcover",
@@ -197,7 +202,12 @@
           "url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -255,7 +265,12 @@
           "url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -389,7 +404,12 @@
           "url": "https://buy.stripe.com/4gM28s6qp9lJf6Tgrw6c007",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "Amazon.de · Taschenbuch",
@@ -429,7 +449,12 @@
           "url": "https://buy.stripe.com/7sY5kE8yxbtRcYL4IO6c008",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "Amazon.de · Taschenbuch",
@@ -469,7 +494,12 @@
           "url": "https://buy.stripe.com/aFa9AU2a955t8Ivdfk6c005",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -503,7 +533,12 @@
           "url": "https://buy.stripe.com/fZufZi165apN9Mz0sy6c006",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -543,7 +578,12 @@
           "url": "https://buy.stripe.com/cNieVe4ihgOb7Erb7c6c009",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -1203,7 +1243,12 @@
           "url": "https://buy.stripe.com/eVqaEY5ml55tgaX7V06c004",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -1247,7 +1292,7 @@
       "edition_ids": [
         "B0G6T3WB7Y"
       ],
-      "teaser": "Ein gesellschaftspolitischer Titel für Leser, die sich mit Macht und ihren Strukturen beschäftigen."
+      "teaser": "Ein gesellschaftspolitischer Titel für Leser, die sich mit Macht und ihren Strukturen beschäftigen. Die Zuordnung der früheren Händlerausgabe zum eigenen Buchprogramm ist offen (abweichender Autorenname laut früherer Prüfung)."
     },
     {
       "id": "bestand-weltkrieg-ohne-kriegserklarung",
@@ -1544,7 +1589,12 @@
           "url": "https://buy.stripe.com/dRmcN67ut9lJf6T1wC6c002",
           "status": "active_stripe",
           "source_age": "earlier",
-          "price_eur": 9.9
+          "price_eur": 9.9,
+          "checked_on": "2026-12-27",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
         },
         {
           "label": "epubli · Taschenbuch",
@@ -1734,12 +1784,12 @@
       "category": "auswandern",
       "isbn": "9798278625858",
       "edition": "Taschenbuch",
-      "teaser": "Das Renten-Exil-Handbuch für Leser, die einen Ruhestand im Ausland erwägen und einen Plan B entwickeln möchten.",
+      "teaser": "Ein früherer Buchlisteneintrag zum Ruhestand im Ausland. Zuordnung zum eigenen Buchprogramm offen: Beim Händler wird MC Gou als Autor genannt.",
       "offers": [
         {
-          "label": "Hatchards (UK) · Taschenbuch",
+          "label": "Hatchards (UK) · nicht bestätigter Bezugsweg",
           "url": "https://www.hatchards.co.uk/book/nur-weg-von-deutschland/mc-gou/9798278625858",
-          "status": "product_page",
+          "status": "unconfirmed",
           "isbn": "9798278625858",
           "source_age": "earlier"
         }
