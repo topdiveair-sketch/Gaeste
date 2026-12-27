@@ -81,7 +81,8 @@ async function checkPremDigitalLinks(browser, { catalogHtml, catalogJson, ufoHtm
     await page.locator('#search-reset').click();
     assert.equal(await page.locator('#search').inputValue(), '');
     await page.locator('#search').fill('Windis');
-    assert.match(await page.locator('#search-status').innerText(), /17 passende Bucheinträge/);
+    // 17 numbered German volumes plus the English Windis edition; the series overview is not a book entry.
+    assert.match(await page.locator('#search-status').innerText(), /18 passende Bucheinträge/);
     await checkWidth();
 
     await page.goto(origin + directoryPath, { waitUntil: 'domcontentloaded' });
