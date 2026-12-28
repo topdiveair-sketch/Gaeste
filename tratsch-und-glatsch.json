@@ -1,13 +1,19 @@
 {
-  "editionDate": "2026-12-27",
-  "editionLabel": "Sonntag, 27. Dezember 2026",
-  "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
+  "editionDate": "2026-12-28",
+  "editionLabel": "Montag, 28. Dezember 2026",
+  "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, Heurigenzeiten soweit eindeutig bestätigt sowie offizielle Wegehinweise.",
   "important": [
     {
       "title": "Hinweis zum Welterbesteig",
       "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "source": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz",
       "sourceLabel": "Donau Niederösterreich"
+    },
+    {
+      "title": "Weinterrasse Kropf – Öffnungszeiten ungeprüft",
+      "text": "Die Quelle war nicht erreichbar oder ihre Öffnungszeiten nicht eindeutig auswertbar. Kein Öffnungsstatus bestätigt; bitte direkt nachfragen.",
+      "source": "https://www.weinbau-kropf.at/",
+      "sourceLabel": "Originalquelle"
     }
   ],
   "outdoor": [
@@ -59,10 +65,17 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 27.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 28.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
-    "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."
+    "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen.",
+    "Nicht bestätigte Öffnungszeiten: Weinterrasse Kropf. Diese Betriebe werden nicht als geöffnet angezeigt."
+  ],
+  "unverifiedHeurigen": [
+    {
+      "name": "Weinterrasse Kropf",
+      "url": "https://www.weinbau-kropf.at/"
+    }
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-27T00:43:37.356253+01:00"
+  "sourceCheckedAt": "2026-12-28T07:38:15.426250+01:00"
 }
