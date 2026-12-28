@@ -143,6 +143,182 @@
   ],
   "books": [
     {
+      "id": "ungarn-2027",
+      "category": "auswandern",
+      "title": "Ungarn 2027 – Digitalbuch für Auswanderer",
+      "author": "J.F.X. Prem",
+      "edition": "Online-Ausgabe 2027",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
+      "price_eur": 9.9,
+      "subcategory": "Auswanderer-Ratgeber",
+      "cover_url": "images/ebooks/ungarn-2027.jpg",
+      "cover_alt": "Bisheriges Covermotiv der Ungarn-Ausgabe – Gestaltung des neuen Digitalbuchcovers noch zu prüfen",
+      "teaser": "Lässt sich der Ruhestand in Ungarn mit dem eigenen Budget verwirklichen? Rente, Wohnen, laufende Kosten, Krankenversicherung und Behördenwege realistisch vorbereiten. Mit Budgetrechner, Checkliste und Quellenhinweisen in der Online-Ausgabe 2027.",
+      "sample_url": "ungarn-2027-leseprobe.html",
+      "tools_url": "ungarn-2027-werkzeuge.html",
+      "buy_url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch · 29,90 €",
+          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565868742",
+          "status": "live_buy",
+          "isbn": "9783565868742",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 29.9
+        },
+        {
+          "label": "epubli · EPUB · 9,99 €",
+          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565877911",
+          "status": "live_buy",
+          "isbn": "9783565877911",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 9.99
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HT3P8XK1",
+          "status": "live_buy",
+          "asin": "B0HT3P8XK1",
+          "checked_on": "2026-12-28",
+          "source_age": "today",
+          "isbn": "9798145898095"
+        },
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9,
+          "checked_on": "2026-12-28",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
+        },
+        {
+          "label": "Morawa (AT) · EPUB",
+          "url": "https://www.morawa.at/detail/ISBN-2244096762079/Prem-J.F.X./Ungarn-f%C3%BCr-Rentner-2027",
+          "status": "product_page",
+          "source_age": "earlier"
+        },
+        {
+          "label": "preigu · Taschenbuch",
+          "url": "https://preigu.de/buecher/ungarn-fuer-rentner-2027/138394972",
+          "status": "product_page",
+          "isbn": "9783565868742",
+          "source_age": "earlier"
+        },
+        {
+          "label": "Amazon.de · frühere Ausgabe",
+          "url": "https://www.amazon.de/dp/B0HQ4M32NL",
+          "status": "unconfirmed",
+          "asin": "B0HQ4M32NL"
+        }
+      ],
+      "edition_ids": [
+        "9783565868742",
+        "9783565877911",
+        "B0HT3P8XK1",
+        "9798145898095",
+        "B0HQ4M32NL",
+        "9798167220447"
+      ]
+    },
+    {
+      "id": "griechenland-2027-reader",
+      "category": "auswandern",
+      "title": "Auswandern nach Griechenland",
+      "author": "J.F.X. Prem",
+      "subtitle": "Der ehrliche Praxisratgeber für Auswanderer",
+      "edition": "Interaktive Digital Edition 2027",
+      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
+      "price_eur": 9.9,
+      "subcategory": "Auswanderer-Ratgeber",
+      "cover_url": "images/ebooks/griechenland-2027-3d-nov26.webp",
+      "cover_alt": "3D-Werbemotiv Griechenland 2027 von J.F.X. Prem – Bild zur Online-Digitalausgabe",
+      "teaser": "Reicht die Rente für einen Neustart in Griechenland? Der Ratgeber für Auswanderer und Ruheständler behandelt Wohnen, Lebenshaltungskosten, Krankenversicherung, Steuern, Behörden und Alltag. Die Online-Ausgabe 2027 enthält Budgetrechner und Umzugscheckliste.",
+      "sample_url": "griechenland-2027-leseprobe.html",
+      "tools_url": "griechenland-2027-werkzeuge.html",
+      "buy_url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
+      "offers": [
+        {
+          "label": "epubli · Taschenbuch · 29,90 €",
+          "url": "https://www.epubli.com/shop/auswandern-nach-griechenland-9783565859511",
+          "status": "live_buy",
+          "isbn": "9783565859511",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 29.9
+        },
+        {
+          "label": "epubli · EPUB · 9,99 €",
+          "url": "https://www.epubli.com/shop/auswandern-nach-griechenland-2027-9783565875573",
+          "status": "live_buy",
+          "isbn": "9783565875573",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 9.99
+        },
+        {
+          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
+          "url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
+          "status": "active_stripe",
+          "source_age": "today",
+          "price_eur": 9.9,
+          "checked_on": "2026-12-28",
+          "checkout_visible": true,
+          "checkout_merchant": "Zuhause am Bach",
+          "checkout_price_eur": 9.9,
+          "checkout_test_order": false
+        },
+        {
+          "label": "Morawa (AT) · EPUB",
+          "url": "https://www.morawa.at/detail/ISBN-2244096618789/Prem-J.F.X./Auswandern-nach-Griechenland-2027",
+          "status": "product_page",
+          "source_age": "earlier"
+        },
+        {
+          "label": "Amazon.de · Taschenbuch",
+          "url": "https://www.amazon.de/dp/B0HRJC5JSZ",
+          "status": "unconfirmed",
+          "asin": "B0HRJC5JSZ",
+          "checked_on": "2026-12-28"
+        }
+      ],
+      "edition_ids": [
+        "9783565859511",
+        "9783565875573",
+        "B0HRJC5JSZ"
+      ]
+    },
+    {
+      "id": "under-pressure-us",
+      "title": "Under Pressure – Life After Decades Underwater",
+      "author": "Johann Prem",
+      "category": "gesundheit-leben",
+      "edition": "US English · Paperback",
+      "cover_url": "images/ebooks/under-pressure-us-promo.jpg",
+      "detail_url": "under-pressure-us.html",
+      "sample_url": "under-pressure-us-reading-sample.pdf",
+      "teaser": "U.S. English edition. A former military and commercial diver and diving instructor reflects on 22,502 dives and approximately 16,000 hours underwater (the author’s own records). A personal account of occupational diving and life after the last dive, not medical advice.",
+      "offers": [
+        {
+          "label": "Amazon.com · U.S. paperback (Verfügbarkeit prüfen)",
+          "url": "https://www.amazon.com/dp/B0HWRN9ZST",
+          "status": "unconfirmed",
+          "asin": "B0HWRN9ZST",
+          "checked_on": "2026-12-28"
+        }
+      ],
+      "edition_ids": [
+        "B0HWRN9ZST",
+        "9798153915173"
+      ],
+      "status": "bibliografisch_erfasst"
+    },
+    {
       "id": "unter-druck-digital",
       "category": "gesundheit-leben",
       "subcategory": "Gesundheit · Erfahrungsberichte",
@@ -178,148 +354,6 @@
       ],
       "edition_ids": [
         "9783565956425"
-      ]
-    },
-    {
-      "id": "griechenland-2027-reader",
-      "category": "auswandern",
-      "title": "Auswandern nach Griechenland",
-      "author": "J.F.X. Prem",
-      "subtitle": "Der ehrliche Praxisratgeber für Auswanderer",
-      "edition": "Interaktive Digital Edition 2027",
-      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
-      "price_eur": 9.9,
-      "subcategory": "Auswanderer-Ratgeber",
-      "cover_url": "images/ebooks/griechenland-2027-3d-nov26.webp",
-      "cover_alt": "3D-Werbemotiv Griechenland 2027 von J.F.X. Prem – Bild zur Online-Digitalausgabe",
-      "teaser": "Reicht die Rente für einen Neustart in Griechenland? Der Ratgeber für Auswanderer und Ruheständler behandelt Wohnen, Lebenshaltungskosten, Krankenversicherung, Steuern, Behörden und Alltag. Die Online-Ausgabe 2027 enthält Budgetrechner und Umzugscheckliste.",
-      "sample_url": "griechenland-2027-leseprobe.html",
-      "tools_url": "griechenland-2027-werkzeuge.html",
-      "buy_url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
-      "offers": [
-        {
-          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
-          "url": "https://buy.stripe.com/9B64gA5mlapNe2Pdfk6c003",
-          "status": "active_stripe",
-          "source_age": "earlier",
-          "price_eur": 9.9,
-          "checked_on": "2026-12-27",
-          "checkout_visible": true,
-          "checkout_merchant": "Zuhause am Bach",
-          "checkout_price_eur": 9.9,
-          "checkout_test_order": false
-        },
-        {
-          "label": "epubli · Taschenbuch",
-          "url": "https://www.epubli.com/shop/auswandern-nach-griechenland-9783565859511",
-          "status": "live_buy",
-          "isbn": "9783565859511",
-          "source_age": "earlier",
-          "checked_on": "2026-12-27",
-          "price_eur": 29.9
-        },
-        {
-          "label": "epubli · EPUB",
-          "url": "https://www.epubli.com/shop/auswandern-nach-griechenland-2027-9783565875573",
-          "status": "product_page",
-          "isbn": "9783565875573",
-          "source_age": "earlier"
-        },
-        {
-          "label": "Morawa (AT) · EPUB",
-          "url": "https://www.morawa.at/detail/ISBN-2244096618789/Prem-J.F.X./Auswandern-nach-Griechenland-2027",
-          "status": "product_page",
-          "source_age": "earlier"
-        },
-        {
-          "label": "Amazon.de · Taschenbuch",
-          "url": "https://www.amazon.de/dp/B0HRJC5JSZ",
-          "status": "unconfirmed",
-          "asin": "B0HRJC5JSZ"
-        }
-      ],
-      "edition_ids": [
-        "9783565859511",
-        "9783565875573",
-        "B0HRJC5JSZ"
-      ]
-    },
-    {
-      "id": "ungarn-2027",
-      "category": "auswandern",
-      "title": "Ungarn 2027 – Digitalbuch für Auswanderer",
-      "author": "J.F.X. Prem",
-      "edition": "Online-Ausgabe 2027",
-      "status": "direktkauf_aktiv_unvollstaendig_geprueft",
-      "price_eur": 9.9,
-      "subcategory": "Auswanderer-Ratgeber",
-      "cover_url": "images/ebooks/ungarn-2027.jpg",
-      "cover_alt": "Bisheriges Covermotiv der Ungarn-Ausgabe – Gestaltung des neuen Digitalbuchcovers noch zu prüfen",
-      "teaser": "Lässt sich der Ruhestand in Ungarn mit dem eigenen Budget verwirklichen? Rente, Wohnen, laufende Kosten, Krankenversicherung und Behördenwege realistisch vorbereiten. Mit Budgetrechner, Checkliste und Quellenhinweisen in der Online-Ausgabe 2027.",
-      "sample_url": "ungarn-2027-leseprobe.html",
-      "tools_url": "ungarn-2027-werkzeuge.html",
-      "buy_url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
-      "offers": [
-        {
-          "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
-          "url": "https://buy.stripe.com/3cI4gA5ml2Xl1g32AG6c001",
-          "status": "active_stripe",
-          "source_age": "earlier",
-          "price_eur": 9.9,
-          "checked_on": "2026-12-27",
-          "checkout_visible": true,
-          "checkout_merchant": "Zuhause am Bach",
-          "checkout_price_eur": 9.9,
-          "checkout_test_order": false
-        },
-        {
-          "label": "epubli · Taschenbuch",
-          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565868742",
-          "status": "live_buy",
-          "isbn": "9783565868742",
-          "source_age": "earlier",
-          "checked_on": "2026-12-27",
-          "price_eur": 29.9
-        },
-        {
-          "label": "epubli · EPUB",
-          "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565877911",
-          "status": "product_page",
-          "isbn": "9783565877911",
-          "source_age": "earlier"
-        },
-        {
-          "label": "Morawa (AT) · EPUB",
-          "url": "https://www.morawa.at/detail/ISBN-2244096762079/Prem-J.F.X./Ungarn-f%C3%BCr-Rentner-2027",
-          "status": "product_page",
-          "source_age": "earlier"
-        },
-        {
-          "label": "preigu · Taschenbuch",
-          "url": "https://preigu.de/buecher/ungarn-fuer-rentner-2027/138394972",
-          "status": "product_page",
-          "isbn": "9783565868742",
-          "source_age": "earlier"
-        },
-        {
-          "label": "Amazon.de · Taschenbuch",
-          "url": "https://www.amazon.de/dp/B0HT3P8XK1",
-          "status": "unconfirmed",
-          "asin": "B0HT3P8XK1"
-        },
-        {
-          "label": "Amazon.de · frühere Ausgabe",
-          "url": "https://www.amazon.de/dp/B0HQ4M32NL",
-          "status": "unconfirmed",
-          "asin": "B0HQ4M32NL"
-        }
-      ],
-      "edition_ids": [
-        "9783565868742",
-        "9783565877911",
-        "B0HT3P8XK1",
-        "B0HQ4M32NL",
-        "9798167220447"
       ]
     },
     {
@@ -1859,30 +1893,6 @@
       "isbn": "9798244475425"
     },
     {
-      "id": "under-pressure-us",
-      "title": "Under Pressure – Life After Decades Underwater",
-      "author": "Johann Prem",
-      "category": "gesundheit-leben",
-      "edition": "US English · Paperback",
-      "cover_url": "images/ebooks/under-pressure-us-promo.jpg",
-      "detail_url": "under-pressure-us.html",
-      "sample_url": "under-pressure-us-reading-sample.pdf",
-      "teaser": "U.S. English edition. A former military and commercial diver and diving instructor reflects on 22,502 dives and approximately 16,000 hours underwater (the author’s own records). A personal account of occupational diving and life after the last dive, not medical advice.",
-      "offers": [
-        {
-          "label": "Amazon.com · U.S. paperback",
-          "url": "https://www.amazon.com/dp/B0HWRN9ZST",
-          "status": "unconfirmed",
-          "asin": "B0HWRN9ZST"
-        }
-      ],
-      "edition_ids": [
-        "B0HWRN9ZST",
-        "9798153915173"
-      ],
-      "status": "bibliografisch_erfasst"
-    },
-    {
       "id": "wachauer-gaestebuch-2026",
       "title": "Zuhause am Bach – Das Wachauer Gästebuch 2026",
       "author": "Johann Prem",
@@ -2001,6 +2011,5 @@
       "status": "bibliografisch_erfasst",
       "teaser": "Franz Xaver zieht mit Resi und drei Hunden von Bayern in die Wachau. Ein Streit um ein angebliches Zufahrtsrecht entwickelt sich zur Krimigeschichte. Satire über das Ankommen in einer neuen Heimat – mit Eisenbahnbaustellen und österreichischen Eigenheiten."
     }
-  ],
-  "last_content_reviewed": "2026-12-27"
+  ]
 }
