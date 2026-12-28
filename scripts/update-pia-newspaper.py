@@ -2,7 +2,8 @@
 """Independent, fail-closed newspaper backup using public primary sources.
 
 No LLM, API key, paid service or date-only rollover. An existing editorial
-edition for today takes priority. Changed source layouts fail before writing.
+edition for today takes priority. Unverifiable Heurigen are omitted and
+explicitly marked; critical calendar and route sources still fail closed.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
@@ -188,18 +189,34 @@ def build(sources, now):
     events = calendar_events(sources["aggsbach"], "Aggsbach Markt", SOURCES["aggsbach"], today)
     events += calendar_events(sources["spitz"], "Spitz", SOURCES["spitz"], today)
     events.sort(key=lambda item: (datetime.strptime(item["date"][:10], "%d.%m.%Y"), item["place"], item["date"]))
-    heurigen = kropf_heurigen(sources["kropf"], today) + denk_heurigen(sources["denk"], today)
+    heurigen, unavailable_heurigen = [], []
+    for key, name, parse in (("kropf", "Weinterrasse Kropf", kropf_heurigen),
+                              ("denk", "Weingartlerei Denk Petra", denk_heurigen)):
+        try:
+            if key not in sources:
+                raise ValueError("Source unavailable")
+            heurigen.extend(parse(sources[key], today))
+        except (ValueError, KeyError) as exc:
+            print(f"Warning: {name}: {exc}")
+            unavailable_heurigen.append({"name": name, "url": SOURCES[key]})
     routes = outdoor(sources)
     todays = [item for item in events if item["date"].startswith(today.strftime("%d.%m.%Y"))]
     important = [{"title": item["title"], "text": f'{item["place"]} · {item["date"]}. {item["note"]}', "source": item["url"], "sourceLabel": "Gemeindekalender"} for item in todays[:3]]
     important.insert(0, {"title": "Hinweis zum Welterbesteig", "text": routes[0]["text"], "source": SOURCES["trail"], "sourceLabel": "Donau Niederösterreich"})
+    if unavailable_heurigen:
+        important.extend({"title": item["name"] + " – Öffnungszeiten ungeprüft",
+                          "text": "Die Quelle war nicht erreichbar oder ihre Öffnungszeiten nicht eindeutig auswertbar. Kein Öffnungsstatus bestätigt; bitte direkt nachfragen.",
+                          "source": item["url"], "sourceLabel": "Originalquelle"}
+                         for item in unavailable_heurigen)
     return {"editionDate": today.isoformat(), "editionLabel": f"{WEEKDAYS[today.weekday()]}, {today.day}. {MONTHS[today.month - 1]} {today.year}",
-            "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, bestätigte Heurigenzeiten in Weißenkirchen und Wösendorf sowie offizielle Wegehinweise.",
+            "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, Heurigenzeiten soweit eindeutig bestätigt sowie offizielle Wegehinweise.",
             "important": important, "outdoor": routes, "events": events, "heurigen": heurigen, "openingSoon": [],
             "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
             "goodToKnow": ["Automatische Quellenprüfung am " + today.strftime("%d.%m.%Y") + "; keine telefonische Bestätigung. Liste nicht vollständig.",
                           "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
-                          "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."],
+                          "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen."]
+                         + (["Nicht bestätigte Öffnungszeiten: " + ", ".join(item["name"] for item in unavailable_heurigen) + ". Diese Betriebe werden nicht als geöffnet angezeigt."] if unavailable_heurigen else []),
+            "unverifiedHeurigen": unavailable_heurigen,
             "updateMethod": "official-source-backup", "sourceCheckedAt": now.isoformat()}
 
 
@@ -224,8 +241,19 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "tratsch-und-glatsch.json")
     args = parser.parse_args()
     now = datetime.now(VIENNA)
+    # Optional Heurigen failures must not suppress the rest of the new edition.
+    # Critical sources retain the existing fail-closed behavior.
     with ThreadPoolExecutor(max_workers=6) as pool:
-        sources = dict(pool.map(fetch_source, SOURCES.items()))
+        futures = {key: pool.submit(fetch_source, (key, url)) for key, url in SOURCES.items()}
+        sources = {}
+        for key, future in futures.items():
+            try:
+                source_key, html = future.result()
+                sources[source_key] = html
+            except Exception as exc:
+                if key not in ("kropf", "denk"):
+                    raise
+                print(f"Warning: optional source {key} unavailable: {exc}")
     edition = build(sources, now)
     print(json.dumps({"date": edition["editionDate"], "events": len(edition["events"]), "heurigen": len(edition["heurigen"]), "sources": len(sources)}, ensure_ascii=False))
     if args.check:
