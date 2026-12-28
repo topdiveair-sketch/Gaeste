@@ -177,6 +177,26 @@
           "price_eur": 9.99
         },
         {
+          "label": "Google Play Books (AT) · E-Book · 9,99 €",
+          "url": "https://play.google.com/store/books/details/J_F_X_Prem_Ungarn_f%C3%BCr_Rentner_2027?id=58YxEgAAQBAJ&hl=de&gl=AT",
+          "status": "live_buy",
+          "isbn": "9783565877911",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 9.99,
+          "note": "epubli-Vertrieb; Kaufoption im österreichischen Shop sichtbar. Keine Testbestellung."
+        },
+        {
+          "label": "Rakuten Kobo (AT) · EPUB · 9,99 €",
+          "url": "https://www.kobo.com/at/de/ebook/ungarn-fur-rentner-2027",
+          "status": "live_buy",
+          "isbn": "9783565877911",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 9.99,
+          "note": "epubli-Vertrieb; Kaufoption im österreichischen Shop sichtbar. Keine Testbestellung."
+        },
+        {
           "label": "Amazon.de · Taschenbuch",
           "url": "https://www.amazon.de/dp/B0HT3P8XK1",
           "status": "live_buy",
@@ -260,6 +280,26 @@
           "source_age": "today",
           "checked_on": "2026-12-28",
           "price_eur": 9.99
+        },
+        {
+          "label": "Google Play Books (AT) · E-Book · 9,99 €",
+          "url": "https://play.google.com/store/books/details/J_F_X_Prem_Auswandern_nach_Griechenland_2027?id=j2IvEgAAQBAJ&hl=de&gl=AT",
+          "status": "live_buy",
+          "isbn": "9783565875573",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 9.99,
+          "note": "epubli-Vertrieb; Kaufoption im österreichischen Shop sichtbar. Keine Testbestellung."
+        },
+        {
+          "label": "Rakuten Kobo (AT) · EPUB · 9,99 €",
+          "url": "https://www.kobo.com/at/de/ebook/auswandern-nach-griechenland-2027",
+          "status": "live_buy",
+          "isbn": "9783565875573",
+          "source_age": "today",
+          "checked_on": "2026-12-28",
+          "price_eur": 9.99,
+          "note": "epubli-Vertrieb; Kaufoption im österreichischen Shop sichtbar. Keine Testbestellung."
         },
         {
           "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
