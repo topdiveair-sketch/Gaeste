@@ -70,6 +70,41 @@ class NewspaperTests(unittest.TestCase):
         self.assertIn('nicht als aufgehoben', edition['outdoor'][0]['text'])
         self.assertIsInstance(edition['piaTip'], str)
 
+    def test_unrecognized_or_missing_heurigen_does_not_block_edition(self):
+        sources = {'aggsbach': 'gefundene Veranstaltungen' + simple_row('02.12.2026'),
+                   'spitz': 'gefundene Veranstaltungen' + simple_row('02.12.2026'),
+                   'kropf': '<h2>Heurigen</h2><p>Neue Termine folgen.</p>',
+                   'denk': DENK, 'trail': '<p>Welterbesteig</p>', 'cycle': '<p>Donauradweg</p>'}
+        now = datetime.fromisoformat('2026-12-01T23:30:00+00:00')
+        for change in (False, True):
+            with self.subTest(missing=change):
+                if change:
+                    del sources['kropf']
+                edition = pia.build(sources, now)
+                self.assertEqual(edition['editionDate'], '2026-12-02')
+                self.assertEqual([h['name'] for h in edition['heurigen']], ['Weingartlerei Denk Petra'])
+                self.assertEqual(edition['unverifiedHeurigen'][0]['name'], 'Weinterrasse Kropf')
+                self.assertTrue(any('Öffnungszeiten ungeprüft' in item['title'] for item in edition['important']))
+                self.assertEqual(len(edition['events']), 2)
+
+    def test_optional_fetch_failure_publishes_verified_remainder(self):
+        sources = {'aggsbach': 'gefundene Veranstaltungen' + simple_row('02.12.2026'),
+                   'spitz': 'gefundene Veranstaltungen' + simple_row('02.12.2026'),
+                   'trail': '<p>Welterbesteig</p>', 'cycle': '<p>Donauradweg</p>'}
+        def fetch(item):
+            key, url = item
+            if key not in sources:
+                raise RuntimeError('offline')
+            return key, sources[key]
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / 'edition.json'
+            with patch.object(pia, 'fetch_source', side_effect=fetch), patch('sys.argv', ['update', '--output', str(output)]):
+                pia.main()
+            import json
+            edition = json.loads(output.read_text())
+            self.assertEqual(len(edition['unverifiedHeurigen']), 2)
+            self.assertEqual(edition['heurigen'], [])
+
     def test_failed_source_keeps_existing_file_unchanged(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / 'edition.json'
