@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-28",
-  "editionLabel": "Montag, 28. Dezember 2026",
+  "editionDate": "2026-12-29",
+  "editionLabel": "Dienstag, 29. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, Heurigenzeiten soweit eindeutig bestätigt sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -65,7 +65,7 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 28.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 29.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen.",
     "Nicht bestätigte Öffnungszeiten: Weinterrasse Kropf. Diese Betriebe werden nicht als geöffnet angezeigt."
@@ -77,5 +77,5 @@
     }
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-28T07:38:15.426250+01:00"
+  "sourceCheckedAt": "2026-12-29T02:58:01.693643+01:00"
 }
