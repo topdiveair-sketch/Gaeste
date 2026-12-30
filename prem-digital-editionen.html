@@ -491,7 +491,8 @@ main.is-filtering>section:not(#statistik-einstellungen),main.is-filtering>#press
 <p class="teaser shop-book-summary">Wien, 2147: Ein lebendes BioNet ermöglicht Reisen in Minuten, aber Millionen Menschen dürfen ihre Sektoren nicht verlassen. Als Wartungstechnikerin Mara Stein im alten Bahntunnel eine unerlaubte Rekonstruktion entdeckt, beginnt der Kampf um Freiheit, Identität und die Kontrolle über das Netz.</p>
 <p style="margin:0;font-size:1.15rem;font-weight:800">9,90 €</p>
 <a class="book-action" href="https://buy.stripe.com/4gM28s6qp9lJf6Tgrw6c007" aria-label="DIE ADER – Ein Zukunftsthriller für 9,90 Euro kaufen" style="display:block;margin-top:auto;text-align:center;padding:11px;background:#0b355b;color:#fff;border-radius:7px;text-decoration:none;font-weight:750" >Online-Zugang kaufen · 9,90 €</a>
-<a class="book-action" href="die-ader-leseprobe.html">Kostenlose Leseprobe</a></article>
+<a class="book-action" href="die-ader-leseprobe.html">Kostenlose Leseprobe</a>
+<a class="book-action" href="https://www.youtube.com/playlist?list=PLE5pIIqslYxc" target="_blank" rel="noopener noreferrer" aria-label="DIE ADER: veröffentlichte Hörbuchkapitel kostenlos auf YouTube anhören" style="display:block;text-align:center;padding:11px;border:1px solid #0b355b;color:#0b355b;border-radius:7px;text-decoration:none;font-weight:750">Hörbuch kostenlos anhören (YouTube)</a></article>
 <article id="kauf-ufo" style="display:flex;flex-direction:column;gap:12px;background:#f8fafc;border:1px solid #dae4ed;border-radius:12px;padding:16px">
 <img src="images/ebooks/ufos-2027.jpg" alt="Buchcover UFOs und die nukleare Welt" loading="lazy" decoding="async" width="160" height="210" style="display:block;width:100%;height:180px;object-fit:contain">
 <h3 style="margin:0;color:#183048;font:700 19px/1.3 Georgia,serif"><a href="ufos-und-die-nukleare-welt-digitalbuch.html" style="color:inherit;text-decoration:underline;text-underline-offset:.12em">UFOs und die nukleare Welt</a></h3>
@@ -800,6 +801,7 @@ function makeBook(b){
  inside(b.tools_url,'Budgetrechner und Checkliste testen');
  const detail={ 'unter-druck-digital':'unter-druck-digitalbuch.html','die-ader':'die-ader-zukunftsthriller.html','unter-uns':'unter-uns-digitalbuch.html','die-stadt-darunter':'die-stadt-darunter.html','45-jahre':'45-jahre-die-rechnung-kommt-zum-schluss.html','ufos-nukleare-welt':'ufos-und-die-nukleare-welt-digitalbuch.html','bestand-leben-unter-der-sonne-balis':'bali-digitalbuch.html','bestand-auswandern-bulgarien':'bulgarien-digitalbuch.html','griechenland-2027-reader':'griechenland-2027-digitalbuch.html','ungarn-2027':'ungarn-2027-digitalbuch.html'};
  inside(b.detail_url||detail[b.id],'Buchinformationen');
+ if(b.id==='die-ader'){const a=makeEl('a','preview','Hörbuch kostenlos anhören (YouTube)');a.href='https://www.youtube.com/playlist?list=PLE5pIIqslYxc';a.target='_blank';a.rel='noopener noreferrer';card.append(a);}
  function isConfirmed(o){return ['active_stripe','product_page','live_buy'].includes(o.status)}
  function offer(parent,o){
   if(typeof o.url!=='string')return;
