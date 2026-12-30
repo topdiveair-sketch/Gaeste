@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-29",
-  "editionLabel": "Dienstag, 29. Dezember 2026",
+  "editionDate": "2026-12-30",
+  "editionLabel": "Mittwoch, 30. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, Heurigenzeiten soweit eindeutig bestätigt sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -59,13 +59,20 @@
       "title": "Jahresdankmesse",
       "note": "Pfarrkirche",
       "url": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085222-1915&gnr_search=1915&menuonr=223779105&typ=0"
+    },
+    {
+      "date": "06.01.2027",
+      "place": "Aggsbach Markt",
+      "title": "Pfarrkaffee nach der Heiligen Messe im Pfarrhof",
+      "note": "Aggsbach Markt 13 3641 Aggsbach Markt",
+      "url": "https://www.aggsbach.gv.at/system/web/veranstaltung.aspx?detailonr=228151839-1900&gnr_search=1900&menuonr=222921981&typ=0"
     }
   ],
   "heurigen": [],
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 29.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 30.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen.",
     "Nicht bestätigte Öffnungszeiten: Weinterrasse Kropf. Diese Betriebe werden nicht als geöffnet angezeigt."
@@ -77,5 +84,5 @@
     }
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-29T02:58:01.693643+01:00"
+  "sourceCheckedAt": "2026-12-30T06:07:43.312070+01:00"
 }
