@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://topdiveair-sketch.github.io/Gaeste/prem-digital-editionen.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topdiveair-sketch.github.io/Gaeste/griechenland-2027-digitalbuch.html</loc>
@@ -140,7 +140,7 @@
   <url><loc>https://topdiveair-sketch.github.io/Gaeste/autor-jfx-prem.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://topdiveair-sketch.github.io/Gaeste/autor-pia-ordelia.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://topdiveair-sketch.github.io/Gaeste/ufos-und-die-nukleare-welt-digitalbuch.html</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://topdiveair-sketch.github.io/Gaeste/buecher-gesamtverzeichnis.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://topdiveair-sketch.github.io/Gaeste/buecher-gesamtverzeichnis.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://topdiveair-sketch.github.io/Gaeste/auswandern-budgetvergleich.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://topdiveair-sketch.github.io/Gaeste/presse-johann-prem.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://topdiveair-sketch.github.io/Gaeste/Prem_Buchprogramm_Web.pdf</loc><lastmod>2026-12-02</lastmod></url>
@@ -208,7 +208,7 @@
     <loc>https://topdiveair-sketch.github.io/Gaeste/buch/b0gk6gcmq5.html</loc>
   </url>
   <url>
-    <loc>https://topdiveair-sketch.github.io/Gaeste/unter-druck-digitalbuch.html</loc>
+    <loc>https://topdiveair-sketch.github.io/Gaeste/unter-druck-digitalbuch.html</loc><lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://topdiveair-sketch.github.io/Gaeste/realitaet-statt-prospekt.html</loc>
@@ -239,5 +239,8 @@
   </url>
   <url>
     <loc>https://topdiveair-sketch.github.io/Gaeste/auswandern-laendervergleich.html</loc>
+  </url>
+  <url>
+    <loc>https://topdiveair-sketch.github.io/Gaeste/run-free.html</loc>
   </url>
 </urlset>
