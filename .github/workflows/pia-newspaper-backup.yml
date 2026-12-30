@@ -9,8 +9,10 @@ on:
       - 'tests/test_pia_newspaper.py'
   workflow_dispatch:
   schedule:
-    # UTC: quarter-hour morning retries cover Vienna winter and summer time.
-    - cron: '7,22,37,52 2-5 * * *'
+    # UTC: start as soon as the Vienna calendar day begins (22 UTC summer,
+    # 23 UTC winter). Stagger retries away from the top of the hour; keep
+    # the date check in Europe/Vienna so an early run cannot roll over early.
+    - cron: '11,41 22,23,0,1,2,3,4,5 * * *'
     - cron: '17 6,8,10,12,14,16,18,20 * * *'
 
 permissions:
@@ -55,12 +57,23 @@ jobs:
         run: |
           if git diff --quiet -- tratsch-und-glatsch.json; then
             echo 'No newspaper change required.'
-            exit 0
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add tratsch-und-glatsch.json
+            git commit -m 'Publish source-checked Pia newspaper backup'
+            # A concurrent editorial update wins: never force or rebase over it.
+            git push origin HEAD:main
           fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add tratsch-und-glatsch.json
-          git commit -m 'Publish source-checked Pia newspaper backup'
-          # A concurrent editorial update wins: never force or rebase over it.
-          git push origin HEAD:main
           # The app reads the public raw file when Pages still has yesterday.
+          git fetch origin main --depth=1
+          python - <<'PY'
+          import json, subprocess
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          today = datetime.now(ZoneInfo('Europe/Vienna')).date().isoformat()
+          published = json.loads(subprocess.check_output(['git', 'show', 'origin/main:tratsch-und-glatsch.json']))
+          if published.get('editionDate') != today:
+              raise SystemExit('Published edition is stale')
+          print('Verified repository publication: ' + today)
+          PY
