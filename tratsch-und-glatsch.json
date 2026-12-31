@@ -1,6 +1,6 @@
 {
-  "editionDate": "2026-12-30",
-  "editionLabel": "Mittwoch, 30. Dezember 2026",
+  "editionDate": "2026-12-31",
+  "editionLabel": "Donnerstag, 31. Dezember 2026",
   "intro": "Grüß euch, ich bin Pia! Hier ist die automatisch geprüfte Tagesausgabe: Termine aus Aggsbach Markt und Spitz, Heurigenzeiten soweit eindeutig bestätigt sowie offizielle Wegehinweise.",
   "important": [
     {
@@ -8,6 +8,12 @@
       "text": "Die offizielle Tourenseite meldet Etappe 3 zwischen St. Michael und Spitz am Atzberg weiterhin als gesperrt. Beschilderte Umleitung über Wösendorf und St. Michael beachten.",
       "source": "https://www.donau.com/touren/welterbesteig-wachau-umleitung-03-weissenkirchen-spitz",
       "sourceLabel": "Donau Niederösterreich"
+    },
+    {
+      "title": "Jahresdankmesse",
+      "text": "Spitz · 31.12.2026, 16:00 Uhr. Pfarrkirche",
+      "source": "https://www.spitz-wachau.at/system/web/veranstaltung.aspx?detailonr=228085222-1915&gnr_search=1915&menuonr=223779105&typ=0",
+      "sourceLabel": "Gemeindekalender"
     },
     {
       "title": "Weinterrasse Kropf – Öffnungszeiten ungeprüft",
@@ -72,7 +78,7 @@
   "openingSoon": [],
   "piaTip": "Prüft vor dem Aufbruch die verlinkte Originalmeldung und plant im Dezember genug Zeit bis zum Einbruch der Dunkelheit ein.",
   "goodToKnow": [
-    "Automatische Quellenprüfung am 30.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
+    "Automatische Quellenprüfung am 31.12.2026; keine telefonische Bestätigung. Liste nicht vollständig.",
     "Erfasst werden die Gemeindekalender Aggsbach und Spitz, die Betriebe Kropf und Denk sowie zwei Tourenseiten von Donau Niederösterreich. Weitere Orte und neue Heurigenbetriebe sind damit nicht vollständig abgedeckt.",
     "Die automatische Prüfung ergänzt die redaktionelle Recherche. Abgelaufene Termine und bestätigte Ruhetage werden ausgesondert; Wetter wird live geladen.",
     "Nicht bestätigte Öffnungszeiten: Weinterrasse Kropf. Diese Betriebe werden nicht als geöffnet angezeigt."
@@ -84,5 +90,5 @@
     }
   ],
   "updateMethod": "official-source-backup",
-  "sourceCheckedAt": "2026-12-30T06:07:43.312070+01:00"
+  "sourceCheckedAt": "2026-12-31T03:33:40.159148+01:00"
 }
