@@ -223,7 +223,13 @@
           "checked_on": "2026-12-28",
           "source_age": "today",
           "isbn": "9798145898095",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 23.27,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Taschenbuch"
         },
         {
           "label": "Rainsoft-Book · Online-Ausgabe · 9,90 €",
@@ -251,11 +257,17 @@
           "source_age": "earlier"
         },
         {
-          "label": "Amazon.de · frühere Ausgabe",
+          "label": "Amazon.de · Taschenbuch (frühere Ausgabe)",
           "url": "https://www.amazon.de/dp/B0HQ4M32NL",
           "status": "product_page",
           "asin": "B0HQ4M32NL",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 23.27,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Taschenbuch"
         }
       ],
       "edition_ids": [
@@ -365,7 +377,13 @@
           "status": "product_page",
           "asin": "B0HRJC5JSZ",
           "checked_on": "2026-12-28",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 13.93,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Taschenbuch"
         }
       ],
       "edition_ids": [
@@ -390,7 +408,13 @@
           "url": "https://www.amazon.com/dp/B0HXZT4L87",
           "status": "product_page",
           "asin": "B0HXZT4L87",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 9.9,
+            "currency": "USD",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Kindle eBook"
         },
         {
           "label": "Amazon.com · U.S. paperback (Verfügbarkeit prüfen)",
@@ -398,7 +422,13 @@
           "status": "product_page",
           "asin": "B0HWRN9ZST",
           "checked_on": "2026-12-28",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 14.99,
+            "currency": "USD",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Taschenbuch"
         }
       ],
       "edition_ids": [
@@ -1734,11 +1764,17 @@
       "cover_alt": "Buchcover: Rente in Ungarn – Was dir niemand sagt",
       "offers": [
         {
-          "label": "Amazon.de · Produktseite",
+          "label": "Amazon.de · Taschenbuch",
           "url": "https://www.amazon.de/dp/B0GJPPCWFW",
           "status": "product_page",
           "asin": "B0GJPPCWFW",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 13.93,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Taschenbuch"
         },
         {
           "label": "Amazon · nach ISBN suchen",
@@ -1927,14 +1963,26 @@
           "url": "https://www.amazon.de/dp/B0GHNB7V34",
           "status": "product_page",
           "asin": "B0GHNB7V34",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 13.93,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Taschenbuch"
         },
         {
           "label": "Amazon.de · Kindle (frühere Ausgabe)",
           "url": "https://www.amazon.de/dp/B0GHNNC1LG",
           "status": "product_page",
           "asin": "B0GHNNC1LG",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 4.99,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Kindle eBook"
         }
       ],
       "edition_ids": [
@@ -1965,7 +2013,13 @@
           "url": "https://www.amazon.de/dp/B0GHNM1KH9",
           "status": "product_page",
           "asin": "B0GHNM1KH9",
-          "kdp_live_on": "2026-12-31"
+          "kdp_live_on": "2026-12-31",
+          "kdp_price_snapshot": {
+            "amount": 4.99,
+            "currency": "EUR",
+            "date": "2026-12-31"
+          },
+          "kdp_format": "Kindle eBook"
         }
       ],
       "edition_ids": [
