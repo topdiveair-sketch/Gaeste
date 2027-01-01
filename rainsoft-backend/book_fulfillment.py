@@ -7,6 +7,7 @@ import sqlite3
 import time
 import urllib.parse
 import urllib.error
+import urllib.request
 from flask import Blueprint, jsonify, request
 from ufo_fulfillment import signature_ok, send, systeme, upsert_contact, RE_EMAIL, RE_SESSION
 
@@ -206,22 +207,6 @@ def get_enrollments(contact_id):
     raise RuntimeError("Unfinished enrollment lookup")
 
 
-def existing_modules(rows):
-    if len(rows) > 1:
-        raise RuntimeError("Multiple course enrollments require verification")
-    if not rows:
-        return set(), False
-    row = rows[0]
-    if row.get("active") is not True:
-        raise RuntimeError("Inactive or unverified enrollment")
-    access = row.get("accessType")
-    if access == "full_access":
-        return set(), True
-    if access != "partial_access" or not isinstance(row.get("modules"), list):
-        raise RuntimeError("Cannot safely preserve previous access")
-    return {resource_id(x) for x in row["modules"]}, False
-
-
 def confirm_enrollment(row, contact_id, expected_id):
     """Validate the documented enrollment response (it does not expose modules)."""
     if not isinstance(row, dict) or resource_id(row.get("id")) != expected_id:
@@ -233,37 +218,96 @@ def confirm_enrollment(row, contact_id, expected_id):
         raise RuntimeError("Enrollment identity or partial-access state mismatch")
 
 
-def grant(email, modules):
-    contact_id = upsert_contact(email)
-    required = {resource_id(x) for x in modules}
-    if not required:
+# Accept only explicit enrollment-duplicate messages, never a generic 422.
+# The vendor has not supplied the exact production error text. Unknown
+# variants remain retryable and require reconciliation rather than granting.
+DUPLICATE_MESSAGES = frozenset({
+    "duplicate enrollment",
+    "duplicate enrollment error",
+    "enrollment already exists",
+    "this enrollment already exists",
+    "an identical enrollment already exists",
+    "identical enrollment already exists",
+    "the identical enrollment already exists and is active",
+})
+
+
+def duplicate_enrollment(error):
+    if error.code != 422:
+        return False
+    try:
+        body = json.loads(error.read(65536))
+    except (ValueError, TypeError, OSError):
+        return False
+    if not isinstance(body, dict):
+        return False
+    # Structured violations can carry other simultaneous validation errors.
+    # Require exactly one explicit duplicate and no unrelated violation.
+    if body.get("errors"):
+        return False
+    violations = body.get("violations")
+    if violations is not None:
+        if not isinstance(violations, list) or len(violations) != 1:
+            return False
+        item = violations[0]
+        if not isinstance(item, dict):
+            return False
+        message = item.get("message")
+    else:
+        message = body.get("message", body.get("detail"))
+    return (isinstance(message, str)
+            and message.strip().rstrip(".").lower() in DUPLICATE_MESSAGES)
+
+
+def canonical_modules(modules):
+    result = sorted({resource_id(x) for x in modules})
+    if not result:
         raise RuntimeError("No modules specified")
-    prior_rows = get_enrollments(contact_id)
-    if prior_rows:
-        # The public API currently does not return the modules of an enrollment.
-        # Do not overwrite or delete an existing reader's access. An operator
-        # must review a new purchase by an already enrolled partial-access reader.
-        prior, full = existing_modules(prior_rows)
-        if full or required.issubset(prior):
-            return
-        raise RuntimeError("Existing reader: additional-module grant needs verified API update")
-    result = systeme("POST", "/school/courses/" + str(COURSE_ID) + "/enrollments",
-                     {"contactId": contact_id, "accessType": "partial_access", "modules": sorted(required)})
+    return result
+
+
+def post_enrollment(payload):
+    base = os.getenv("SYSTEME_UFO_API_BASE", "https://api.systeme.io/api").rstrip("/")
+    if base != "https://api.systeme.io/api":
+        raise RuntimeError("Unexpected Systeme.io API origin")
+    req = urllib.request.Request(base + "/school/courses/" + str(COURSE_ID) + "/enrollments",
+        method="POST", data=json.dumps(payload).encode(),
+        headers={"X-API-Key": os.environ["SYSTEME_UFO_API_KEY"],
+                 "Content-Type": "application/json", "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=15) as response:
+        if response.status != 201:
+            raise RuntimeError("Unexpected enrollment HTTP status")
+        return json.loads(response.read(512 * 1024))
+
+
+def grant(contact_id, modules):
+    """Add exactly one independent, partial enrollment; never edit old rights."""
+    required = canonical_modules(modules)
+    try:
+        result = post_enrollment({"contactId": contact_id, "accessType": "partial_access", "modules": required})
+    except urllib.error.HTTPError as error:
+        if duplicate_enrollment(error):
+            # The API confirms the exact set is active, but GET cannot identify
+            # its ID reliably. Never guess which of several IDs it is.
+            return None, "duplicate_confirmed"
+        raise RuntimeError("Enrollment rejected or temporarily unavailable") from None
     if not isinstance(result, dict):
         raise RuntimeError("Enrollment creation not confirmed")
     enrollment_id = resource_id(result.get("id"))
     confirm_enrollment(result, contact_id, enrollment_id)
-    after = get_enrollments(contact_id)
-    if len(after) != 1:
-        raise RuntimeError("Enrollment read-back mismatch")
-    confirm_enrollment(after[0], contact_id, enrollment_id)
-    # The documented GET/POST response omits modules. If a later API version
-    # returns them, validate them too. The allowlisted module request itself
-    # was independently verified by the owner in the protected reader.
-    for row in (result, after[0]):
-        if "modules" in row:
-            if not isinstance(row["modules"], list) or {resource_id(x) for x in row["modules"]} != required:
-                raise RuntimeError("Enrollment module read-back mismatch")
+    if "modules" in result and canonical_modules(result["modules"]) != required:
+        raise RuntimeError("Enrollment module response mismatch")
+    return enrollment_id, "created"
+
+
+def verify_receipt(contact_id, modules, enrollment_id):
+    rows = get_enrollments(contact_id)
+    matched = [row for row in rows if row.get("id") == enrollment_id]
+    if len(matched) != 1:
+        raise RuntimeError("Recorded enrollment not uniquely visible")
+    confirm_enrollment(matched[0], contact_id, enrollment_id)
+    if "modules" in matched[0] and canonical_modules(matched[0]["modules"]) != modules:
+        raise RuntimeError("Enrollment module read-back mismatch")
 
 
 def db_connect():
@@ -271,7 +315,80 @@ def db_connect():
     os.makedirs(os.path.dirname(os.path.abspath(filename)), exist_ok=True)
     db = sqlite3.connect(filename, timeout=30, isolation_level=None)
     db.execute("CREATE TABLE IF NOT EXISTS fulfilled (session_id TEXT PRIMARY KEY, slug TEXT NOT NULL, state TEXT NOT NULL, updated INTEGER NOT NULL)")
+    db.execute("""CREATE TABLE IF NOT EXISTS book_enrollment_receipts (
+        session_id TEXT PRIMARY KEY, contact_id INTEGER NOT NULL,
+        course_id INTEGER NOT NULL, modules_json TEXT NOT NULL,
+        enrollment_id INTEGER, outcome TEXT NOT NULL,
+        updated INTEGER NOT NULL)""")
     return db
+
+
+def fulfill_purchase(db, session_id, email, book):
+    """Keep immutable retry payload and receipts across restarts/API failures."""
+    modules = canonical_modules(book["modules"])
+    module_json = json.dumps(modules, separators=(",", ":"))
+    db.execute("BEGIN IMMEDIATE")
+    row = db.execute("SELECT slug,state FROM fulfilled WHERE session_id=?", (session_id,)).fetchone()
+    if row:
+        if row[0] != book["slug"]:
+            raise RuntimeError("Session mapping changed")
+        if row[1] == "enrolled":
+            saved = db.execute("SELECT course_id,modules_json FROM book_enrollment_receipts WHERE session_id=?",
+                               (session_id,)).fetchone()
+            if saved and saved != (COURSE_ID, module_json):
+                raise RuntimeError("Completed session mapping changed")
+            db.commit()
+            return
+    receipt = db.execute("SELECT contact_id,course_id,modules_json FROM book_enrollment_receipts WHERE session_id=?",
+                         (session_id,)).fetchone()
+    contact_id = upsert_contact(email)
+    if receipt and receipt != (contact_id, COURSE_ID, module_json):
+        raise RuntimeError("Immutable enrollment retry payload changed")
+    db.execute("INSERT INTO fulfilled(session_id,slug,state,updated) VALUES(?,?,?,?) "
+               "ON CONFLICT(session_id) DO UPDATE SET updated=excluded.updated",
+               (session_id, book["slug"], "pending", int(time.time())))
+    db.execute("""INSERT OR IGNORE INTO book_enrollment_receipts
+                  (session_id,contact_id,course_id,modules_json,enrollment_id,outcome,updated)
+                  VALUES(?,?,?,?,NULL,'pending',?)""",
+               (session_id, contact_id, COURSE_ID, module_json, int(time.time())))
+    db.commit()  # Durably record exact payload BEFORE any enrollment POST.
+
+    db.execute("BEGIN IMMEDIATE")
+    # Another process could have completed between the two transactions.
+    if db.execute("SELECT state FROM fulfilled WHERE session_id=?", (session_id,)).fetchone()[0] == "enrolled":
+        db.commit()
+        return
+    enrollment_id, outcome = db.execute(
+        "SELECT enrollment_id,outcome FROM book_enrollment_receipts WHERE session_id=?",
+        (session_id,)).fetchone()
+    if outcome == "pending":
+        enrollment_id, outcome = grant(contact_id, modules)
+        db.execute("""UPDATE book_enrollment_receipts SET enrollment_id=?,outcome=?,updated=?
+                      WHERE session_id=?""", (enrollment_id, outcome, int(time.time()), session_id))
+        db.commit()  # Save the 201 identity before any subsequent GET.
+    else:
+        db.commit()
+
+    db.execute("BEGIN IMMEDIATE")
+    if outcome == "created":
+        verify_receipt(contact_id, modules, enrollment_id)
+    elif outcome == "duplicate_confirmed":
+        # Explicit duplicate confirms the identical active enrollment. If a
+        # previous locally recorded 201 for this exact set is available, reuse
+        # its ID only after verified active read-back.
+        matches = db.execute("""SELECT DISTINCT enrollment_id FROM book_enrollment_receipts
+             WHERE contact_id=? AND course_id=? AND modules_json=?
+             AND outcome='created' AND enrollment_id IS NOT NULL""",
+             (contact_id, COURSE_ID, module_json)).fetchall()
+        if len(matches) == 1:
+            verify_receipt(contact_id, modules, matches[0][0])
+            db.execute("UPDATE book_enrollment_receipts SET enrollment_id=? WHERE session_id=?",
+                       (matches[0][0], session_id))
+    else:
+        raise RuntimeError("Unknown enrollment receipt state")
+    db.execute("UPDATE fulfilled SET state='enrolled',updated=? WHERE session_id=?",
+               (int(time.time()), session_id))
+    db.commit()
 
 
 @bp.get("/integrations/books/health")
@@ -310,21 +427,7 @@ def webhook():
         email, book = buyer
         db = db_connect()
         try:
-            db.execute("BEGIN IMMEDIATE")
-            row = db.execute("SELECT slug,state FROM fulfilled WHERE session_id=?", (session_id,)).fetchone()
-            if row:
-                if row[0] != book["slug"]:
-                    raise RuntimeError("Session mapping changed")
-                if row[1] == "enrolled":
-                    db.commit()
-                    return "", 200
-            db.execute("INSERT INTO fulfilled(session_id,slug,state,updated) VALUES(?,?,?,?) "
-                       "ON CONFLICT(session_id) DO UPDATE SET updated=excluded.updated",
-                       (session_id, book["slug"], "pending", int(time.time())))
-            grant(email, book["modules"])
-            db.execute("UPDATE fulfilled SET state='enrolled',updated=? WHERE session_id=?",
-                       (int(time.time()), session_id))
-            db.commit()
+            fulfill_purchase(db, session_id, email, book)
             return "", 200
         except Exception:
             db.rollback()
