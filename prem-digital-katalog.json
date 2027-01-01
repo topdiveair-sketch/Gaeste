@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "last_reviewed": "2026-12-31",
+  "last_reviewed": "2027-01-01",
   "categories": [
     {
       "id": "auswandern",
@@ -187,6 +187,16 @@
           "note": "epubli-Vertrieb; Kaufoption im österreichischen Shop sichtbar. Keine Testbestellung."
         },
         {
+          "label": "Rakuten Kobo (DE) · EPUB · 9,99 €",
+          "url": "https://www.kobo.com/de/de/ebook/ungarn-fur-rentner-2027",
+          "status": "live_buy",
+          "isbn": "9783565877911",
+          "source_age": "today",
+          "checked_on": "2027-01-01",
+          "price_eur": 9.99,
+          "note": "epubli-Vertrieb; deutscher Shop, Titel, ISBN, Preis und Kaufoption geprüft. Keine Testbestellung."
+        },
+        {
           "label": "Rakuten Kobo (AT) · EPUB · 9,99 €",
           "url": "https://www.kobo.com/at/de/ebook/ungarn-fur-rentner-2027",
           "status": "live_buy",
@@ -212,7 +222,7 @@
           "status": "active_stripe",
           "source_age": "today",
           "price_eur": 9.9,
-          "checked_on": "2026-12-28",
+          "checked_on": "2027-01-01",
           "checkout_visible": true,
           "checkout_merchant": "Zuhause am Bach",
           "checkout_price_eur": 9.9,
@@ -294,6 +304,16 @@
           "note": "epubli-Vertrieb; Kaufoption im österreichischen Shop sichtbar. Keine Testbestellung."
         },
         {
+          "label": "Rakuten Kobo (DE) · EPUB · 9,99 €",
+          "url": "https://www.kobo.com/de/de/ebook/auswandern-nach-griechenland-2027",
+          "status": "live_buy",
+          "isbn": "9783565875573",
+          "source_age": "today",
+          "checked_on": "2027-01-01",
+          "price_eur": 9.99,
+          "note": "epubli-Vertrieb; deutscher Shop, Titel, ISBN, Preis und Kaufoption geprüft. Keine Testbestellung."
+        },
+        {
           "label": "Rakuten Kobo (AT) · EPUB · 9,99 €",
           "url": "https://www.kobo.com/at/de/ebook/auswandern-nach-griechenland-2027",
           "status": "live_buy",
@@ -309,7 +329,7 @@
           "status": "active_stripe",
           "source_age": "today",
           "price_eur": 9.9,
-          "checked_on": "2026-12-28",
+          "checked_on": "2027-01-01",
           "checkout_visible": true,
           "checkout_merchant": "Zuhause am Bach",
           "checkout_price_eur": 9.9,
