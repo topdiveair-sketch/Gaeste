@@ -168,6 +168,15 @@
           "price_eur": 29.9
         },
         {
+          "label": "Dussmann (DE) · Taschenbuch · 29,90 €",
+          "url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783565868742/Prem-J.F.X./Ungarn-f%C3%BCr-Rentner-2027",
+          "status": "live_buy",
+          "isbn": "9783565868742",
+          "source_age": "today",
+          "checked_on": "2027-01-01",
+          "price_eur": 29.9
+        },
+        {
           "label": "epubli · EPUB · 9,99 €",
           "url": "https://www.epubli.com/shop/ungarn-fuer-rentner-2027-9783565877911",
           "status": "live_buy",
@@ -282,6 +291,15 @@
           "isbn": "9783565859511",
           "source_age": "today",
           "checked_on": "2026-12-28",
+          "price_eur": 29.9
+        },
+        {
+          "label": "Dussmann (DE) · Taschenbuch · 29,90 €",
+          "url": "https://www.kulturkaufhaus.de/de/detail/ISBN-9783565859511/Prem-J.F.X./Auswandern-nach-Griechenland",
+          "status": "live_buy",
+          "isbn": "9783565859511",
+          "source_age": "today",
+          "checked_on": "2027-01-01",
           "price_eur": 29.9
         },
         {
@@ -419,9 +437,11 @@
         {
           "label": "epubli · Softcover",
           "url": "https://www.epubli.com/shop/unter-druck-leben-nach-jahrzehnten-unter-wasser-9783565956425",
-          "status": "product_page",
+          "status": "live_buy",
           "isbn": "9783565956425",
-          "source_age": "earlier"
+          "source_age": "today",
+          "checked_on": "2027-01-01",
+          "price_eur": 14.99
         }
       ],
       "edition_ids": [
@@ -1749,7 +1769,8 @@
           "label": "Hatchards (UK) · frühere Druckausgabe",
           "url": "https://www.hatchards.co.uk/book/leben-unter-druck/johann-prem/9798261841241",
           "status": "unconfirmed",
-          "isbn": "9798261841241"
+          "isbn": "9798261841241",
+          "note": "Zugriff am 01.01.2027 durch Sicherheitsabfrage blockiert; Kaufoption nicht bestätigt."
         }
       ],
       "edition_ids": [
