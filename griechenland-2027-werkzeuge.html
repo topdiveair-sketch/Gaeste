@@ -54,4 +54,5 @@ checkboxes.forEach(x=>x.addEventListener('change',recount));recount();document.g
 const tabs=[document.getElementById('tab-budget'),document.getElementById('tab-check')];function switchTab(type){for(const t of tabs){const on=t.id==='tab-'+type;t.setAttribute('aria-selected',on?'true':'false');document.getElementById(t.getAttribute('aria-controls')).hidden=!on;}try{history.replaceState(null,'','#'+type)}catch(e){}}
 tabs.forEach(t=>t.addEventListener('click',()=>switchTab(t.id.replace('tab-',''))));if(location.hash==='#check')switchTab('check');
 })();
-</script></body></html>
+</script><script src="buch-kampagne.js"></script>
+</body></html>
