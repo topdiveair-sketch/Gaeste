@@ -4,8 +4,8 @@
   const counterOrigin = 'https://abacus.jasoncameron.dev';
   const namespace = 'rainsoft-prem-katalog-2604-4dc902';
   const preferenceKey = 'rainsoft-statistik-v2';
-  function sourceKey(raw){const v=(raw||"").toLowerCase();return ["facebook","linkedin","instagram","tiktok","pinterest","youtube"].includes(v)?v:"unbekannt";}
-  function eventKey(url,ownOrigin,ownPath,eligible){if(url.origin===ownOrigin&&url.pathname===ownPath)return "lesepost";if(!eligible||url.protocol!=="https:")return null;const host=url.hostname.toLowerCase();if(host==="buy.stripe.com")return "kaufklick";if(["epubli.com","thalia.at","thalia.de","morawa.at","orellfuessli.ch","lesestoff.ch","kulturkaufhaus.de","amazon.de","amazon.at","amazon.com","amzn.to","buecher.de","hugendubel.de","weltbild.at","weltbild.de","buchhandel.de"].some(x=>host===x||host.endsWith("."+x)))return "kaufklick";return null;}
+  function sourceKey(raw){const v=(raw||"").toLowerCase();const normalized=({fb:"facebook",ig:"instagram"})[v]||v;return ["facebook","linkedin","instagram","tiktok","pinterest","youtube"].includes(normalized)?normalized:"unbekannt";}
+  function eventKey(url,ownOrigin,ownPath,eligible){if(url.origin===ownOrigin&&url.pathname===ownPath)return "lesepost";if(!eligible||url.protocol!=="https:")return null;const host=url.hostname.toLowerCase();if(host==="buy.stripe.com")return "kaufklick";if(host==="play.google.com"&&url.pathname.startsWith("/store/books/"))return "kaufklick";if(["epubli.com","epubli.de","kobo.com","thalia.at","thalia.de","morawa.at","orellfuessli.ch","lesestoff.ch","kulturkaufhaus.de","amazon.de","amazon.at","amazon.com","amzn.to","buecher.de","hugendubel.de","weltbild.at","weltbild.de","buchhandel.de"].some(x=>host===x||host.endsWith("."+x)))return "kaufklick";return null;}
   const source = sourceKey(new URLSearchParams(location.search).get('utm_source'));
   const ownPath = new URL('lesepost.html', location.href).pathname;
 
